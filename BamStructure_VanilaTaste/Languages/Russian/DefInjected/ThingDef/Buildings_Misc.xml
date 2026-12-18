@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Coffin.label>гроб</Coffin.label>
+  <Coffin.description>Украшенный гроб для почётного погребения.</Coffin.description>
+  <LightPenMarker.label>указатель загона с лампой</LightPenMarker.label>
+  <LightPenMarker.description>Освещает загон. Поставьте внутри ограды из заборов, баррикад, стен и дверей. Укажите виды животных, и дрессировщики приведут их в загон.</LightPenMarker.description>
+</LanguageData>

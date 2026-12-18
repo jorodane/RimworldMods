@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_Portrait.label>软帽人物肖像</TB_MedievalProps_Portrait.label>
+  <TB_MedievalProps_Portrait.description>厚画框中的小幅椭圆肖像。旋转使正面朝向室内，将固定件对齐墙边。</TB_MedievalProps_Portrait.description>
+  <TB_MedievalProps_PortraitFarmer.label>草帽人物肖像</TB_MedievalProps_PortraitFarmer.label>
+  <TB_MedievalProps_PortraitFarmer.description>厚画框中的小幅椭圆肖像。旋转使正面朝向室内，将固定件对齐墙边。</TB_MedievalProps_PortraitFarmer.description>
+  <TB_MedievalProps_PortraitElder.label>老人肖像</TB_MedievalProps_PortraitElder.label>
+  <TB_MedievalProps_PortraitElder.description>厚画框中的小幅椭圆肖像。旋转使正面朝向室内，将固定件对齐墙边。</TB_MedievalProps_PortraitElder.description>
+  <TB_MedievalProps_PortraitBeard.label>蓄须男子肖像</TB_MedievalProps_PortraitBeard.label>
+  <TB_MedievalProps_PortraitBeard.description>厚画框中的小幅椭圆肖像。旋转使正面朝向室内，将固定件对齐墙边。</TB_MedievalProps_PortraitBeard.description>
+  <TB_MedievalProps_WovenBanner.label>菱纹挂毯</TB_MedievalProps_WovenBanner.label>
+  <TB_MedievalProps_WovenBanner.description>悬在木杆上的刺绣织物。旋转使正面朝向室内，将固定件对齐墙边。</TB_MedievalProps_WovenBanner.description>
+  <TB_MedievalProps_WovenBannerSun.label>太阳挂毯</TB_MedievalProps_WovenBannerSun.label>
+  <TB_MedievalProps_WovenBannerSun.description>悬在木杆上的刺绣织物。旋转使正面朝向室内，将固定件对齐墙边。</TB_MedievalProps_WovenBannerSun.description>
+  <TB_MedievalProps_WovenBannerOak.label>橡叶挂毯</TB_MedievalProps_WovenBannerOak.label>
+  <TB_MedievalProps_WovenBannerOak.description>悬在木杆上的刺绣织物。旋转使正面朝向室内，将固定件对齐墙边。</TB_MedievalProps_WovenBannerOak.description>
+  <TB_MedievalProps_WovenBannerLion.label>雄狮挂毯</TB_MedievalProps_WovenBannerLion.label>
+  <TB_MedievalProps_WovenBannerLion.description>悬在木杆上的刺绣织物。旋转使正面朝向室内，将固定件对齐墙边。</TB_MedievalProps_WovenBannerLion.description>
+  <TB_MedievalProps_CandleSconce.label>壁挂烛台</TB_MedievalProps_CandleSconce.label>
+  <TB_MedievalProps_CandleSconce.description>金属壁架上的蜡烛。燃料耗尽时火焰会熄灭。可调整光色。旋转使正面朝向室内，将固定件对齐墙边。</TB_MedievalProps_CandleSconce.description>
+  <TB_MedievalProps_FoldedBlanket.label>折叠毛毯</TB_MedievalProps_FoldedBlanket.label>
+  <TB_MedievalProps_FoldedBlanket.description>带金色滚边的柔软毛毯。旋转改变叠法。</TB_MedievalProps_FoldedBlanket.description>
+  <TB_MedievalProps_SpoonBowl.label>碗和勺子</TB_MedievalProps_SpoonBowl.label>
+  <TB_MedievalProps_SpoonBowl.description>圆碗中放着一把小木勺。</TB_MedievalProps_SpoonBowl.description>
+  <TB_MedievalProps_TerracottaJug.label>釉陶壶</TB_MedievalProps_TerracottaJug.label>
+  <TB_MedievalProps_TerracottaJug.description>适合放在餐桌上的釉陶壶。</TB_MedievalProps_TerracottaJug.description>
+  <TB_MedievalProps_ClaspBooks.label>带扣书册</TB_MedievalProps_ClaspBooks.label>
+  <TB_MedievalProps_ClaspBooks.description>两本带黄铜搭扣的皮面书。</TB_MedievalProps_ClaspBooks.description>
+  <TB_MedievalProps_ToyKnight.label>骑士玩偶</TB_MedievalProps_ToyKnight.label>
+  <TB_MedievalProps_ToyKnight.description>骑着玩具马的彩绘骑士。</TB_MedievalProps_ToyKnight.description>
+  <TB_MedievalProps_CandleSnuffer.label>灭烛罩</TB_MedievalProps_CandleSnuffer.label>
+  <TB_MedievalProps_CandleSnuffer.description>带细柄的钟形灭烛器。</TB_MedievalProps_CandleSnuffer.description>
+  <TB_MedievalProps_SealKit.label>火漆印章套装</TB_MedievalProps_SealKit.label>
+  <TB_MedievalProps_SealKit.description>折好的布上放着一枚信件印章和两块火漆。</TB_MedievalProps_SealKit.description>
+  <TB_MedievalProps_HandMirror.label>手镜</TB_MedievalProps_HandMirror.label>
+  <TB_MedievalProps_HandMirror.description>黄铜镶边的短柄小镜子。</TB_MedievalProps_HandMirror.description>
+  <TB_MedievalProps_BrassOilLamp.label>油灯</TB_MedievalProps_BrassOilLamp.label>
+  <TB_MedievalProps_BrassOilLamp.description>带玻璃灯罩、可补充燃料的油灯。燃料耗尽时火焰会熄灭。可调整光色。</TB_MedievalProps_BrassOilLamp.description>
+  <TB_MedievalProps_Bookrest.label>桌面书架</TB_MedievalProps_Bookrest.label>
+  <TB_MedievalProps_Bookrest.description>放着皮面书的小型倾斜阅读架。</TB_MedievalProps_Bookrest.description>
+</LanguageData>

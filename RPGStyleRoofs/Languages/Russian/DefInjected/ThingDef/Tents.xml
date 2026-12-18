@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_MarketCanvas_DiagonalNW.label>полосатый торговый шатёр (левый скат)</ClassicRPG_MarketCanvas_DiagonalNW.label>
+  <ClassicRPG_MarketCanvas_DiagonalNW.description>Широкие полосы сходятся под углом. Каждый следующий столбец справа сдвигайте на клетку вверх. Уложите поверх существующей крыши. Выберите другую ткань для подходящей подкладки, чтобы изменить цвет белой полосы.</ClassicRPG_MarketCanvas_DiagonalNW.description>
+  <ClassicRPG_MarketCanvas_Flat.label>полосатый торговый шатёр (плоская часть)</ClassicRPG_MarketCanvas_Flat.label>
+  <ClassicRPG_MarketCanvas_Flat.description>Широкие полосы сходятся под углом. Соедините скаты плоской полосой любой ширины. Уложите поверх существующей крыши. Выберите другую ткань для подходящей подкладки, чтобы изменить цвет белой полосы.</ClassicRPG_MarketCanvas_Flat.description>
+  <ClassicRPG_MarketCanvas_DiagonalNE.label>полосатый торговый шатёр (правый скат)</ClassicRPG_MarketCanvas_DiagonalNE.label>
+  <ClassicRPG_MarketCanvas_DiagonalNE.description>Широкие полосы сходятся под углом. Каждый следующий столбец справа сдвигайте на клетку вниз. Уложите поверх существующей крыши. Выберите другую ткань для подходящей подкладки, чтобы изменить цвет белой полосы.</ClassicRPG_MarketCanvas_DiagonalNE.description>
+  <ClassicRPG_MarketCanvas_Corner.label>полосатый торговый шатёр (вершина)</ClassicRPG_MarketCanvas_Corner.label>
+  <ClassicRPG_MarketCanvas_Corner.description>Широкие полосы сходятся под углом. Для вершины нужна одна секция. Форма зависит от соседних секций. Уложите поверх существующей крыши. Выберите другую ткань для подходящей подкладки, чтобы изменить цвет белой полосы.</ClassicRPG_MarketCanvas_Corner.description>
+  <ClassicRPG_FestivalCanvas_DiagonalNW.label>вышитый праздничный шатёр (левый скат)</ClassicRPG_FestivalCanvas_DiagonalNW.label>
+  <ClassicRPG_FestivalCanvas_DiagonalNW.description>Вышитые ромбы и плетёная кайма. Каждый следующий столбец справа сдвигайте на клетку вверх. Уложите поверх существующей крыши. Выберите другую ткань для подходящей подкладки, чтобы изменить цвет белой полосы.</ClassicRPG_FestivalCanvas_DiagonalNW.description>
+  <ClassicRPG_FestivalCanvas_Flat.label>вышитый праздничный шатёр (плоская часть)</ClassicRPG_FestivalCanvas_Flat.label>
+  <ClassicRPG_FestivalCanvas_Flat.description>Вышитые ромбы и плетёная кайма. Соедините скаты плоской полосой любой ширины. Уложите поверх существующей крыши. Выберите другую ткань для подходящей подкладки, чтобы изменить цвет белой полосы.</ClassicRPG_FestivalCanvas_Flat.description>
+  <ClassicRPG_FestivalCanvas_DiagonalNE.label>вышитый праздничный шатёр (правый скат)</ClassicRPG_FestivalCanvas_DiagonalNE.label>
+  <ClassicRPG_FestivalCanvas_DiagonalNE.description>Вышитые ромбы и плетёная кайма. Каждый следующий столбец справа сдвигайте на клетку вниз. Уложите поверх существующей крыши. Выберите другую ткань для подходящей подкладки, чтобы изменить цвет белой полосы.</ClassicRPG_FestivalCanvas_DiagonalNE.description>
+  <ClassicRPG_FestivalCanvas_Corner.label>вышитый праздничный шатёр (вершина)</ClassicRPG_FestivalCanvas_Corner.label>
+  <ClassicRPG_FestivalCanvas_Corner.description>Вышитые ромбы и плетёная кайма. Для вершины нужна одна секция. Форма зависит от соседних секций. Уложите поверх существующей крыши. Выберите другую ткань для подходящей подкладки, чтобы изменить цвет белой полосы.</ClassicRPG_FestivalCanvas_Corner.description>
+  <ClassicRPG_PavilionCloth.label>складчатый фронтон шатра</ClassicRPG_PavilionCloth.label>
+  <ClassicRPG_PavilionCloth.description>Декоративное полотно под передними скатами. Проложите ряд над столбами и заполните фронтон. Требуется крыша.</ClassicRPG_PavilionCloth.description>
+  <ClassicRPG_PavilionPole.label>шест шатра</ClassicRPG_PavilionPole.label>
+  <ClassicRPG_PavilionPole.description>Поставьте пару под свесом, оставив клетку для гирлянды. Поворот меняет железные обручи, спиральную обмотку, резьбу или позолоту. Крышу не держит.</ClassicRPG_PavilionPole.description>
+  <ClassicRPG_Tieback.label>подвязанная штора шатра</ClassicRPG_Tieback.label>
+  <ClassicRPG_Tieback.description>Повесьте прямо под фронтоном. Поворотом выберите простую штору слева (Ю) или справа (З) либо бахрому слева (С) или справа (В).</ClassicRPG_Tieback.description>
+  <ClassicRPG_Festoon.label>гирлянда шатра</ClassicRPG_Festoon.label>
+  <ClassicRPG_Festoon.description>Займите клетку между шестами в одном ряду. Поворотом выберите флажки, фонарики, кисти или цветы. Фонарики не светят.</ClassicRPG_Festoon.description>
+  <ClassicRPG_Finial.label>флаг на вершине шатра</ClassicRPG_Finial.label>
+  <ClassicRPG_Finial.description>Ставьте на заднем крае. Если вершина между клетками, выберите Ю в правой или З в левой. На плоском верху выберите флаг с солнцем в центре (С) или ленты (В).</ClassicRPG_Finial.description>
+  <ClassicRPG_Valance.label>подзор шатра</ClassicRPG_Valance.label>
+  <ClassicRPG_Valance.description>Выложите ряд вдоль переднего края. Поворот меняет волны, зубцы, кисточки или вышитые ромбы.</ClassicRPG_Valance.description>
+  <ClassicRPG_MarketBand.label>подкладка торгового шатра (полотно)</ClassicRPG_MarketBand.label>
+  <ClassicRPG_MarketBand.description>Закройте белую полосу торгового шатра другим материалом. Поворот задаёт плоскую часть (Ю), весь левый скат (З), одиночную вершину (С) или весь правый скат (В). Занимает место украшения крыши.</ClassicRPG_MarketBand.description>
+  <ClassicRPG_MarketTip.label>подкладка торгового шатра (края)</ClassicRPG_MarketTip.label>
+  <ClassicRPG_MarketTip.description>Закройте белую полосу торгового шатра другим материалом. Для треугольного края. Выберите левый задний (Ю), левый передний (З), правый задний (С) или правый передний (В). Занимает место украшения крыши.</ClassicRPG_MarketTip.description>
+  <ClassicRPG_FestivalBand.label>подкладка праздничного шатра (полотно)</ClassicRPG_FestivalBand.label>
+  <ClassicRPG_FestivalBand.description>Закройте белую полосу праздничного шатра другим материалом. Поворот задаёт плоскую часть (Ю), весь левый скат (З), одиночную вершину (С) или весь правый скат (В). Занимает место украшения крыши.</ClassicRPG_FestivalBand.description>
+  <ClassicRPG_FestivalTip.label>подкладка праздничного шатра (края)</ClassicRPG_FestivalTip.label>
+  <ClassicRPG_FestivalTip.description>Закройте белую полосу праздничного шатра другим материалом. Для треугольного края. Выберите левый задний (Ю), левый передний (З), правый задний (С) или правый передний (В). Занимает место украшения крыши.</ClassicRPG_FestivalTip.description>
+</LanguageData>

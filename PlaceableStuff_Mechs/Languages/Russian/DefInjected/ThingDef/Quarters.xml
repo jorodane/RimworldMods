@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_NoticeFrame.label>доска с записками</TB_ColonyProps_NoticeFrame.label>
+  <TB_ColonyProps_NoticeFrame.description>Металлическая доска объявлений с предупреждающей разметкой. Поверните лицом в комнату и совместите крепление с краем стены.</TB_ColonyProps_NoticeFrame.description>
+  <TB_ColonyProps_NoticeFrameMedical.label>доска медпункта</TB_ColonyProps_NoticeFrameMedical.label>
+  <TB_ColonyProps_NoticeFrameMedical.description>Металлическая доска объявлений с предупреждающей разметкой. Поверните лицом в комнату и совместите крепление с краем стены.</TB_ColonyProps_NoticeFrameMedical.description>
+  <TB_ColonyProps_NoticeFrameMemos.label>доска со стикерами</TB_ColonyProps_NoticeFrameMemos.label>
+  <TB_ColonyProps_NoticeFrameMemos.description>Металлическая доска объявлений с предупреждающей разметкой. Поверните лицом в комнату и совместите крепление с краем стены.</TB_ColonyProps_NoticeFrameMemos.description>
+  <TB_ColonyProps_NoticeFrameMap.label>доска с картой колонии</TB_ColonyProps_NoticeFrameMap.label>
+  <TB_ColonyProps_NoticeFrameMap.description>Металлическая доска объявлений с предупреждающей разметкой. Поверните лицом в комнату и совместите крепление с краем стены.</TB_ColonyProps_NoticeFrameMap.description>
+  <TB_ColonyProps_ColonyPennant.label>двухцветный вымпел</TB_ColonyProps_ColonyPennant.label>
+  <TB_ColonyProps_ColonyPennant.description>Небольшой тканевый вымпел на зажимах. Поверните лицом в комнату и совместите крепление с краем стены.</TB_ColonyProps_ColonyPennant.description>
+  <TB_ColonyProps_ColonyPennantChevrons.label>вымпел с шевроном</TB_ColonyProps_ColonyPennantChevrons.label>
+  <TB_ColonyProps_ColonyPennantChevrons.description>Небольшой тканевый вымпел на зажимах. Поверните лицом в комнату и совместите крепление с краем стены.</TB_ColonyProps_ColonyPennantChevrons.description>
+  <TB_ColonyProps_ColonyPennantStar.label>вымпел со звездой</TB_ColonyProps_ColonyPennantStar.label>
+  <TB_ColonyProps_ColonyPennantStar.description>Небольшой тканевый вымпел на зажимах. Поверните лицом в комнату и совместите крепление с краем стены.</TB_ColonyProps_ColonyPennantStar.description>
+  <TB_ColonyProps_ColonyPennantBolt.label>вымпел с молнией</TB_ColonyProps_ColonyPennantBolt.label>
+  <TB_ColonyProps_ColonyPennantBolt.description>Небольшой тканевый вымпел на зажимах. Поверните лицом в комнату и совместите крепление с краем стены.</TB_ColonyProps_ColonyPennantBolt.description>
+  <TB_ColonyProps_UtilitySconce.label>настенный светильник</TB_ColonyProps_UtilitySconce.label>
+  <TB_ColonyProps_UtilitySconce.description>Настенная электролампа с регулируемым цветом рассеивателя. Поверните лицом в комнату и совместите крепление с краем стены.</TB_ColonyProps_UtilitySconce.description>
+  <TB_ColonyProps_BunkBlanket.label>сложенное одеяло для койки</TB_ColonyProps_BunkBlanket.label>
+  <TB_ColonyProps_BunkBlanket.description>Одеяло с синей каймой. Поворот меняет складки или узор.</TB_ColonyProps_BunkBlanket.description>
+  <TB_ColonyProps_RubberRunner.label>малый ребристый коврик</TB_ColonyProps_RubberRunner.label>
+  <TB_ColonyProps_RubberRunner.description>Небольшой рельефный коврик с полосой в углу.</TB_ColonyProps_RubberRunner.description>
+  <TB_ColonyProps_CupTray.label>поднос и эмалированная кружка</TB_ColonyProps_CupTray.label>
+  <TB_ColonyProps_CupTray.description>Зелёная кружка на маленьком подносе.</TB_ColonyProps_CupTray.description>
+  <TB_ColonyProps_WorkGloves.label>рабочие перчатки</TB_ColonyProps_WorkGloves.label>
+  <TB_ColonyProps_WorkGloves.description>Пара защитных перчаток рядом с инструментами.</TB_ColonyProps_WorkGloves.description>
+  <TB_ColonyProps_ToyRover.label>заводной вездеход</TB_ColonyProps_ToyRover.label>
+  <TB_ColonyProps_ToyRover.description>Заводная игрушка на гусеницах.</TB_ColonyProps_ToyRover.description>
+  <TB_ColonyProps_ColonyRadio.label>настольный радиоприёмник</TB_ColonyProps_ColonyRadio.label>
+  <TB_ColonyProps_ColonyRadio.description>Низкий приёмник с янтарной шкалой и антенной.</TB_ColonyProps_ColonyRadio.description>
+</LanguageData>

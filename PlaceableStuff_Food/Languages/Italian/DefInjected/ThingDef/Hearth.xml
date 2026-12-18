@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RusticLoaf.label>pane sul tagliere</TB_FoodProps_RusticLoaf.label>
+  <TB_FoodProps_RusticLoaf.description>Pane rustico su un tagliere, intero o a fette.</TB_FoodProps_RusticLoaf.description>
+  <TB_FoodProps_CheeseWheel.label>formaggio a spicchi</TB_FoodProps_CheeseWheel.label>
+  <TB_FoodProps_CheeseWheel.description>Forma di formaggio tagliata a spicchi di varie dimensioni.</TB_FoodProps_CheeseWheel.description>
+  <TB_FoodProps_Porridge.label>ciotola di porridge</TB_FoodProps_Porridge.label>
+  <TB_FoodProps_Porridge.description>Porridge denso di cereali. Ruota per scegliere una guarnizione o la ciotola quasi vuota.</TB_FoodProps_Porridge.description>
+  <TB_FoodProps_HandPie.label>tortino dorato</TB_FoodProps_HandPie.label>
+  <TB_FoodProps_HandPie.description>Tortino intero o tagliato su un piatto di legno.</TB_FoodProps_HandPie.description>
+  <TB_FoodProps_HoneyPot.label>vasetto di miele</TB_FoodProps_HoneyPot.label>
+  <TB_FoodProps_HoneyPot.description>Un piccolo vaso giallo di miele.</TB_FoodProps_HoneyPot.description>
+  <TB_FoodProps_ApplePlate.label>piatto di mele</TB_FoodProps_ApplePlate.label>
+  <TB_FoodProps_ApplePlate.description>Mele intere o affettate su un piatto.</TB_FoodProps_ApplePlate.description>
+  <TB_FoodProps_BerryTart.label>crostata ai frutti di bosco</TB_FoodProps_BerryTart.label>
+  <TB_FoodProps_BerryTart.description>Crostata dorata. Ruota per frutti misti, fragole, mirtilli o una fetta mancante.</TB_FoodProps_BerryTart.description>
+  <TB_FoodProps_ButterDish.label>burriera</TB_FoodProps_ButterDish.label>
+  <TB_FoodProps_ButterDish.description>Un piattino per servire il burro.</TB_FoodProps_ButterDish.description>
+  <TB_FoodProps_RoastVegetables.label>piatto di verdure arrosto</TB_FoodProps_RoastVegetables.label>
+  <TB_FoodProps_RoastVegetables.description>Carote e altre radici arrostite su un piatto di ceramica chiara.</TB_FoodProps_RoastVegetables.description>
+  <TB_FoodProps_GarlicBraid.label>treccia d'aglio</TB_FoodProps_GarlicBraid.label>
+  <TB_FoodProps_GarlicBraid.description>Aglio appeso a essiccare in cucina. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_FoodProps_GarlicBraid.description>
+  <TB_FoodProps_GarlicBraidPair.label>due teste d'aglio</TB_FoodProps_GarlicBraidPair.label>
+  <TB_FoodProps_GarlicBraidPair.description>Aglio appeso a essiccare in cucina. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_FoodProps_GarlicBraidPair.description>
+  <TB_FoodProps_GarlicBraidFour.label>grande treccia d'aglio</TB_FoodProps_GarlicBraidFour.label>
+  <TB_FoodProps_GarlicBraidFour.description>Aglio appeso a essiccare in cucina. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_FoodProps_GarlicBraidFour.description>
+  <TB_FoodProps_GarlicBraidLeaves.label>treccia d'aglio con foglie</TB_FoodProps_GarlicBraidLeaves.label>
+  <TB_FoodProps_GarlicBraidLeaves.description>Aglio appeso a essiccare in cucina. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_FoodProps_GarlicBraidLeaves.description>
+  <TB_FoodProps_CuredSausages.label>due anelli di salsiccia</TB_FoodProps_CuredSausages.label>
+  <TB_FoodProps_CuredSausages.description>Salsiccia stagionata su una barra di legno in cucina. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_FoodProps_CuredSausages.description>
+  <TB_FoodProps_CuredSausagesSingle.label>anello di salsiccia</TB_FoodProps_CuredSausagesSingle.label>
+  <TB_FoodProps_CuredSausagesSingle.description>Salsiccia stagionata su una barra di legno in cucina. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_FoodProps_CuredSausagesSingle.description>
+  <TB_FoodProps_CuredSausagesThree.label>tre anelli di salsiccia</TB_FoodProps_CuredSausagesThree.label>
+  <TB_FoodProps_CuredSausagesThree.description>Salsiccia stagionata su una barra di legno in cucina. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_FoodProps_CuredSausagesThree.description>
+  <TB_FoodProps_CuredSausagesMixed.label>salsicce miste</TB_FoodProps_CuredSausagesMixed.label>
+  <TB_FoodProps_CuredSausagesMixed.description>Salsiccia stagionata su una barra di legno in cucina. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_FoodProps_CuredSausagesMixed.description>
+  <TB_FoodProps_VegetableBasket.label>cesto di ravanelli</TB_FoodProps_VegetableBasket.label>
+  <TB_FoodProps_VegetableBasket.description>Un cesto basso di vimini pieno di ravanelli per la mensola della cucina.</TB_FoodProps_VegetableBasket.description>
+  <TB_FoodProps_OliveDish.label>piattino di olive</TB_FoodProps_OliveDish.label>
+  <TB_FoodProps_OliveDish.description>Olive nere o verdi su un piattino.</TB_FoodProps_OliveDish.description>
+</LanguageData>

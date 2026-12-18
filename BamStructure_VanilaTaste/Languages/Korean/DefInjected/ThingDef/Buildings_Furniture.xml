@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BamHammock.label>해먹</BamHammock.label>
+  <BamHammock.description>아늑한 천을 나무 프레임에 달아놓은 침대입니다.</BamHammock.description>
+  <WoodBed.label>침대</WoodBed.label>
+  <WoodBed.description>아늑한 매트리스와 천으로 덮여있는 나무 침대입니다.</WoodBed.description>
+  <WoodDoubleBed.label>큰 침대</WoodDoubleBed.label>
+  <WoodDoubleBed.description>간단한 2인용 나무 침대입니다.</WoodDoubleBed.description>
+  <GoldRoyalBed.label>고급 침대</GoldRoyalBed.label>
+  <GoldRoyalBed.description>금으로 장식까지 한, 높으신 분들을 위한 호화로운 금 침대입니다. 매우 편하고 두 명까지 누울 수 있습니다.</GoldRoyalBed.description>
+  <BamSleepingBag.label>미라형 침낭</BamSleepingBag.label>
+  <BamSleepingBag.description>천이나 가죽으로 만들어 바닥에 놓는 간단한 침대입니다. 가볍고, 말아서 쉽게 운반할 수 있지만 고정식 침대처럼 편하진 않습니다.</BamSleepingBag.description>
+  <SchoolChair.label>교실 의자</SchoolChair.label>
+  <SchoolChair.description>사람들이 앉을 수 있는 불편하고 매력적인 의자입니다.</SchoolChair.description>
+  <RoundStool.label>둥근 의자</RoundStool.label>
+  <RoundStool.description>앉을 수 있는 둥근 받침대입니다.</RoundStool.description>
+  <LinkedTable.label>조립형 식탁</LinkedTable.label>
+  <LinkedTable.description>의자가 있으면 여기서 밥을 먹습니다.</LinkedTable.description>
+  <LinkedCoveredTable.label>조립형 천 덮인 식탁</LinkedCoveredTable.label>
+  <LinkedCoveredTable.description>의자가 있으면 여기서 밥을 먹습니다.</LinkedCoveredTable.description>
+  <LinkedPlantPotRound.label>조립형 둥근 화분</LinkedPlantPotRound.label>
+  <LinkedPlantPotRound.description>꽃으로 주변 사람들의 기분을 좋게 만듭니다.</LinkedPlantPotRound.description>
+  <LinkedPlantPotSquare.label>조립형 각진 화분</LinkedPlantPotSquare.label>
+  <LinkedPlantPotSquare.description>꽃으로 주변 사람들의 기분을 좋게 만듭니다.</LinkedPlantPotSquare.description>
+  <ElectricFan.label>선풍기</ElectricFan.label>
+  <ElectricFan.description>전기를 사용해 작은 영역에 바람을 일으키는 선풍기입니다.</ElectricFan.description>
+  <SimpleStreetLamp.label>가로등</SimpleStreetLamp.label>
+  <SimpleStreetLamp.description>넓은 야외 공간에서 보기엔 좋은 아주 어두운 전등입니다.</SimpleStreetLamp.description>
+  <Window.label>창문</Window.label>
+  <Window.description>작은 빛을 내는 창문입니다. 벽에 설치할 수 있습니다.</Window.description>
+</LanguageData>

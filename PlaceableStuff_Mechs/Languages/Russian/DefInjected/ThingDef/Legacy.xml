@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_WorkshopStool.label>полимерный табурет</TB_ColonyProps_WorkshopStool.label>
+  <TB_ColonyProps_WorkshopStool.description>Табурет с синим сиденьем на трёх толстых ножках.</TB_ColonyProps_WorkshopStool.description>
+  <TB_ColonyProps_SupplyTote.label>контейнер с замком</TB_ColonyProps_SupplyTote.label>
+  <TB_ColonyProps_SupplyTote.description>Бирюзовый ящик с жёлтой застёжкой и утопленными ручками.</TB_ColonyProps_SupplyTote.description>
+  <TB_ColonyProps_DrainCover.label>решётка стока</TB_ColonyProps_DrainCover.label>
+  <TB_ColonyProps_DrainCover.description>Плоская стальная решётка с утопленными винтами.</TB_ColonyProps_DrainCover.description>
+</LanguageData>

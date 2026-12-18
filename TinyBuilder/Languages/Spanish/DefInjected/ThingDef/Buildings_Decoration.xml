@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TinyDish.label>plato redondo</TinyDish.label>
+  <TinyDishSquare.label>plato cuadrado</TinyDishSquare.label>
+  <TinySpoon.label>cuchara</TinySpoon.label>
+  <TinyKnife.label>cuchillo</TinyKnife.label>
+  <TinyFork.label>tenedor</TinyFork.label>
+  <TinyChopStick.label>palillos</TinyChopStick.label>
+  <TinyScissors.label>tijeras</TinyScissors.label>
+  <TinyMug.label>taza grande</TinyMug.label>
+  <TinyTeaCup_Orient.label>taza de té oriental</TinyTeaCup_Orient.label>
+  <TinyTeaCup_Occident.label>taza de té occidental</TinyTeaCup_Occident.label>
+  <TinyWineGlass.label>copa de vino</TinyWineGlass.label>
+  <TinyNapkinBox.label>servilletero</TinyNapkinBox.label>
+  <TinyCuttingBoard.label>tabla de cortar</TinyCuttingBoard.label>
+  <TinyBook.label>libro</TinyBook.label>
+  <TinyBookVertical.label>libro de pie</TinyBookVertical.label>
+  <TinyBookOpen.label>libro abierto</TinyBookOpen.label>
+  <TinyBookDown.label>libro boca abajo</TinyBookDown.label>
+  <TinyBookend.label>sujetalibros</TinyBookend.label>
+  <TinyBallPointPen.label>bolígrafo</TinyBallPointPen.label>
+  <TinyPencil.label>lápiz</TinyPencil.label>
+  <TinyPillow.label>almohada grande</TinyPillow.label>
+  <TinyPillowSmall.label>almohada pequeña</TinyPillowSmall.label>
+  <TinyPlantPotFlower.label>maceta con flores</TinyPlantPotFlower.label>
+  <TinyPlantPotPlant.label>planta en maceta</TinyPlantPotPlant.label>
+  <TinyBeerBottle.label>botella de cerveza</TinyBeerBottle.label>
+  <TinyWineBottle.label>botella de vino</TinyWineBottle.label>
+  <TinyCylinder_Black.label>cilindro negro</TinyCylinder_Black.label>
+  <TinyCylinder_White.label>cilindro blanco</TinyCylinder_White.label>
+  <TinyTube.label>tubo</TinyTube.label>
+  <TinyLipStick.label>pintalabios</TinyLipStick.label>
+  <TinyDiffuser.label>difusor de aromas</TinyDiffuser.label>
+  <TinyPortraitRound.label>retrato redondo</TinyPortraitRound.label>
+  <TinyPortraitRound.description>Pequeño retrato redondo de pared. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TinyPortraitRound.description>
+  <TinyPortraitSquare.label>retrato cuadrado</TinyPortraitSquare.label>
+  <TinyPortraitSquare.description>Pequeño retrato cuadrado de pared. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TinyPortraitSquare.description>
+  <TinyLandscapetSquare.label>paisaje enmarcado</TinyLandscapetSquare.label>
+  <TinyLandscapetSquare.description>Paisaje enmarcado para la pared. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TinyLandscapetSquare.description>
+  <TinyPhone.label>teléfono móvil</TinyPhone.label>
+  <RecessedLight.label>luz empotrada</RecessedLight.label>
+  <TinyDeskLamp.label>lámpara de escritorio</TinyDeskLamp.label>
+  <TinyCandle.label>vela</TinyCandle.label>
+</LanguageData>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_NoticeFrame.label>tablón con chinchetas</TB_ColonyProps_NoticeFrame.label>
+  <TB_ColonyProps_NoticeFrame.description>Tablón metálico con marcas de seguridad. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_ColonyProps_NoticeFrame.description>
+  <TB_ColonyProps_NoticeFrameMedical.label>tablón de enfermería</TB_ColonyProps_NoticeFrameMedical.label>
+  <TB_ColonyProps_NoticeFrameMedical.description>Tablón metálico con marcas de seguridad. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_ColonyProps_NoticeFrameMedical.description>
+  <TB_ColonyProps_NoticeFrameMemos.label>tablón de notas adhesivas</TB_ColonyProps_NoticeFrameMemos.label>
+  <TB_ColonyProps_NoticeFrameMemos.description>Tablón metálico con marcas de seguridad. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_ColonyProps_NoticeFrameMemos.description>
+  <TB_ColonyProps_NoticeFrameMap.label>tablón con mapa de la colonia</TB_ColonyProps_NoticeFrameMap.label>
+  <TB_ColonyProps_NoticeFrameMap.description>Tablón metálico con marcas de seguridad. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_ColonyProps_NoticeFrameMap.description>
+  <TB_ColonyProps_ColonyPennant.label>banderín bicolor</TB_ColonyProps_ColonyPennant.label>
+  <TB_ColonyProps_ColonyPennant.description>Banderín corto de tela fijado con pinzas a una barra. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_ColonyProps_ColonyPennant.description>
+  <TB_ColonyProps_ColonyPennantChevrons.label>banderín con galón</TB_ColonyProps_ColonyPennantChevrons.label>
+  <TB_ColonyProps_ColonyPennantChevrons.description>Banderín corto de tela fijado con pinzas a una barra. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_ColonyProps_ColonyPennantChevrons.description>
+  <TB_ColonyProps_ColonyPennantStar.label>banderín con estrella</TB_ColonyProps_ColonyPennantStar.label>
+  <TB_ColonyProps_ColonyPennantStar.description>Banderín corto de tela fijado con pinzas a una barra. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_ColonyProps_ColonyPennantStar.description>
+  <TB_ColonyProps_ColonyPennantBolt.label>banderín con rayo</TB_ColonyProps_ColonyPennantBolt.label>
+  <TB_ColonyProps_ColonyPennantBolt.description>Banderín corto de tela fijado con pinzas a una barra. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_ColonyProps_ColonyPennantBolt.description>
+  <TB_ColonyProps_UtilitySconce.label>aplique de trabajo</TB_ColonyProps_UtilitySconce.label>
+  <TB_ColonyProps_UtilitySconce.description>Aplique eléctrico con difusor de color ajustable. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_ColonyProps_UtilitySconce.description>
+  <TB_ColonyProps_BunkBlanket.label>manta de litera doblada</TB_ColonyProps_BunkBlanket.label>
+  <TB_ColonyProps_BunkBlanket.description>Manta con borde azul. Gira para cambiar el pliegue o el dibujo.</TB_ColonyProps_BunkBlanket.description>
+  <TB_ColonyProps_RubberRunner.label>alfombrilla estriada</TB_ColonyProps_RubberRunner.label>
+  <TB_ColonyProps_RubberRunner.description>Alfombrilla estriada con una franja pintada en la esquina.</TB_ColonyProps_RubberRunner.description>
+  <TB_ColonyProps_CupTray.label>bandeja y taza esmaltada</TB_ColonyProps_CupTray.label>
+  <TB_ColonyProps_CupTray.description>Una taza verde en una bandeja pequeña.</TB_ColonyProps_CupTray.description>
+  <TB_ColonyProps_WorkGloves.label>guantes de trabajo</TB_ColonyProps_WorkGloves.label>
+  <TB_ColonyProps_WorkGloves.description>Un par de guantes de protección extendidos junto a las herramientas.</TB_ColonyProps_WorkGloves.description>
+  <TB_ColonyProps_ToyRover.label>vehículo explorador de cuerda</TB_ColonyProps_ToyRover.label>
+  <TB_ColonyProps_ToyRover.description>Juguete de cuerda que se desplaza sobre orugas.</TB_ColonyProps_ToyRover.description>
+  <TB_ColonyProps_ColonyRadio.label>radio de mesa</TB_ColonyProps_ColonyRadio.label>
+  <TB_ColonyProps_ColonyRadio.description>Receptor bajo con dial ámbar y antena.</TB_ColonyProps_ColonyRadio.description>
+</LanguageData>

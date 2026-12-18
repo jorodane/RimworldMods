@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RusticLoaf.label>pan en tabla</TB_FoodProps_RusticLoaf.label>
+  <TB_FoodProps_RusticLoaf.description>Pan rústico sobre una tabla, entero o en rebanadas.</TB_FoodProps_RusticLoaf.description>
+  <TB_FoodProps_CheeseWheel.label>queso cortado</TB_FoodProps_CheeseWheel.label>
+  <TB_FoodProps_CheeseWheel.description>Rueda de queso cortada en cuñas de varios tamaños.</TB_FoodProps_CheeseWheel.description>
+  <TB_FoodProps_Porridge.label>cuenco de avena cocida</TB_FoodProps_Porridge.label>
+  <TB_FoodProps_Porridge.description>Avena cocida espesas. Gira para elegir el acompañamiento o el cuenco casi vacío.</TB_FoodProps_Porridge.description>
+  <TB_FoodProps_HandPie.label>empanadilla dorada</TB_FoodProps_HandPie.label>
+  <TB_FoodProps_HandPie.description>Empanadilla entera o cortada sobre un plato de madera.</TB_FoodProps_HandPie.description>
+  <TB_FoodProps_HoneyPot.label>tarro de miel</TB_FoodProps_HoneyPot.label>
+  <TB_FoodProps_HoneyPot.description>Un pequeño tarro amarillo de miel.</TB_FoodProps_HoneyPot.description>
+  <TB_FoodProps_ApplePlate.label>plato de manzanas</TB_FoodProps_ApplePlate.label>
+  <TB_FoodProps_ApplePlate.description>Manzanas enteras o cortadas en un plato.</TB_FoodProps_ApplePlate.description>
+  <TB_FoodProps_BerryTart.label>tarta de bayas</TB_FoodProps_BerryTart.label>
+  <TB_FoodProps_BerryTart.description>Tarta dorada. Gira para elegir bayas variadas, fresas, arándanos o una tarta a la que le falta una porción.</TB_FoodProps_BerryTart.description>
+  <TB_FoodProps_ButterDish.label>mantequillera</TB_FoodProps_ButterDish.label>
+  <TB_FoodProps_ButterDish.description>Un platillo para servir mantequilla.</TB_FoodProps_ButterDish.description>
+  <TB_FoodProps_RoastVegetables.label>plato de verduras asadas</TB_FoodProps_RoastVegetables.label>
+  <TB_FoodProps_RoastVegetables.description>Zanahorias y otras raíces asadas en un plato de cerámica clara.</TB_FoodProps_RoastVegetables.description>
+  <TB_FoodProps_GarlicBraid.label>ristra de ajos</TB_FoodProps_GarlicBraid.label>
+  <TB_FoodProps_GarlicBraid.description>Ajos secándose en un gancho de cocina. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_FoodProps_GarlicBraid.description>
+  <TB_FoodProps_GarlicBraidPair.label>dos cabezas de ajo</TB_FoodProps_GarlicBraidPair.label>
+  <TB_FoodProps_GarlicBraidPair.description>Ajos secándose en un gancho de cocina. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_FoodProps_GarlicBraidPair.description>
+  <TB_FoodProps_GarlicBraidFour.label>ristra grande de ajos</TB_FoodProps_GarlicBraidFour.label>
+  <TB_FoodProps_GarlicBraidFour.description>Ajos secándose en un gancho de cocina. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_FoodProps_GarlicBraidFour.description>
+  <TB_FoodProps_GarlicBraidLeaves.label>ristra de ajos con hojas</TB_FoodProps_GarlicBraidLeaves.label>
+  <TB_FoodProps_GarlicBraidLeaves.description>Ajos secándose en un gancho de cocina. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_FoodProps_GarlicBraidLeaves.description>
+  <TB_FoodProps_CuredSausages.label>dos roscas de embutido</TB_FoodProps_CuredSausages.label>
+  <TB_FoodProps_CuredSausages.description>Embutido curado colgado de una barra de madera en la cocina. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_FoodProps_CuredSausages.description>
+  <TB_FoodProps_CuredSausagesSingle.label>rosca de embutido</TB_FoodProps_CuredSausagesSingle.label>
+  <TB_FoodProps_CuredSausagesSingle.description>Embutido curado colgado de una barra de madera en la cocina. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_FoodProps_CuredSausagesSingle.description>
+  <TB_FoodProps_CuredSausagesThree.label>tres roscas de embutido</TB_FoodProps_CuredSausagesThree.label>
+  <TB_FoodProps_CuredSausagesThree.description>Embutido curado colgado de una barra de madera en la cocina. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_FoodProps_CuredSausagesThree.description>
+  <TB_FoodProps_CuredSausagesMixed.label>embutidos variados</TB_FoodProps_CuredSausagesMixed.label>
+  <TB_FoodProps_CuredSausagesMixed.description>Embutido curado colgado de una barra de madera en la cocina. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_FoodProps_CuredSausagesMixed.description>
+  <TB_FoodProps_VegetableBasket.label>cesta de rábanos</TB_FoodProps_VegetableBasket.label>
+  <TB_FoodProps_VegetableBasket.description>Cesta baja de mimbre con rábanos para el estante de cocina.</TB_FoodProps_VegetableBasket.description>
+  <TB_FoodProps_OliveDish.label>platillo de aceitunas</TB_FoodProps_OliveDish.label>
+  <TB_FoodProps_OliveDish.description>Aceitunas negras o verdes en un platillo.</TB_FoodProps_OliveDish.description>
+</LanguageData>

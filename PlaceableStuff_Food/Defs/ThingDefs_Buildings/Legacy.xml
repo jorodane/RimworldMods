@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--Previous save references. These definitions have no build designators.-->
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_FoodProps_VegetableCrate</defName>
+    <label>root vegetable crate</label>
+    <description>A small floor crate full of root vegetables and leafy tops.</description>
+    <rotatable>false</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/VegetableCrate</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.81,0.81)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.235</uiIconScale>
+    <costList>
+      <WoodLog>3</WoodLog>
+      <RawPotatoes>4</RawPotatoes>
+    </costList>
+    <statBases>
+      <WorkToBuild>160</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>1.22</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_FoodProps_WaterCanister</defName>
+    <label>water canister</label>
+    <description>A molded blue floor canister with a heavy carry handle.</description>
+    <rotatable>false</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/WaterCanister</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.76,0.76)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.316</uiIconScale>
+    <costList>
+      <Steel>4</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>153</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>1.14</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+  </ThingDef>
+</Defs>

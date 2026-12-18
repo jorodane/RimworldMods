@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DartBoard.label>bersaglio per freccette</DartBoard.label>
+  <DartBoard.description>Si lanciano freccette contro un bersaglio tondo a parete per fare punti. Diverte e allena il tiro.</DartBoard.description>
+  <RoundMirror.label>specchio rotondo</RoundMirror.label>
+  <RoundMirror.description>Uno specchio rotondo. Le persone avvenenti a volte si divertono a curare il proprio aspetto.</RoundMirror.description>
+  <SquareMirror.label>specchio quadrato</SquareMirror.label>
+  <SquareMirror.description>Uno specchio quadrato. Le persone avvenenti a volte si divertono a curare il proprio aspetto.</SquareMirror.description>
+</LanguageData>

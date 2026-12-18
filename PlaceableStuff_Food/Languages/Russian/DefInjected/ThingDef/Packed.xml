@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_DrinkCarton.label>пакет молока с крышкой</TB_FoodProps_DrinkCarton.label>
+  <TB_FoodProps_DrinkCarton.description>Пакет молока с винтовой крышкой на наклонной грани.</TB_FoodProps_DrinkCarton.description>
+  <TB_FoodProps_DrinkCartonSealed.label>закрытый пакет молока</TB_FoodProps_DrinkCartonSealed.label>
+  <TB_FoodProps_DrinkCartonSealed.description>Синий пакет молока с запечатанным верхним швом.</TB_FoodProps_DrinkCartonSealed.description>
+  <TB_FoodProps_DrinkCartonStraw.label>молоко с трубочкой</TB_FoodProps_DrinkCartonStraw.label>
+  <TB_FoodProps_DrinkCartonStraw.description>Полосатая трубочка вставлена в открытый носик синего пакета молока.</TB_FoodProps_DrinkCartonStraw.description>
+  <TB_FoodProps_DrinkCartonOpen.label>открытый пакет молока</TB_FoodProps_DrinkCartonOpen.label>
+  <TB_FoodProps_DrinkCartonOpen.description>Сгиб синего пакета вытянут наружу, чтобы наливать молоко.</TB_FoodProps_DrinkCartonOpen.description>
+  <TB_FoodProps_DriedFruitPouch.label>пакет кураги</TB_FoodProps_DriedFruitPouch.label>
+  <TB_FoodProps_DriedFruitPouch.description>Запечатанный пакет лежит плашмя. Сухофрукты видны сквозь упаковку.</TB_FoodProps_DriedFruitPouch.description>
+  <TB_FoodProps_DriedFruitPouchBerries.label>пакет сушёных ягод</TB_FoodProps_DriedFruitPouchBerries.label>
+  <TB_FoodProps_DriedFruitPouchBerries.description>Запечатанный пакет лежит плашмя. Сухофрукты видны сквозь упаковку.</TB_FoodProps_DriedFruitPouchBerries.description>
+  <TB_FoodProps_DriedFruitPouchPineapple.label>пакет сушёных ананасов</TB_FoodProps_DriedFruitPouchPineapple.label>
+  <TB_FoodProps_DriedFruitPouchPineapple.description>Запечатанный пакет лежит плашмя. Сухофрукты видны сквозь упаковку.</TB_FoodProps_DriedFruitPouchPineapple.description>
+  <TB_FoodProps_DriedFruitPouchKiwi.label>пакет сушёного киви</TB_FoodProps_DriedFruitPouchKiwi.label>
+  <TB_FoodProps_DriedFruitPouchKiwi.description>Запечатанный пакет лежит плашмя. Сухофрукты видны сквозь упаковку.</TB_FoodProps_DriedFruitPouchKiwi.description>
+  <TB_FoodProps_ProteinBars.label>два протеиновых батончика</TB_FoodProps_ProteinBars.label>
+  <TB_FoodProps_ProteinBars.description>Быстрый перекус для долгой смены, оставленный на стойке.</TB_FoodProps_ProteinBars.description>
+  <TB_FoodProps_ProteinBarsSingle.label>протеиновый батончик</TB_FoodProps_ProteinBarsSingle.label>
+  <TB_FoodProps_ProteinBarsSingle.description>Быстрый перекус для долгой смены, оставленный на стойке.</TB_FoodProps_ProteinBarsSingle.description>
+  <TB_FoodProps_ProteinBarsStack.label>стопка протеиновых батончиков</TB_FoodProps_ProteinBarsStack.label>
+  <TB_FoodProps_ProteinBarsStack.description>Быстрый перекус для долгой смены, оставленный на стойке.</TB_FoodProps_ProteinBarsStack.description>
+  <TB_FoodProps_ProteinBarsOpen.label>батончик без обёртки</TB_FoodProps_ProteinBarsOpen.label>
+  <TB_FoodProps_ProteinBarsOpen.description>Быстрый перекус для долгой смены, оставленный на стойке.</TB_FoodProps_ProteinBarsOpen.description>
+  <TB_FoodProps_SmokedFish.label>две копчёные рыбы</TB_FoodProps_SmokedFish.label>
+  <TB_FoodProps_SmokedFish.description>Копчёная рыба на листе бумаги. Поверните лист вдоль края стола.</TB_FoodProps_SmokedFish.description>
+  <TB_FoodProps_SmokedFishSingle.label>копчёная рыба</TB_FoodProps_SmokedFishSingle.label>
+  <TB_FoodProps_SmokedFishSingle.description>Копчёная рыба на листе бумаги. Поверните лист вдоль края стола.</TB_FoodProps_SmokedFishSingle.description>
+  <TB_FoodProps_SmokedFishThree.label>три копчёные рыбы</TB_FoodProps_SmokedFishThree.label>
+  <TB_FoodProps_SmokedFishThree.description>Копчёная рыба на листе бумаги. Поверните лист вдоль края стола.</TB_FoodProps_SmokedFishThree.description>
+  <TB_FoodProps_SmokedFishOpposed.label>рыба валетом</TB_FoodProps_SmokedFishOpposed.label>
+  <TB_FoodProps_SmokedFishOpposed.description>Копчёная рыба на листе бумаги. Поверните лист вдоль края стола.</TB_FoodProps_SmokedFishOpposed.description>
+</LanguageData>

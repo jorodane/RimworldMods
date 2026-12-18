@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BuildingBase" Name="RoofBase" Abstract="True">
+    <thingClass>RoofsOnRoofs.Building_Roof</thingClass>
+    <category>Building</category>
+    <altitudeLayer>PawnState</altitudeLayer>
+    <passability>Standable</passability>
+    <pathCost>0</pathCost>
+    <coversFloor>false</coversFloor>
+    <clearBuildingArea>false</clearBuildingArea>
+    <noRightClickDraftAttack>true</noRightClickDraftAttack>
+    <tickerType>Never</tickerType>
+    <designationCategory>DesignationCategory_Roofs</designationCategory>
+    <canOverlapZones>true</canOverlapZones>
+    <selectable>false</selectable>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0.0</Flammability>
+    </statBases>
+    <building>
+      <paintable>true</paintable>
+      <isEdifice>false</isEdifice>
+    </building>
+    <placeWorkers>
+      <li>RoofsOnRoofs.Placeworker_Roof</li>
+    </placeWorkers>
+  </ThingDef>
+
+	<!-- Wall Side -->
+	<ThingDef Abstract="true" ParentName="RoofBase" Name="WallSidePatchBase">
+		<uiOrder>5000</uiOrder>
+		<altitudeLayer>PawnUnused</altitudeLayer>
+		<rotatable>true</rotatable>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<replaceTags>
+			<li>WallSidePatch</li>
+		</replaceTags>
+		<graphicData>
+			<graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawOffset>(0,0.1,0)</drawOffset>
+		</graphicData>
+		<costStuffCount>1</costStuffCount>
+		<stuffCategories>
+			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+	</ThingDef>
+
+	<ThingDef Abstract="True" ParentName="RoofBase" Name="Roof_WallSideBase">
+		<uiOrder>1000</uiOrder>
+		<altitudeLayer>PawnUnused</altitudeLayer>
+		<drawStyleCategory>Floors</drawStyleCategory>
+		<replaceTags>
+			<li>WallSide</li>
+		</replaceTags>
+		<graphicData>
+			<graphicClass>RoofsOnRoofs.Graphic_Appearances_MultiColored</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<linkType>Basic</linkType>
+			<linkFlags>
+				<li>Custom8</li>
+			</linkFlags>
+		</graphicData>
+		<rotatable>false</rotatable>
+		<costStuffCount>1</costStuffCount>
+		<stuffCategories>
+			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
+		</stuffCategories>
+		<building>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Roof/WallSide_Blueprint_Atlas</texPath>
+			</blueprintGraphicData>
+		</building>
+	</ThingDef>
+
+	<!-- Roof -->
+
+	<ThingDef Abstract="true" ParentName="RoofBase" Name="Roof_Linked">
+		<drawStyleCategory>Floors</drawStyleCategory>
+		<uiOrder>2000</uiOrder>
+		<replaceTags>
+			<li>Roof</li>
+		</replaceTags>
+		<graphicData>
+			<graphicClass>RoofsOnRoofs.Graphic_Appearances_MultiColored</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<linkType>Basic</linkType>
+		</graphicData>
+		<rotatable>false</rotatable>
+		<costStuffCount>1</costStuffCount>
+		<stuffCategories>
+			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+	</ThingDef>
+	<ThingDef Abstract="true" ParentName="Roof_Linked" Name="Roof_Linked_LeftSide">
+		<graphicData>
+			<linkFlags>
+				<li>Custom9</li>
+			</linkFlags>
+		</graphicData>
+	</ThingDef>
+	<ThingDef Abstract="true" ParentName="Roof_Linked" Name="Roof_Linked_BothSide">
+		<graphicData>
+			<linkFlags>
+				<li>Custom9</li>
+				<li>Custom10</li>
+			</linkFlags>
+		</graphicData>
+	</ThingDef>
+	<ThingDef Abstract="true" ParentName="Roof_Linked" Name="Roof_Linked_RightSide">
+		<graphicData>
+			<linkFlags>
+				<li>Custom10</li>
+			</linkFlags>
+		</graphicData>
+	</ThingDef>
+
+
+	
+	<!-- Wall Side Decoration -->
+	<ThingDef Abstract="true" ParentName="RoofBase" Name="WallSideDecorationBase">
+		<uiOrder>6000</uiOrder>
+		<rotatable>true</rotatable>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<replaceTags>
+			<li>WallSidePatch</li>
+		</replaceTags>
+		<graphicData>
+			<drawOffset>(0,0.1,0)</drawOffset>
+		</graphicData>
+	</ThingDef>
+
+	<!-- Roof Decoration -->
+	<ThingDef Abstract="true" ParentName="RoofBase" Name="RoofDecorationBase">
+		<uiOrder>7000</uiOrder>
+		<rotatable>true</rotatable>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<replaceTags>
+			<li>RoofPatch</li>
+		</replaceTags>
+		<graphicData>
+			<drawOffset>(0,0.2,0)</drawOffset>
+		</graphicData>
+	</ThingDef>
+</Defs>

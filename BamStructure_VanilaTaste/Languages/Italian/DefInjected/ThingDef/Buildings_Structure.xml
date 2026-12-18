@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HalfHeightWall.label>muretto</HalfHeightWall.label>
+  <HalfHeightWall.description>Blocca il passaggio e sostiene il tetto. Può reggere un oggetto.</HalfHeightWall.description>
+  <HalfWoodWall.label>muro con finiture in legno</HalfWoodWall.label>
+  <HalfWoodWall.description>Muro decorato in legno. Blocca il passaggio e sostiene il tetto.</HalfWoodWall.description>
+  <GlassWall.label>parete di vetro</GlassWall.label>
+  <GlassWall.description>Parete con una fascia centrale in vetro. Blocca il passaggio e sostiene il tetto.</GlassWall.description>
+  <GlassWallOutside.label>parete esterna di vetro</GlassWallOutside.label>
+  <GlassWallOutside.description>Per il bordo esterno di grandi pareti in vetro.</GlassWallOutside.description>
+  <FenceLight.label>staccionata illuminata</FenceLight.label>
+  <FenceLight.description>Recinzione illuminata che alcuni animali possono superare. I predatori non cacciano oltre la staccionata, ma possono entrare.</FenceLight.description>
+  <FenceAutoLightGate.label>cancello automatico con luce</FenceAutoLightGate.label>
+  <FenceAutoLightGate.description>Trattiene alcuni animali e ne consente il passaggio con gli addestratori. Con la corrente illumina e non rallenta le persone.</FenceAutoLightGate.description>
+  <GlassDoor.label>porta di vetro</GlassDoor.label>
+  <GlassDoor.description>Divide le stanze. L'apertura manuale rallenta il passaggio in base al materiale.</GlassDoor.description>
+  <GlassAutodoor.label>porta automatica di vetro</GlassAutodoor.label>
+  <GlassAutodoor.description>Divide le stanze. Se alimentata, si apre automaticamente senza rallentare il passaggio.</GlassAutodoor.description>
+</LanguageData>

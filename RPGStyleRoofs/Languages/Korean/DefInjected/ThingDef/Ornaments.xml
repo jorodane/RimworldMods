@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_Chimney.label>벽돌 굴뚝</ClassicRPG_Chimney.label>
+  <ClassicRPG_Chimney.description>굴뚝 밑단을 금속판으로 감쌌습니다. 회전으로 평면(남), 왼쪽 경사(서), 용마루(북), 오른쪽 경사(동) 중에서 고르세요.</ClassicRPG_Chimney.description>
+  <ClassicRPG_Dormer.label>박공 지붕창</ClassicRPG_Dormer.label>
+  <ClassicRPG_Dormer.description>호박색 창이 달린 작은 박공입니다. 용마루에 놓을 때는 앞쪽 끝에 맞추세요. 창 너머로 뒤에 있는 표면이 보입니다. 회전으로 평면(남), 왼쪽 경사(서), 용마루(북), 오른쪽 경사(동) 중에서 고르세요.</ClassicRPG_Dormer.description>
+  <ClassicRPG_Vane.label>풍향계</ClassicRPG_Vane.label>
+  <ClassicRPG_Vane.description>수탉은 평면, 배는 왼쪽 경사, 제비는 용마루, 초승달은 오른쪽 경사에 맞습니다. 회전으로 받침을 고르세요.</ClassicRPG_Vane.description>
+  <ClassicRPG_Belfry.label>작은 종탑</ClassicRPG_Belfry.label>
+  <ClassicRPG_Belfry.description>두 기둥 사이에 작은 금빛 종을 달았습니다. 평면이나 용마루에서는 맨 위 칸에 놓으세요. 회전으로 평면(남), 왼쪽 경사(서), 용마루(북), 오른쪽 경사(동) 중에서 고르세요.</ClassicRPG_Belfry.description>
+  <ClassicRPG_Shutters.label>덧문 창</ClassicRPG_Shutters.label>
+  <ClassicRPG_Shutters.description>벽면 한 칸을 대신하는 경첩 달린 창입니다. 유리의 반사광 사이로 뒤가 보입니다. 회전으로 모양을 고르세요.</ClassicRPG_Shutters.description>
+  <ClassicRPG_RoseWindow.label>원형 색유리창</ClassicRPG_RoseWindow.label>
+  <ClassicRPG_RoseWindow.description>벽면 한 칸을 대신하는 돌 창틀입니다. 색유리와 금빛 문양 사이로 뒤가 보입니다. 회전으로 모양을 고르세요.</ClassicRPG_RoseWindow.description>
+  <ClassicRPG_TownClock.label>시계탑 문자판</ClassicRPG_TownClock.label>
+  <ClassicRPG_TownClock.description>문자판 양쪽을 고정하고 아래에 받침을 댔습니다. 시곗바늘은 움직이지 않습니다. 회전으로 모양을 고르세요.</ClassicRPG_TownClock.description>
+  <ClassicRPG_Awning.label>줄무늬 차양</ClassicRPG_Awning.label>
+  <ClassicRPG_Awning.description>출입구에서 한 칸 위에 가로대를 고정하세요. 줄무늬 차양이 정면으로 펼쳐집니다. 회전으로 모양을 고르세요.</ClassicRPG_Awning.description>
+  <ClassicRPG_TradeSign.label>가게 간판</ClassicRPG_TradeSign.label>
+  <ClassicRPG_TradeSign.description>가로대에 고리 두 개로 매단 간판입니다. 맥주잔, 빵, 달, 물고기 중에서 고릅니다. 회전으로 모양을 고르세요.</ClassicRPG_TradeSign.description>
+  <ClassicRPG_Sconce.label>벽걸이 등 장식</ClassicRPG_Sconce.label>
+  <ClassicRPG_Sconce.description>벽에 고정한 금속판 앞에 등을 달았습니다. 주변을 밝히지 않습니다. 회전으로 모양을 고르세요.</ClassicRPG_Sconce.description>
+  <ClassicRPG_WindowBox.label>창가 꽃상자</ClassicRPG_WindowBox.label>
+  <ClassicRPG_WindowBox.description>창문 바로 아래 칸에 놓으면 받침쇠에 얹은 꽃상자가 창턱에 맞습니다. 빨강, 흰색, 파랑, 분홍 꽃 중에서 고릅니다. 회전으로 모양을 고르세요.</ClassicRPG_WindowBox.description>
+  <ClassicRPG_Pennant.label>문장 깃발</ClassicRPG_Pennant.label>
+  <ClassicRPG_Pennant.description>양쪽 끝을 벽에 고정한 봉에 깃발을 걸었습니다. 왕관, 해, 나무, 별 중에서 고릅니다. 회전으로 모양을 고르세요.</ClassicRPG_Pennant.description>
+</LanguageData>

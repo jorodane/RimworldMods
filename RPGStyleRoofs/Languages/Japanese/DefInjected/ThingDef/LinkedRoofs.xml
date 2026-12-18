@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_LinkedRoof_DiagonalNW.label>うろこ瓦の屋根（左勾配）</ClassicRPG_LinkedRoof_DiagonalNW.label>
+  <ClassicRPG_LinkedRoof_DiagonalNW.description>丸い端の瓦を重ねた屋根。右に1列進むごとに1マス上げます。既存の屋根の上に設置します。</ClassicRPG_LinkedRoof_DiagonalNW.description>
+  <ClassicRPG_LinkedRoof_Flat.label>うろこ瓦の屋根（平面）</ClassicRPG_LinkedRoof_Flat.label>
+  <ClassicRPG_LinkedRoof_Flat.description>丸い端の瓦を重ねた屋根。両勾配の間や、幅の広い屋根に使います。既存の屋根の上に設置します。</ClassicRPG_LinkedRoof_Flat.description>
+  <ClassicRPG_LinkedRoof_DiagonalNE.label>うろこ瓦の屋根（右勾配）</ClassicRPG_LinkedRoof_DiagonalNE.label>
+  <ClassicRPG_LinkedRoof_DiagonalNE.description>丸い端の瓦を重ねた屋根。右に1列進むごとに1マス下げます。既存の屋根の上に設置します。</ClassicRPG_LinkedRoof_DiagonalNE.description>
+  <ClassicRPG_LinkedRoof_Corner.label>うろこ瓦の屋根（頂点）</ClassicRPG_LinkedRoof_Corner.label>
+  <ClassicRPG_LinkedRoof_Corner.description>丸い端の瓦を重ねた屋根。頂点や内側の切り欠きは隣の屋根に合わせて変化します。既存の屋根の上に設置します。</ClassicRPG_LinkedRoof_Corner.description>
+  <ClassicRPG_Lapboard_DiagonalNW.label>板葺き屋根（左勾配）</ClassicRPG_Lapboard_DiagonalNW.label>
+  <ClassicRPG_Lapboard_DiagonalNW.description>長い板を重ね、縁に深い影を落とした屋根。右に1列進むごとに1マス上げます。既存の屋根の上に設置します。</ClassicRPG_Lapboard_DiagonalNW.description>
+  <ClassicRPG_Lapboard_Flat.label>板葺き屋根（平面）</ClassicRPG_Lapboard_Flat.label>
+  <ClassicRPG_Lapboard_Flat.description>長い板を重ね、縁に深い影を落とした屋根。両勾配の間や、幅の広い屋根に使います。既存の屋根の上に設置します。</ClassicRPG_Lapboard_Flat.description>
+  <ClassicRPG_Lapboard_DiagonalNE.label>板葺き屋根（右勾配）</ClassicRPG_Lapboard_DiagonalNE.label>
+  <ClassicRPG_Lapboard_DiagonalNE.description>長い板を重ね、縁に深い影を落とした屋根。右に1列進むごとに1マス下げます。既存の屋根の上に設置します。</ClassicRPG_Lapboard_DiagonalNE.description>
+  <ClassicRPG_Lapboard_Corner.label>板葺き屋根（頂点）</ClassicRPG_Lapboard_Corner.label>
+  <ClassicRPG_Lapboard_Corner.description>長い板を重ね、縁に深い影を落とした屋根。頂点や内側の切り欠きは隣の屋根に合わせて変化します。既存の屋根の上に設置します。</ClassicRPG_Lapboard_Corner.description>
+  <ClassicRPG_Diamond_DiagonalNW.label>ひし形の石板屋根（左勾配）</ClassicRPG_Diamond_DiagonalNW.label>
+  <ClassicRPG_Diamond_DiagonalNW.description>先の尖った石板に明るい面取りを施した屋根。右に1列進むごとに1マス上げます。既存の屋根の上に設置します。</ClassicRPG_Diamond_DiagonalNW.description>
+  <ClassicRPG_Diamond_Flat.label>ひし形の石板屋根（平面）</ClassicRPG_Diamond_Flat.label>
+  <ClassicRPG_Diamond_Flat.description>先の尖った石板に明るい面取りを施した屋根。両勾配の間や、幅の広い屋根に使います。既存の屋根の上に設置します。</ClassicRPG_Diamond_Flat.description>
+  <ClassicRPG_Diamond_DiagonalNE.label>ひし形の石板屋根（右勾配）</ClassicRPG_Diamond_DiagonalNE.label>
+  <ClassicRPG_Diamond_DiagonalNE.description>先の尖った石板に明るい面取りを施した屋根。右に1列進むごとに1マス下げます。既存の屋根の上に設置します。</ClassicRPG_Diamond_DiagonalNE.description>
+  <ClassicRPG_Diamond_Corner.label>ひし形の石板屋根（頂点）</ClassicRPG_Diamond_Corner.label>
+  <ClassicRPG_Diamond_Corner.description>先の尖った石板に明るい面取りを施した屋根。頂点や内側の切り欠きは隣の屋根に合わせて変化します。既存の屋根の上に設置します。</ClassicRPG_Diamond_Corner.description>
+  <ClassicRPG_Ridge.label>棟包み</ClassicRPG_Ridge.label>
+  <ClassicRPG_Ridge.description>既存の屋根の両勾配の間に、棟飾りを縦一列に並べます。</ClassicRPG_Ridge.description>
+</LanguageData>

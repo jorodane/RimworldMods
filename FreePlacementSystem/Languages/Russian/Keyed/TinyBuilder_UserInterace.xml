@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TinyBuilderClear_Label>Очистить кэш</TinyBuilderClear_Label>
+  <TinyBuilderClear_Description>Удаляет ошибочные данные о положении объектов, чтобы их снова можно было размещать точно.</TinyBuilderClear_Description>
+  <TinyBuilderClear_Warning>Очистить кэш строительства? Смещения строящихся объектов могут сброситься.</TinyBuilderClear_Warning>
+  <TinyBuilderClear_Complete>Кэш строительства очищен.</TinyBuilderClear_Complete>
+  <TinyBuilderSelect_Label>Выбрать декор</TinyBuilderSelect_Label>
+  <TinyBuilderSelect_Description>Выбирает ближайшее к курсору украшение в этой клетке.</TinyBuilderSelect_Description>
+  <TinyBuilderSelect_NoTinyThing>В этой клетке нет украшений.</TinyBuilderSelect_NoTinyThing>
+  <TinyBuilderDeconstruct_Label>Убрать декор</TinyBuilderDeconstruct_Label>
+  <TinyBuilderDeconstruct_Description>Разбирает ближайшее к курсору украшение в этой клетке.</TinyBuilderDeconstruct_Description>
+  <TinyBuilderCancel_Label>Отменить постройку</TinyBuilderCancel_Label>
+  <TinyBuilderCancel_Description>Отменяет постройку ближайшего к курсору украшения в этой клетке.</TinyBuilderCancel_Description>
+</LanguageData>

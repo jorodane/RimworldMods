@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_RushRug.label>однотонный плетёный коврик</TB_MedievalProps_RushRug.label>
+  <TB_MedievalProps_RushRug.description>Овальный коврик из плетёных полос. При повороте узор сохраняется.</TB_MedievalProps_RushRug.description>
+  <TB_MedievalProps_RushRugRing.label>коврик с коричневым кольцом</TB_MedievalProps_RushRugRing.label>
+  <TB_MedievalProps_RushRugRing.description>Овальный коврик из плетёных полос. При повороте узор сохраняется.</TB_MedievalProps_RushRugRing.description>
+  <TB_MedievalProps_RushRugDoubleRing.label>коврик с синими кольцами</TB_MedievalProps_RushRugDoubleRing.label>
+  <TB_MedievalProps_RushRugDoubleRing.description>Овальный коврик из плетёных полос. При повороте узор сохраняется.</TB_MedievalProps_RushRugDoubleRing.description>
+  <TB_MedievalProps_RushRugDiamond.label>плетёный коврик с ромбом</TB_MedievalProps_RushRugDiamond.label>
+  <TB_MedievalProps_RushRugDiamond.description>Овальный коврик из плетёных полос. При повороте узор сохраняется.</TB_MedievalProps_RushRugDiamond.description>
+  <TB_MedievalProps_RushRugSun.label>плетёный коврик с солнцем</TB_MedievalProps_RushRugSun.label>
+  <TB_MedievalProps_RushRugSun.description>Овальный коврик из плетёных полос. При повороте узор сохраняется.</TB_MedievalProps_RushRugSun.description>
+  <TB_MedievalProps_OpenLedger.label>чистая книга учёта</TB_MedievalProps_OpenLedger.label>
+  <TB_MedievalProps_OpenLedger.description>Раскрытая книга учёта в переплёте. Поверните её к читателю.</TB_MedievalProps_OpenLedger.description>
+  <TB_MedievalProps_OpenLedgerRibbon.label>книга учёта с закладкой</TB_MedievalProps_OpenLedgerRibbon.label>
+  <TB_MedievalProps_OpenLedgerRibbon.description>Раскрытая книга учёта в переплёте. Поверните её к читателю.</TB_MedievalProps_OpenLedgerRibbon.description>
+  <TB_MedievalProps_OpenLedgerHerb.label>книга учёта с сушёной травой</TB_MedievalProps_OpenLedgerHerb.label>
+  <TB_MedievalProps_OpenLedgerHerb.description>Раскрытая книга учёта в переплёте. Поверните её к читателю.</TB_MedievalProps_OpenLedgerHerb.description>
+  <TB_MedievalProps_OpenLedgerMap.label>книга учёта с картой</TB_MedievalProps_OpenLedgerMap.label>
+  <TB_MedievalProps_OpenLedgerMap.description>Раскрытая книга учёта в переплёте. Поверните её к читателю.</TB_MedievalProps_OpenLedgerMap.description>
+  <TB_MedievalProps_OpenLedgerTally.label>книга учёта с отметками</TB_MedievalProps_OpenLedgerTally.label>
+  <TB_MedievalProps_OpenLedgerTally.description>Раскрытая книга учёта в переплёте. Поверните её к читателю.</TB_MedievalProps_OpenLedgerTally.description>
+  <TB_MedievalProps_DinnerCloth.label>скатерть с листьями по краю</TB_MedievalProps_DinnerCloth.label>
+  <TB_MedievalProps_DinnerCloth.description>Квадратная скатерть ручной работы. Вышивка поворачивается вместе с тканью.</TB_MedievalProps_DinnerCloth.description>
+  <TB_MedievalProps_DinnerClothLavender.label>скатерть с лавандой</TB_MedievalProps_DinnerClothLavender.label>
+  <TB_MedievalProps_DinnerClothLavender.description>Квадратная скатерть ручной работы. Вышивка поворачивается вместе с тканью.</TB_MedievalProps_DinnerClothLavender.description>
+  <TB_MedievalProps_DinnerClothZigzag.label>скатерть с зигзагами</TB_MedievalProps_DinnerClothZigzag.label>
+  <TB_MedievalProps_DinnerClothZigzag.description>Квадратная скатерть ручной работы. Вышивка поворачивается вместе с тканью.</TB_MedievalProps_DinnerClothZigzag.description>
+  <TB_MedievalProps_DinnerClothSun.label>скатерть с солнцем и ромашками</TB_MedievalProps_DinnerClothSun.label>
+  <TB_MedievalProps_DinnerClothSun.description>Квадратная скатерть ручной работы. Вышивка поворачивается вместе с тканью.</TB_MedievalProps_DinnerClothSun.description>
+  <TB_MedievalProps_DinnerClothStars.label>скатерть со звёздной каймой</TB_MedievalProps_DinnerClothStars.label>
+  <TB_MedievalProps_DinnerClothStars.description>Квадратная скатерть ручной работы. Вышивка поворачивается вместе с тканью.</TB_MedievalProps_DinnerClothStars.description>
+</LanguageData>

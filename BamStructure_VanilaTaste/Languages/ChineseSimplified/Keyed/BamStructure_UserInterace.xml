@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BamStructure_UseCategoryIntegration>合并到 BamStructure 分类（需重启）</BamStructure_UseCategoryIntegration>
+  <BamStructure_Use_Ownership_Color>显示所有者颜色</BamStructure_Use_Ownership_Color>
+  <BamStructure_Fan_Level_Desc>风力为{CurrentLevel}</BamStructure_Fan_Level_Desc>
+  <BamStructure_Fan_Button_Desc>调至{NextLevel}（当前为{CurrentLevel}）</BamStructure_Fan_Button_Desc>
+  <BamStructure_Fan_Gentle>微风</BamStructure_Fan_Gentle>
+  <BamStructure_Fan_Light>弱风</BamStructure_Fan_Light>
+  <BamStructure_Fan_Strong>强风</BamStructure_Fan_Strong>
+</LanguageData>

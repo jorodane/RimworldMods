@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_RushRug.label>素编地垫</TB_MedievalProps_RushRug.label>
+  <TB_MedievalProps_RushRug.description>用编带制成的椭圆地垫。旋转时编织图案保持不变。</TB_MedievalProps_RushRug.description>
+  <TB_MedievalProps_RushRugRing.label>棕环编织垫</TB_MedievalProps_RushRugRing.label>
+  <TB_MedievalProps_RushRugRing.description>用编带制成的椭圆地垫。旋转时编织图案保持不变。</TB_MedievalProps_RushRugRing.description>
+  <TB_MedievalProps_RushRugDoubleRing.label>蓝环编织垫</TB_MedievalProps_RushRugDoubleRing.label>
+  <TB_MedievalProps_RushRugDoubleRing.description>用编带制成的椭圆地垫。旋转时编织图案保持不变。</TB_MedievalProps_RushRugDoubleRing.description>
+  <TB_MedievalProps_RushRugDiamond.label>菱纹编织垫</TB_MedievalProps_RushRugDiamond.label>
+  <TB_MedievalProps_RushRugDiamond.description>用编带制成的椭圆地垫。旋转时编织图案保持不变。</TB_MedievalProps_RushRugDiamond.description>
+  <TB_MedievalProps_RushRugSun.label>太阳纹编织垫</TB_MedievalProps_RushRugSun.label>
+  <TB_MedievalProps_RushRugSun.description>用编带制成的椭圆地垫。旋转时编织图案保持不变。</TB_MedievalProps_RushRugSun.description>
+  <TB_MedievalProps_OpenLedger.label>空白账簿</TB_MedievalProps_OpenLedger.label>
+  <TB_MedievalProps_OpenLedger.description>摊在桌上的装订账簿。可转向读者。</TB_MedievalProps_OpenLedger.description>
+  <TB_MedievalProps_OpenLedgerRibbon.label>带书签的账簿</TB_MedievalProps_OpenLedgerRibbon.label>
+  <TB_MedievalProps_OpenLedgerRibbon.description>摊在桌上的装订账簿。可转向读者。</TB_MedievalProps_OpenLedgerRibbon.description>
+  <TB_MedievalProps_OpenLedgerHerb.label>夹着压干草药的账簿</TB_MedievalProps_OpenLedgerHerb.label>
+  <TB_MedievalProps_OpenLedgerHerb.description>摊在桌上的装订账簿。可转向读者。</TB_MedievalProps_OpenLedgerHerb.description>
+  <TB_MedievalProps_OpenLedgerMap.label>带地图的账簿</TB_MedievalProps_OpenLedgerMap.label>
+  <TB_MedievalProps_OpenLedgerMap.description>摊在桌上的装订账簿。可转向读者。</TB_MedievalProps_OpenLedgerMap.description>
+  <TB_MedievalProps_OpenLedgerTally.label>带计数符号的账簿</TB_MedievalProps_OpenLedgerTally.label>
+  <TB_MedievalProps_OpenLedgerTally.description>摊在桌上的装订账簿。可转向读者。</TB_MedievalProps_OpenLedgerTally.description>
+  <TB_MedievalProps_DinnerCloth.label>叶纹镶边桌布</TB_MedievalProps_DinnerCloth.label>
+  <TB_MedievalProps_DinnerCloth.description>手绣方桌布。刺绣图案随桌布一起旋转。</TB_MedievalProps_DinnerCloth.description>
+  <TB_MedievalProps_DinnerClothLavender.label>薰衣草桌布</TB_MedievalProps_DinnerClothLavender.label>
+  <TB_MedievalProps_DinnerClothLavender.description>手绣方桌布。刺绣图案随桌布一起旋转。</TB_MedievalProps_DinnerClothLavender.description>
+  <TB_MedievalProps_DinnerClothZigzag.label>锯齿纹桌布</TB_MedievalProps_DinnerClothZigzag.label>
+  <TB_MedievalProps_DinnerClothZigzag.description>手绣方桌布。刺绣图案随桌布一起旋转。</TB_MedievalProps_DinnerClothZigzag.description>
+  <TB_MedievalProps_DinnerClothSun.label>太阳雏菊桌布</TB_MedievalProps_DinnerClothSun.label>
+  <TB_MedievalProps_DinnerClothSun.description>手绣方桌布。刺绣图案随桌布一起旋转。</TB_MedievalProps_DinnerClothSun.description>
+  <TB_MedievalProps_DinnerClothStars.label>星纹镶边桌布</TB_MedievalProps_DinnerClothStars.label>
+  <TB_MedievalProps_DinnerClothStars.description>手绣方桌布。刺绣图案随桌布一起旋转。</TB_MedievalProps_DinnerClothStars.description>
+</LanguageData>

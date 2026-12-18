@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RationTin.label>razione in scatola</TB_FoodProps_RationTin.label>
+  <TB_FoodProps_RationTin.description>Razione d'emergenza. Ruota per aprire la scatola.</TB_FoodProps_RationTin.description>
+  <TB_FoodProps_NoodleBowl.label>ciotola di noodles</TB_FoodProps_NoodleBowl.label>
+  <TB_FoodProps_NoodleBowl.description>Noodles con condimenti a scelta.</TB_FoodProps_NoodleBowl.description>
+  <TB_FoodProps_OpenSoupCan.label>zuppa in lattina aperta</TB_FoodProps_OpenSoupCan.label>
+  <TB_FoodProps_OpenSoupCan.description>Una lattina aperta di zuppa di pomodoro.</TB_FoodProps_OpenSoupCan.description>
+  <TB_FoodProps_SaladTray.label>vassoio di insalata idroponica</TB_FoodProps_SaladTray.label>
+  <TB_FoodProps_SaladTray.description>Verdure della coltura idroponica della colonia su un vassoio trasparente.</TB_FoodProps_SaladTray.description>
+  <TB_FoodProps_MealBox.label>portapranzo aperto</TB_FoodProps_MealBox.label>
+  <TB_FoodProps_MealBox.description>Un portapranzo a scomparti con vari contorni.</TB_FoodProps_MealBox.description>
+  <TB_FoodProps_JuiceBottle.label>bottiglia di succo</TB_FoodProps_JuiceBottle.label>
+  <TB_FoodProps_JuiceBottle.description>Bottiglia tonda di succo. Ruota per scegliere gusto o livello.</TB_FoodProps_JuiceBottle.description>
+  <TB_FoodProps_PartyCupcake.label>cupcake da festa</TB_FoodProps_PartyCupcake.label>
+  <TB_FoodProps_PartyCupcake.description>Un dolcetto con un ricciolo di glassa in un pirottino scuro.</TB_FoodProps_PartyCupcake.description>
+  <TB_FoodProps_TableWaterCarafe.label>caraffa d'acqua</TB_FoodProps_TableWaterCarafe.label>
+  <TB_FoodProps_TableWaterCarafe.description>Una piccola caraffa d'acqua potabile con tappo blu.</TB_FoodProps_TableWaterCarafe.description>
+  <TB_FoodProps_PotatoSack.label>sacco di patate</TB_FoodProps_PotatoSack.label>
+  <TB_FoodProps_PotatoSack.description>Un sacchetto di patate per la dispensa.</TB_FoodProps_PotatoSack.description>
+  <TB_FoodProps_PickledBerries.label>barattolo di bacche</TB_FoodProps_PickledBerries.label>
+  <TB_FoodProps_PickledBerries.description>Bacche in conserva in un barattolo con coperchio di metallo.</TB_FoodProps_PickledBerries.description>
+  <TB_FoodProps_PopcornBowl.label>ciotola di popcorn</TB_FoodProps_PopcornBowl.label>
+  <TB_FoodProps_PopcornBowl.description>Popcorn per la serata cinema. Ruota per cambiare porzione.</TB_FoodProps_PopcornBowl.description>
+  <TB_FoodProps_ToastBites.label>vassoio di crostini</TB_FoodProps_ToastBites.label>
+  <TB_FoodProps_ToastBites.description>Crostini su un vassoio. Ruota per cambiare porzione.</TB_FoodProps_ToastBites.description>
+  <TB_FoodProps_HerbalTea.label>tazza di tisana</TB_FoodProps_HerbalTea.label>
+  <TB_FoodProps_HerbalTea.description>Tazza e piattino. Ruota per scegliere una guarnizione o la tazza vuota.</TB_FoodProps_HerbalTea.description>
+</LanguageData>

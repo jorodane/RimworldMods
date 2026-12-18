@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_MemoPad.label>чистый блокнот на спирали</TB_ColonyProps_MemoPad.label>
+  <TB_ColonyProps_MemoPad.description>Карманный блокнот на проволочной спирали. Поверните к нужному краю стола.</TB_ColonyProps_MemoPad.description>
+  <TB_ColonyProps_MemoPadCheck.label>блокнот со списком</TB_ColonyProps_MemoPadCheck.label>
+  <TB_ColonyProps_MemoPadCheck.description>Карманный блокнот на проволочной спирали. Поверните к нужному краю стола.</TB_ColonyProps_MemoPadCheck.description>
+  <TB_ColonyProps_MemoPadPencil.label>альбом с карандашом</TB_ColonyProps_MemoPadPencil.label>
+  <TB_ColonyProps_MemoPadPencil.description>Карманный блокнот на проволочной спирали. Поверните к нужному краю стола.</TB_ColonyProps_MemoPadPencil.description>
+  <TB_ColonyProps_MemoPadAlert.label>срочная записка</TB_ColonyProps_MemoPadAlert.label>
+  <TB_ColonyProps_MemoPadAlert.description>Карманный блокнот на проволочной спирали. Поверните к нужному краю стола.</TB_ColonyProps_MemoPadAlert.description>
+  <TB_ColonyProps_MemoPadGears.label>записка о ремонте</TB_ColonyProps_MemoPadGears.label>
+  <TB_ColonyProps_MemoPadGears.description>Карманный блокнот на проволочной спирали. Поверните к нужному краю стола.</TB_ColonyProps_MemoPadGears.description>
+  <TB_ColonyProps_MagneticMat.label>пустой магнитный коврик</TB_ColonyProps_MagneticMat.label>
+  <TB_ColonyProps_MagneticMat.description>Магнитный коврик с четырьмя секциями не даёт мелким деталям скатиться с верстака.</TB_ColonyProps_MagneticMat.description>
+  <TB_ColonyProps_MagneticMatBolts.label>коврик с болтами</TB_ColonyProps_MagneticMatBolts.label>
+  <TB_ColonyProps_MagneticMatBolts.description>Магнитный коврик с четырьмя секциями не даёт мелким деталям скатиться с верстака.</TB_ColonyProps_MagneticMatBolts.description>
+  <TB_ColonyProps_MagneticMatWashers.label>коврик с гайками и шайбами</TB_ColonyProps_MagneticMatWashers.label>
+  <TB_ColonyProps_MagneticMatWashers.description>Магнитный коврик с четырьмя секциями не даёт мелким деталям скатиться с верстака.</TB_ColonyProps_MagneticMatWashers.description>
+  <TB_ColonyProps_MagneticMatScrews.label>коврик с винтами</TB_ColonyProps_MagneticMatScrews.label>
+  <TB_ColonyProps_MagneticMatScrews.description>Магнитный коврик с четырьмя секциями не даёт мелким деталям скатиться с верстака.</TB_ColonyProps_MagneticMatScrews.description>
+  <TB_ColonyProps_TechManuals.label>руководства по ремонту</TB_ColonyProps_TechManuals.label>
+  <TB_ColonyProps_TechManuals.description>Два справочника по ремонту со значком шестерёнки.</TB_ColonyProps_TechManuals.description>
+  <TB_ColonyProps_DataTerminal.label>переносной терминал</TB_ColonyProps_DataTerminal.label>
+  <TB_ColonyProps_DataTerminal.description>Открытый терминал в прочном корпусе с небольшой клавиатурой.</TB_ColonyProps_DataTerminal.description>
+  <TB_ColonyProps_DataCartridge.label>картридж данных</TB_ColonyProps_DataCartridge.label>
+  <TB_ColonyProps_DataCartridge.description>Небольшой картридж с янтарным разъёмом.</TB_ColonyProps_DataCartridge.description>
+  <TB_ColonyProps_BatteryDock.label>зарядная станция</TB_ColonyProps_BatteryDock.label>
+  <TB_ColonyProps_BatteryDock.description>Компактное зарядное устройство. Поворот меняет число запасных батарей.</TB_ColonyProps_BatteryDock.description>
+</LanguageData>

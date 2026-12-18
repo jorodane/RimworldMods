@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_RushRug.label>무지 매트</TB_MedievalProps_RushRug.label>
+  <TB_MedievalProps_RushRug.description>길게 땋은 끈을 타원형으로 엮은 매트. 배치할 때 무늬를 유지한 채 방향을 바꿀 수 있다.</TB_MedievalProps_RushRug.description>
+  <TB_MedievalProps_RushRugRing.label>갈색 고리 매트</TB_MedievalProps_RushRugRing.label>
+  <TB_MedievalProps_RushRugRing.description>길게 땋은 끈을 타원형으로 엮은 매트. 배치할 때 무늬를 유지한 채 방향을 바꿀 수 있다.</TB_MedievalProps_RushRugRing.description>
+  <TB_MedievalProps_RushRugDoubleRing.label>겹고리 매트</TB_MedievalProps_RushRugDoubleRing.label>
+  <TB_MedievalProps_RushRugDoubleRing.description>길게 땋은 끈을 타원형으로 엮은 매트. 배치할 때 무늬를 유지한 채 방향을 바꿀 수 있다.</TB_MedievalProps_RushRugDoubleRing.description>
+  <TB_MedievalProps_RushRugDiamond.label>마름모 매트</TB_MedievalProps_RushRugDiamond.label>
+  <TB_MedievalProps_RushRugDiamond.description>길게 땋은 끈을 타원형으로 엮은 매트. 배치할 때 무늬를 유지한 채 방향을 바꿀 수 있다.</TB_MedievalProps_RushRugDiamond.description>
+  <TB_MedievalProps_RushRugSun.label>해무늬 매트</TB_MedievalProps_RushRugSun.label>
+  <TB_MedievalProps_RushRugSun.description>길게 땋은 끈을 타원형으로 엮은 매트. 배치할 때 무늬를 유지한 채 방향을 바꿀 수 있다.</TB_MedievalProps_RushRugSun.description>
+  <TB_MedievalProps_OpenLedger.label>빈 장부</TB_MedievalProps_OpenLedger.label>
+  <TB_MedievalProps_OpenLedger.description>책상 위에 펼쳐 둔 장부. 읽는 사람이 앉을 쪽으로 돌려 놓을 수 있다.</TB_MedievalProps_OpenLedger.description>
+  <TB_MedievalProps_OpenLedgerRibbon.label>책갈피 장부</TB_MedievalProps_OpenLedgerRibbon.label>
+  <TB_MedievalProps_OpenLedgerRibbon.description>책상 위에 펼쳐 둔 장부. 읽는 사람이 앉을 쪽으로 돌려 놓을 수 있다.</TB_MedievalProps_OpenLedgerRibbon.description>
+  <TB_MedievalProps_OpenLedgerHerb.label>압화 장부</TB_MedievalProps_OpenLedgerHerb.label>
+  <TB_MedievalProps_OpenLedgerHerb.description>책상 위에 펼쳐 둔 장부. 읽는 사람이 앉을 쪽으로 돌려 놓을 수 있다.</TB_MedievalProps_OpenLedgerHerb.description>
+  <TB_MedievalProps_OpenLedgerMap.label>지도 장부</TB_MedievalProps_OpenLedgerMap.label>
+  <TB_MedievalProps_OpenLedgerMap.description>책상 위에 펼쳐 둔 장부. 읽는 사람이 앉을 쪽으로 돌려 놓을 수 있다.</TB_MedievalProps_OpenLedgerMap.description>
+  <TB_MedievalProps_OpenLedgerTally.label>집계 장부</TB_MedievalProps_OpenLedgerTally.label>
+  <TB_MedievalProps_OpenLedgerTally.description>책상 위에 펼쳐 둔 장부. 읽는 사람이 앉을 쪽으로 돌려 놓을 수 있다.</TB_MedievalProps_OpenLedgerTally.description>
+  <TB_MedievalProps_DinnerCloth.label>잎사귀 식탁보</TB_MedievalProps_DinnerCloth.label>
+  <TB_MedievalProps_DinnerCloth.description>손으로 가장자리를 수놓은 정사각형 식탁보. 회전하면 자수도 함께 돌아간다.</TB_MedievalProps_DinnerCloth.description>
+  <TB_MedievalProps_DinnerClothLavender.label>라벤더 식탁보</TB_MedievalProps_DinnerClothLavender.label>
+  <TB_MedievalProps_DinnerClothLavender.description>손으로 가장자리를 수놓은 정사각형 식탁보. 회전하면 자수도 함께 돌아간다.</TB_MedievalProps_DinnerClothLavender.description>
+  <TB_MedievalProps_DinnerClothZigzag.label>지그재그 식탁보</TB_MedievalProps_DinnerClothZigzag.label>
+  <TB_MedievalProps_DinnerClothZigzag.description>손으로 가장자리를 수놓은 정사각형 식탁보. 회전하면 자수도 함께 돌아간다.</TB_MedievalProps_DinnerClothZigzag.description>
+  <TB_MedievalProps_DinnerClothSun.label>햇살 식탁보</TB_MedievalProps_DinnerClothSun.label>
+  <TB_MedievalProps_DinnerClothSun.description>손으로 가장자리를 수놓은 정사각형 식탁보. 회전하면 자수도 함께 돌아간다.</TB_MedievalProps_DinnerClothSun.description>
+  <TB_MedievalProps_DinnerClothStars.label>별무늬 식탁보</TB_MedievalProps_DinnerClothStars.label>
+  <TB_MedievalProps_DinnerClothStars.description>손으로 가장자리를 수놓은 정사각형 식탁보. 회전하면 자수도 함께 돌아간다.</TB_MedievalProps_DinnerClothStars.description>
+</LanguageData>

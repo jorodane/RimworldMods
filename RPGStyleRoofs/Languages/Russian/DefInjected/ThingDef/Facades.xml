@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_TimberFascia.label>фасад с горизонтальной обшивкой</ClassicRPG_TimberFascia.label>
+  <ClassicRPG_TimberFascia.description>Горизонтальные доски с квадратными столбами по краям. Декоративная облицовка для клеток под крышей. Не служит опорой.</ClassicRPG_TimberFascia.description>
+  <ClassicRPG_HalfTimber.label>фахверковый фасад</ClassicRPG_HalfTimber.label>
+  <ClassicRPG_HalfTimber.description>Светлая штукатурка между деревянными балками. Декоративная облицовка для клеток под крышей. Не служит опорой.</ClassicRPG_HalfTimber.description>
+  <ClassicRPG_Fieldstone.label>фасад из дикого камня</ClassicRPG_Fieldstone.label>
+  <ClassicRPG_Fieldstone.description>Крупные камни неровной формы с углублёнными швами. Декоративная облицовка для клеток под крышей. Не служит опорой.</ClassicRPG_Fieldstone.description>
+  <ClassicRPG_Brickwork.label>кирпичный фасад</ClassicRPG_Brickwork.label>
+  <ClassicRPG_Brickwork.description>Мелкие кирпичи с перевязкой и тёсаным подоконником. Декоративная облицовка для клеток под крышей. Не служит опорой.</ClassicRPG_Brickwork.description>
+  <ClassicRPG_BoardBatten.label>фасад с вертикальной обшивкой</ClassicRPG_BoardBatten.label>
+  <ClassicRPG_BoardBatten.description>Вертикальные доски скреплены планками с заклёпками. Декоративная облицовка для клеток под крышей. Не служит опорой.</ClassicRPG_BoardBatten.description>
+</LanguageData>

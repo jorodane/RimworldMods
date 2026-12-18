@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_TimberFascia.label>fachada de tablas horizontales</ClassicRPG_TimberFascia.label>
+  <ClassicRPG_TimberFascia.description>Tablas horizontales con postes cuadrados en los extremos. Revestimiento decorativo para casillas techadas. No sostiene el techo.</ClassicRPG_TimberFascia.description>
+  <ClassicRPG_HalfTimber.label>fachada de entramado de madera</ClassicRPG_HalfTimber.label>
+  <ClassicRPG_HalfTimber.description>Yeso claro entre vigas de madera. Revestimiento decorativo para casillas techadas. No sostiene el techo.</ClassicRPG_HalfTimber.description>
+  <ClassicRPG_Fieldstone.label>fachada de piedra irregular</ClassicRPG_Fieldstone.label>
+  <ClassicRPG_Fieldstone.description>Piedras irregulares grandes con juntas rehundidas. Revestimiento decorativo para casillas techadas. No sostiene el techo.</ClassicRPG_Fieldstone.description>
+  <ClassicRPG_Brickwork.label>fachada de ladrillo</ClassicRPG_Brickwork.label>
+  <ClassicRPG_Brickwork.description>Ladrillos pequeños a matajunta y alféizar labrado. Revestimiento decorativo para casillas techadas. No sostiene el techo.</ClassicRPG_Brickwork.description>
+  <ClassicRPG_BoardBatten.label>fachada de tablas verticales</ClassicRPG_BoardBatten.label>
+  <ClassicRPG_BoardBatten.description>Tablas verticales unidas con travesaños claveteados. Revestimiento decorativo para casillas techadas. No sostiene el techo.</ClassicRPG_BoardBatten.description>
+</LanguageData>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TinyDish.label>丸皿</TinyDish.label>
+  <TinyDishSquare.label>角皿</TinyDishSquare.label>
+  <TinySpoon.label>スプーン</TinySpoon.label>
+  <TinyKnife.label>ナイフ</TinyKnife.label>
+  <TinyFork.label>フォーク</TinyFork.label>
+  <TinyChopStick.label>箸</TinyChopStick.label>
+  <TinyScissors.label>はさみ</TinyScissors.label>
+  <TinyMug.label>マグカップ</TinyMug.label>
+  <TinyTeaCup_Orient.label>湯呑み</TinyTeaCup_Orient.label>
+  <TinyTeaCup_Occident.label>ティーカップ</TinyTeaCup_Occident.label>
+  <TinyWineGlass.label>ワイングラス</TinyWineGlass.label>
+  <TinyNapkinBox.label>ナプキン入れ</TinyNapkinBox.label>
+  <TinyCuttingBoard.label>まな板</TinyCuttingBoard.label>
+  <TinyBook.label>本</TinyBook.label>
+  <TinyBookVertical.label>立てた本</TinyBookVertical.label>
+  <TinyBookOpen.label>開いた本</TinyBookOpen.label>
+  <TinyBookDown.label>伏せた本</TinyBookDown.label>
+  <TinyBookend.label>ブックエンド</TinyBookend.label>
+  <TinyBallPointPen.label>ボールペン</TinyBallPointPen.label>
+  <TinyPencil.label>鉛筆</TinyPencil.label>
+  <TinyPillow.label>大きな枕</TinyPillow.label>
+  <TinyPillowSmall.label>小さな枕</TinyPillowSmall.label>
+  <TinyPlantPotFlower.label>花の鉢植え</TinyPlantPotFlower.label>
+  <TinyPlantPotPlant.label>観葉植物の鉢植え</TinyPlantPotPlant.label>
+  <TinyBeerBottle.label>ビール瓶</TinyBeerBottle.label>
+  <TinyWineBottle.label>ワインボトル</TinyWineBottle.label>
+  <TinyCylinder_Black.label>黒い筒</TinyCylinder_Black.label>
+  <TinyCylinder_White.label>白い筒</TinyCylinder_White.label>
+  <TinyTube.label>チューブ</TinyTube.label>
+  <TinyLipStick.label>口紅</TinyLipStick.label>
+  <TinyDiffuser.label>アロマディフューザー</TinyDiffuser.label>
+  <TinyPortraitRound.label>丸い額の肖像画</TinyPortraitRound.label>
+  <TinyPortraitRound.description>壁に掛ける小さな丸い肖像画。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TinyPortraitRound.description>
+  <TinyPortraitSquare.label>四角い額の肖像画</TinyPortraitSquare.label>
+  <TinyPortraitSquare.description>壁に掛ける小さな四角い肖像画。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TinyPortraitSquare.description>
+  <TinyLandscapetSquare.label>額入りの風景画</TinyLandscapetSquare.label>
+  <TinyLandscapetSquare.description>壁に掛ける額入りの風景画。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TinyLandscapetSquare.description>
+  <TinyPhone.label>携帯電話</TinyPhone.label>
+  <RecessedLight.label>埋め込み照明</RecessedLight.label>
+  <TinyDeskLamp.label>デスクライト</TinyDeskLamp.label>
+  <TinyCandle.label>ろうそく</TinyCandle.label>
+</LanguageData>

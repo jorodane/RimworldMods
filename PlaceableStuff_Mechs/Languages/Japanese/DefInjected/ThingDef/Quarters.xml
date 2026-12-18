@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_NoticeFrame.label>ピン留め掲示板</TB_ColonyProps_NoticeFrame.label>
+  <TB_ColonyProps_NoticeFrame.description>安全表示の付いた金属製の掲示板。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_ColonyProps_NoticeFrame.description>
+  <TB_ColonyProps_NoticeFrameMedical.label>医務室の掲示板</TB_ColonyProps_NoticeFrameMedical.label>
+  <TB_ColonyProps_NoticeFrameMedical.description>安全表示の付いた金属製の掲示板。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_ColonyProps_NoticeFrameMedical.description>
+  <TB_ColonyProps_NoticeFrameMemos.label>付箋の掲示板</TB_ColonyProps_NoticeFrameMemos.label>
+  <TB_ColonyProps_NoticeFrameMemos.description>安全表示の付いた金属製の掲示板。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_ColonyProps_NoticeFrameMemos.description>
+  <TB_ColonyProps_NoticeFrameMap.label>コロニーの地図板</TB_ColonyProps_NoticeFrameMap.label>
+  <TB_ColonyProps_NoticeFrameMap.description>安全表示の付いた金属製の掲示板。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_ColonyProps_NoticeFrameMap.description>
+  <TB_ColonyProps_ColonyPennant.label>ツートンの小旗</TB_ColonyProps_ColonyPennant.label>
+  <TB_ColonyProps_ColonyPennant.description>レールに留めた短い布の小旗。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_ColonyProps_ColonyPennant.description>
+  <TB_ColonyProps_ColonyPennantChevrons.label>山形模様の小旗</TB_ColonyProps_ColonyPennantChevrons.label>
+  <TB_ColonyProps_ColonyPennantChevrons.description>レールに留めた短い布の小旗。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_ColonyProps_ColonyPennantChevrons.description>
+  <TB_ColonyProps_ColonyPennantStar.label>星の小旗</TB_ColonyProps_ColonyPennantStar.label>
+  <TB_ColonyProps_ColonyPennantStar.description>レールに留めた短い布の小旗。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_ColonyProps_ColonyPennantStar.description>
+  <TB_ColonyProps_ColonyPennantBolt.label>稲妻の小旗</TB_ColonyProps_ColonyPennantBolt.label>
+  <TB_ColonyProps_ColonyPennantBolt.description>レールに留めた短い布の小旗。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_ColonyProps_ColonyPennantBolt.description>
+  <TB_ColonyProps_UtilitySconce.label>作業用壁灯</TB_ColonyProps_UtilitySconce.label>
+  <TB_ColonyProps_UtilitySconce.description>光の色を調節できる拡散板付きの電気壁灯。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_ColonyProps_UtilitySconce.description>
+  <TB_ColonyProps_BunkBlanket.label>畳んだ寝台用毛布</TB_ColonyProps_BunkBlanket.label>
+  <TB_ColonyProps_BunkBlanket.description>青い縁の毛布。回転で畳み方や柄が変わります。</TB_ColonyProps_BunkBlanket.description>
+  <TB_ColonyProps_RubberRunner.label>小型の溝付きマット</TB_ColonyProps_RubberRunner.label>
+  <TB_ColonyProps_RubberRunner.description>隅に線を塗った小さな溝付きマット。</TB_ColonyProps_RubberRunner.description>
+  <TB_ColonyProps_CupTray.label>トレーとホーローカップ</TB_ColonyProps_CupTray.label>
+  <TB_ColonyProps_CupTray.description>小さな配膳トレーに置いた緑のカップ。</TB_ColonyProps_CupTray.description>
+  <TB_ColonyProps_WorkGloves.label>作業用手袋</TB_ColonyProps_WorkGloves.label>
+  <TB_ColonyProps_WorkGloves.description>道具の横に広げた一組の保護手袋。</TB_ColonyProps_WorkGloves.description>
+  <TB_ColonyProps_ToyRover.label>ぜんまい式探査車</TB_ColonyProps_ToyRover.label>
+  <TB_ColonyProps_ToyRover.description>おもちゃの履帯で走るぜんまい式の探査車。</TB_ColonyProps_ToyRover.description>
+  <TB_ColonyProps_ColonyRadio.label>卓上ラジオ</TB_ColonyProps_ColonyRadio.label>
+  <TB_ColonyProps_ColonyRadio.description>琥珀色のダイヤルとアンテナが付いた背の低い受信機。</TB_ColonyProps_ColonyRadio.description>
+</LanguageData>

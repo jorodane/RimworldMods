@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_RushRug.label>stuoia intrecciata semplice</TB_MedievalProps_RushRug.label>
+  <TB_MedievalProps_RushRug.description>Stuoia ovale di strisce intrecciate. Ruotandola il motivo resta invariato.</TB_MedievalProps_RushRug.description>
+  <TB_MedievalProps_RushRugRing.label>stuoia con anello marrone</TB_MedievalProps_RushRugRing.label>
+  <TB_MedievalProps_RushRugRing.description>Stuoia ovale di strisce intrecciate. Ruotandola il motivo resta invariato.</TB_MedievalProps_RushRugRing.description>
+  <TB_MedievalProps_RushRugDoubleRing.label>stuoia con anelli blu</TB_MedievalProps_RushRugDoubleRing.label>
+  <TB_MedievalProps_RushRugDoubleRing.description>Stuoia ovale di strisce intrecciate. Ruotandola il motivo resta invariato.</TB_MedievalProps_RushRugDoubleRing.description>
+  <TB_MedievalProps_RushRugDiamond.label>stuoia a rombi</TB_MedievalProps_RushRugDiamond.label>
+  <TB_MedievalProps_RushRugDiamond.description>Stuoia ovale di strisce intrecciate. Ruotandola il motivo resta invariato.</TB_MedievalProps_RushRugDiamond.description>
+  <TB_MedievalProps_RushRugSun.label>stuoia con sole</TB_MedievalProps_RushRugSun.label>
+  <TB_MedievalProps_RushRugSun.description>Stuoia ovale di strisce intrecciate. Ruotandola il motivo resta invariato.</TB_MedievalProps_RushRugSun.description>
+  <TB_MedievalProps_OpenLedger.label>registro vuoto</TB_MedievalProps_OpenLedger.label>
+  <TB_MedievalProps_OpenLedger.description>Un registro rilegato aperto sulla scrivania. Giralo verso chi legge.</TB_MedievalProps_OpenLedger.description>
+  <TB_MedievalProps_OpenLedgerRibbon.label>registro con segnalibro</TB_MedievalProps_OpenLedgerRibbon.label>
+  <TB_MedievalProps_OpenLedgerRibbon.description>Un registro rilegato aperto sulla scrivania. Giralo verso chi legge.</TB_MedievalProps_OpenLedgerRibbon.description>
+  <TB_MedievalProps_OpenLedgerHerb.label>registro con erba pressata</TB_MedievalProps_OpenLedgerHerb.label>
+  <TB_MedievalProps_OpenLedgerHerb.description>Un registro rilegato aperto sulla scrivania. Giralo verso chi legge.</TB_MedievalProps_OpenLedgerHerb.description>
+  <TB_MedievalProps_OpenLedgerMap.label>registro con mappa</TB_MedievalProps_OpenLedgerMap.label>
+  <TB_MedievalProps_OpenLedgerMap.description>Un registro rilegato aperto sulla scrivania. Giralo verso chi legge.</TB_MedievalProps_OpenLedgerMap.description>
+  <TB_MedievalProps_OpenLedgerTally.label>registro con tacche</TB_MedievalProps_OpenLedgerTally.label>
+  <TB_MedievalProps_OpenLedgerTally.description>Un registro rilegato aperto sulla scrivania. Giralo verso chi legge.</TB_MedievalProps_OpenLedgerTally.description>
+  <TB_MedievalProps_DinnerCloth.label>tovaglia con bordo a foglie</TB_MedievalProps_DinnerCloth.label>
+  <TB_MedievalProps_DinnerCloth.description>Tovaglia quadrata ricamata a mano. Il ricamo ruota con la stoffa.</TB_MedievalProps_DinnerCloth.description>
+  <TB_MedievalProps_DinnerClothLavender.label>tovaglia con lavanda</TB_MedievalProps_DinnerClothLavender.label>
+  <TB_MedievalProps_DinnerClothLavender.description>Tovaglia quadrata ricamata a mano. Il ricamo ruota con la stoffa.</TB_MedievalProps_DinnerClothLavender.description>
+  <TB_MedievalProps_DinnerClothZigzag.label>tovaglia a zigzag</TB_MedievalProps_DinnerClothZigzag.label>
+  <TB_MedievalProps_DinnerClothZigzag.description>Tovaglia quadrata ricamata a mano. Il ricamo ruota con la stoffa.</TB_MedievalProps_DinnerClothZigzag.description>
+  <TB_MedievalProps_DinnerClothSun.label>tovaglia con sole e margherite</TB_MedievalProps_DinnerClothSun.label>
+  <TB_MedievalProps_DinnerClothSun.description>Tovaglia quadrata ricamata a mano. Il ricamo ruota con la stoffa.</TB_MedievalProps_DinnerClothSun.description>
+  <TB_MedievalProps_DinnerClothStars.label>tovaglia con bordo stellato</TB_MedievalProps_DinnerClothStars.label>
+  <TB_MedievalProps_DinnerClothStars.description>Tovaglia quadrata ricamata a mano. Il ricamo ruota con la stoffa.</TB_MedievalProps_DinnerClothStars.description>
+</LanguageData>

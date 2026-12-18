@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RationTin.label>口糧罐頭</TB_FoodProps_RationTin.label>
+  <TB_FoodProps_RationTin.description>一罐應急口糧。旋轉可打開。</TB_FoodProps_RationTin.description>
+  <TB_FoodProps_NoodleBowl.label>一碗面</TB_FoodProps_NoodleBowl.label>
+  <TB_FoodProps_NoodleBowl.description>一碗可選配料的麵條。</TB_FoodProps_NoodleBowl.description>
+  <TB_FoodProps_OpenSoupCan.label>開蓋湯罐</TB_FoodProps_OpenSoupCan.label>
+  <TB_FoodProps_OpenSoupCan.description>一罐已打開的番茄湯。</TB_FoodProps_OpenSoupCan.description>
+  <TB_FoodProps_SaladTray.label>水培沙拉盤</TB_FoodProps_SaladTray.label>
+  <TB_FoodProps_SaladTray.description>透明托盤裡裝著殖民地水培的綠葉菜。</TB_FoodProps_SaladTray.description>
+  <TB_FoodProps_MealBox.label>打開的飯盒</TB_FoodProps_MealBox.label>
+  <TB_FoodProps_MealBox.description>分格飯盒，盛有幾樣配菜。</TB_FoodProps_MealBox.description>
+  <TB_FoodProps_JuiceBottle.label>瓶裝果汁</TB_FoodProps_JuiceBottle.label>
+  <TB_FoodProps_JuiceBottle.description>圓形果汁瓶。旋轉選擇口味或餘量。</TB_FoodProps_JuiceBottle.description>
+  <TB_FoodProps_PartyCupcake.label>派對紙杯蛋糕</TB_FoodProps_PartyCupcake.label>
+  <TB_FoodProps_PartyCupcake.description>深色紙杯裡的小蛋糕，頂上有螺旋糖霜。</TB_FoodProps_PartyCupcake.description>
+  <TB_FoodProps_TableWaterCarafe.label>餐桌水瓶</TB_FoodProps_TableWaterCarafe.label>
+  <TB_FoodProps_TableWaterCarafe.description>藍色瓶塞的小飲用水瓶。</TB_FoodProps_TableWaterCarafe.description>
+  <TB_FoodProps_PotatoSack.label>馬鈴薯袋</TB_FoodProps_PotatoSack.label>
+  <TB_FoodProps_PotatoSack.description>儲藏室裡的一小袋馬鈴薯。</TB_FoodProps_PotatoSack.description>
+  <TB_FoodProps_PickledBerries.label>醃漿果罐</TB_FoodProps_PickledBerries.label>
+  <TB_FoodProps_PickledBerries.description>帶金屬蓋的漿果罐。</TB_FoodProps_PickledBerries.description>
+  <TB_FoodProps_PopcornBowl.label>爆米花碗</TB_FoodProps_PopcornBowl.label>
+  <TB_FoodProps_PopcornBowl.description>看電影時吃的爆米花。旋轉改變分量。</TB_FoodProps_PopcornBowl.description>
+  <TB_FoodProps_ToastBites.label>吐司塊托盤</TB_FoodProps_ToastBites.label>
+  <TB_FoodProps_ToastBites.description>托盤上的小塊吐司。旋轉改變分量。</TB_FoodProps_ToastBites.description>
+  <TB_FoodProps_HerbalTea.label>一杯花草茶</TB_FoodProps_HerbalTea.label>
+  <TB_FoodProps_HerbalTea.description>茶杯配茶碟。旋轉選擇點綴或空杯。</TB_FoodProps_HerbalTea.description>
+</LanguageData>

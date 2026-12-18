@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_DrinkCarton.label>帶蓋牛奶盒</TB_FoodProps_DrinkCarton.label>
+  <TB_FoodProps_DrinkCarton.description>斜面裝有旋蓋的牛奶盒。</TB_FoodProps_DrinkCarton.description>
+  <TB_FoodProps_DrinkCartonSealed.label>未開封牛奶盒</TB_FoodProps_DrinkCartonSealed.label>
+  <TB_FoodProps_DrinkCartonSealed.description>頂部封口完好的藍色牛奶盒。</TB_FoodProps_DrinkCartonSealed.description>
+  <TB_FoodProps_DrinkCartonStraw.label>吸管牛奶盒</TB_FoodProps_DrinkCartonStraw.label>
+  <TB_FoodProps_DrinkCartonStraw.description>條紋吸管插在藍色牛奶盒打開的傾倒口裡。</TB_FoodProps_DrinkCartonStraw.description>
+  <TB_FoodProps_DrinkCartonOpen.label>開口牛奶盒</TB_FoodProps_DrinkCartonOpen.label>
+  <TB_FoodProps_DrinkCartonOpen.description>藍色牛奶盒一端的折角已向外拉開，方便倒出牛奶。</TB_FoodProps_DrinkCartonOpen.description>
+  <TB_FoodProps_DriedFruitPouch.label>杏乾袋</TB_FoodProps_DriedFruitPouch.label>
+  <TB_FoodProps_DriedFruitPouch.description>平放的密封果乾袋，能看到裡面的果乾。</TB_FoodProps_DriedFruitPouch.description>
+  <TB_FoodProps_DriedFruitPouchBerries.label>漿果乾袋</TB_FoodProps_DriedFruitPouchBerries.label>
+  <TB_FoodProps_DriedFruitPouchBerries.description>平放的密封果乾袋，能看到裡面的果乾。</TB_FoodProps_DriedFruitPouchBerries.description>
+  <TB_FoodProps_DriedFruitPouchPineapple.label>鳳梨乾袋</TB_FoodProps_DriedFruitPouchPineapple.label>
+  <TB_FoodProps_DriedFruitPouchPineapple.description>平放的密封果乾袋，能看到裡面的果乾。</TB_FoodProps_DriedFruitPouchPineapple.description>
+  <TB_FoodProps_DriedFruitPouchKiwi.label>奇異果乾袋</TB_FoodProps_DriedFruitPouchKiwi.label>
+  <TB_FoodProps_DriedFruitPouchKiwi.description>平放的密封果乾袋，能看到裡面的果乾。</TB_FoodProps_DriedFruitPouchKiwi.description>
+  <TB_FoodProps_ProteinBars.label>兩根蛋白棒</TB_FoodProps_ProteinBars.label>
+  <TB_FoodProps_ProteinBars.description>櫃台上放著適合長時間值班時快速補充能量的零食。</TB_FoodProps_ProteinBars.description>
+  <TB_FoodProps_ProteinBarsSingle.label>一根蛋白棒</TB_FoodProps_ProteinBarsSingle.label>
+  <TB_FoodProps_ProteinBarsSingle.description>櫃台上放著適合長時間值班時快速補充能量的零食。</TB_FoodProps_ProteinBarsSingle.description>
+  <TB_FoodProps_ProteinBarsStack.label>一疊蛋白棒</TB_FoodProps_ProteinBarsStack.label>
+  <TB_FoodProps_ProteinBarsStack.description>櫃台上放著適合長時間值班時快速補充能量的零食。</TB_FoodProps_ProteinBarsStack.description>
+  <TB_FoodProps_ProteinBarsOpen.label>拆封的蛋白棒</TB_FoodProps_ProteinBarsOpen.label>
+  <TB_FoodProps_ProteinBarsOpen.description>櫃台上放著適合長時間值班時快速補充能量的零食。</TB_FoodProps_ProteinBarsOpen.description>
+  <TB_FoodProps_SmokedFish.label>兩條熏魚</TB_FoodProps_SmokedFish.label>
+  <TB_FoodProps_SmokedFish.description>鋪在紙上的熏魚。旋轉紙張與桌邊對齊。</TB_FoodProps_SmokedFish.description>
+  <TB_FoodProps_SmokedFishSingle.label>一條熏魚</TB_FoodProps_SmokedFishSingle.label>
+  <TB_FoodProps_SmokedFishSingle.description>鋪在紙上的熏魚。旋轉紙張與桌邊對齊。</TB_FoodProps_SmokedFishSingle.description>
+  <TB_FoodProps_SmokedFishThree.label>三條熏魚</TB_FoodProps_SmokedFishThree.label>
+  <TB_FoodProps_SmokedFishThree.description>鋪在紙上的熏魚。旋轉紙張與桌邊對齊。</TB_FoodProps_SmokedFishThree.description>
+  <TB_FoodProps_SmokedFishOpposed.label>首尾相間的熏魚</TB_FoodProps_SmokedFishOpposed.label>
+  <TB_FoodProps_SmokedFishOpposed.description>鋪在紙上的熏魚。旋轉紙張與桌邊對齊。</TB_FoodProps_SmokedFishOpposed.description>
+</LanguageData>

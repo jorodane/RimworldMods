@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+	<!-- Roofs -->
+	<ThingDef ParentName="Roof_Linked_LeftSide" Name="Roof_LeftSide">
+		<defName>Roof_LeftSide</defName>
+		<label>roof left</label>
+		<graphicData>
+			<texPath>Things/Building/Roof/Roof_LeftSide</texPath>
+		</graphicData>
+		<uiIconPath>Things/Building/Roof/Roof_LeftSide/SmoothIcon</uiIconPath>
+		<uiIconPathsStuff>
+			<li>
+				<appearance>Planks</appearance>
+				<iconPath>Things/Building/Roof/Roof_LeftSide/PlankIcon</iconPath>
+			</li>
+			<li>
+				<appearance>Bricks</appearance>
+				<iconPath>Things/Building/Roof/Roof_LeftSide/BrickIcon</iconPath>
+			</li>
+		</uiIconPathsStuff>
+		<building>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Roof/Roof_LeftSide_Blueprint_Atlas</texPath>
+			</blueprintGraphicData>
+		</building>
+	</ThingDef>
+
+	<ThingDef ParentName="Roof_Linked_BothSide" Name="Roof_Flat">
+		<defName>Roof_Flat</defName>
+		<label>roof flat</label>
+		<graphicData>
+			<texPath>Things/Building/Roof/Roof_Flat</texPath>
+		</graphicData>
+		<uiIconPath>Things/Building/Roof/Roof_Flat/SmoothIcon</uiIconPath>
+		<uiIconPathsStuff>
+			<li>
+				<appearance>Planks</appearance>
+				<iconPath>Things/Building/Roof/Roof_Flat/PlankIcon</iconPath>
+			</li>
+			<li>
+				<appearance>Bricks</appearance>
+				<iconPath>Things/Building/Roof/Roof_Flat/BrickIcon</iconPath>
+			</li>
+		</uiIconPathsStuff>
+		<building>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Roof/RoofFlat_Smooth_Blueprint_Atlas</texPath>
+			</blueprintGraphicData>
+		</building>
+	</ThingDef>
+	
+	<ThingDef ParentName="Roof_Linked_RightSide" Name="Roof_RightSide">
+		<defName>Roof_RightSide</defName>
+		<label>roof right</label>
+		<graphicData>
+			<texPath>Things/Building/Roof/Roof_RightSide</texPath>
+		</graphicData>
+		<uiIconPath>Things/Building/Roof/Roof_RightSide/SmoothIcon</uiIconPath>
+		<uiIconPathsStuff>
+			<li>
+				<appearance>Planks</appearance>
+				<iconPath>Things/Building/Roof/Roof_RightSide/PlankIcon</iconPath>
+			</li>
+			<li>
+				<appearance>Bricks</appearance>
+				<iconPath>Things/Building/Roof/Roof_RightSide/BrickIcon</iconPath>
+			</li>
+		</uiIconPathsStuff>
+		<building>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Roof/Roof_RightSide_Blueprint_Atlas</texPath>
+			</blueprintGraphicData>
+		</building>
+	</ThingDef>
+	
+	
+  <!-- Roof Decoration -->
+  <ThingDef ParentName="RoofDecorationBase" Name="Chimney_Simple">
+    <defName>Chimney_Simple</defName>
+    <label>chimney (simple)</label>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <texPath>Things/Building/Roof/Chimney_Simple</texPath>
+      <drawSize>(3,3)</drawSize>
+      <drawOffset>(0,0.2,1)</drawOffset>
+    </graphicData>
+    <costStuffCount>10</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconOffset>(0, 0)</uiIconOffset>
+    <uiIconScale>0.5</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="Chimney_Simple" Name="Chimney_Crown">
+    <defName>Chimney_Crown</defName>
+    <label>chimney (crown)</label>
+    <graphicData>
+      <texPath>Things/Building/Roof/Chimney_Crown</texPath>
+    </graphicData>
+  </ThingDef>
+</Defs>

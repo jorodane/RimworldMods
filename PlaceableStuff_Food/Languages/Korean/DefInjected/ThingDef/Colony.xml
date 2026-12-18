@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RationTin.label>배급 통조림</TB_FoodProps_RationTin.label>
+  <TB_FoodProps_RationTin.description>비상식량 통조림. 회전하면 뚜껑을 연 모습도 고를 수 있다.</TB_FoodProps_RationTin.description>
+  <TB_FoodProps_NoodleBowl.label>국수 그릇</TB_FoodProps_NoodleBowl.label>
+  <TB_FoodProps_NoodleBowl.description>여러 고명을 골라 얹을 수 있는 국수 그릇.</TB_FoodProps_NoodleBowl.description>
+  <TB_FoodProps_OpenSoupCan.label>수프 통조림</TB_FoodProps_OpenSoupCan.label>
+  <TB_FoodProps_OpenSoupCan.description>뚜껑을 열어 둔 토마토 수프 통조림.</TB_FoodProps_OpenSoupCan.description>
+  <TB_FoodProps_SaladTray.label>샐러드 쟁반</TB_FoodProps_SaladTray.label>
+  <TB_FoodProps_SaladTray.description>정착지에서 수경 재배한 채소를 투명 쟁반에 담았다.</TB_FoodProps_SaladTray.description>
+  <TB_FoodProps_MealBox.label>펼친 도시락 상자</TB_FoodProps_MealBox.label>
+  <TB_FoodProps_MealBox.description>나뉜 칸마다 다른 반찬을 담은 도시락.</TB_FoodProps_MealBox.description>
+  <TB_FoodProps_JuiceBottle.label>과일 음료병</TB_FoodProps_JuiceBottle.label>
+  <TB_FoodProps_JuiceBottle.description>과일 음료가 담긴 둥근 병. 회전하면 음료 종류나 남은 양이 달라진다.</TB_FoodProps_JuiceBottle.description>
+  <TB_FoodProps_PartyCupcake.label>축하 컵케이크</TB_FoodProps_PartyCupcake.label>
+  <TB_FoodProps_PartyCupcake.description>짙은 종이 컵에 담고 크림을 올린 작은 케이크.</TB_FoodProps_PartyCupcake.description>
+  <TB_FoodProps_TableWaterCarafe.label>탁상용 물병</TB_FoodProps_TableWaterCarafe.label>
+  <TB_FoodProps_TableWaterCarafe.description>파란 마개가 달린 작은 식수 병.</TB_FoodProps_TableWaterCarafe.description>
+  <TB_FoodProps_PotatoSack.label>감자 자루</TB_FoodProps_PotatoSack.label>
+  <TB_FoodProps_PotatoSack.description>식료품 저장실에 둘 만한 작은 감자 자루.</TB_FoodProps_PotatoSack.description>
+  <TB_FoodProps_PickledBerries.label>절인 베리 병</TB_FoodProps_PickledBerries.label>
+  <TB_FoodProps_PickledBerries.description>금속 뚜껑이 달린 베리 절임 병.</TB_FoodProps_PickledBerries.description>
+  <TB_FoodProps_PopcornBowl.label>팝콘 그릇</TB_FoodProps_PopcornBowl.label>
+  <TB_FoodProps_PopcornBowl.description>영화를 볼 때 먹을 팝콘 그릇. 회전하면 양과 종류가 바뀐다.</TB_FoodProps_PopcornBowl.description>
+  <TB_FoodProps_ToastBites.label>한입 토스트 쟁반</TB_FoodProps_ToastBites.label>
+  <TB_FoodProps_ToastBites.description>작은 쟁반 위에 놓인 한입 크기 토스트. 회전하면 남은 조각 수가 바뀐다.</TB_FoodProps_ToastBites.description>
+  <TB_FoodProps_HerbalTea.label>허브차 한 잔</TB_FoodProps_HerbalTea.label>
+  <TB_FoodProps_HerbalTea.description>받침이 딸린 찻잔. 회전하면 차에 띄운 고명이나 빈 잔을 고를 수 있다.</TB_FoodProps_HerbalTea.description>
+</LanguageData>

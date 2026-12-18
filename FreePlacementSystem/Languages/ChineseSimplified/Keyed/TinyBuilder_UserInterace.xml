@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TinyBuilderClear_Label>清除建造缓存</TinyBuilderClear_Label>
+  <TinyBuilderClear_Description>清除错误的建造位置记录，以便重新放置在正确的位置。</TinyBuilderClear_Description>
+  <TinyBuilderClear_Warning>确定要清除建造缓存吗？尚未完工的物件可能会失去已设定的位置偏移。</TinyBuilderClear_Warning>
+  <TinyBuilderClear_Complete>已清除建造缓存。</TinyBuilderClear_Complete>
+  <TinyBuilderSelect_Label>选择装饰</TinyBuilderSelect_Label>
+  <TinyBuilderSelect_Description>在光标所在格内选择离光标最近的装饰。</TinyBuilderSelect_Description>
+  <TinyBuilderSelect_NoTinyThing>这格里没有装饰。</TinyBuilderSelect_NoTinyThing>
+  <TinyBuilderDeconstruct_Label>拆除装饰</TinyBuilderDeconstruct_Label>
+  <TinyBuilderDeconstruct_Description>在光标所在格内拆除离光标最近的装饰。</TinyBuilderDeconstruct_Description>
+  <TinyBuilderCancel_Label>取消建造装饰</TinyBuilderCancel_Label>
+  <TinyBuilderCancel_Description>在光标所在格内取消建造离光标最近的装饰。</TinyBuilderCancel_Description>
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_Chimney.label>кирпичная труба</ClassicRPG_Chimney.label>
+  <ClassicRPG_Chimney.description>У основания трубы металлический фартук. Поворот подбирает основание под плоскую крышу (Ю), левый скат (З), конёк (С) или правый скат (В).</ClassicRPG_Chimney.description>
+  <ClassicRPG_Dormer.label>двускатное слуховое окно</ClassicRPG_Dormer.label>
+  <ClassicRPG_Dormer.description>Окошко с янтарными стёклами и просветом. На коньке ставьте у переднего края. Поворот подбирает основание под плоскую крышу (Ю), левый скат (З), конёк (С) или правый скат (В).</ClassicRPG_Dormer.description>
+  <ClassicRPG_Vane.label>флюгер</ClassicRPG_Vane.label>
+  <ClassicRPG_Vane.description>Флюгер на болтах. Поверните для выбора крепления. Петух для плоской крыши, корабль для левого ската, ласточка для конька, месяц для правого ската.</ClassicRPG_Vane.description>
+  <ClassicRPG_Belfry.label>звонница на крыше</ClassicRPG_Belfry.label>
+  <ClassicRPG_Belfry.description>Латунный колокол на столбах. На плоской крыше и коньке совместите основание с верхним краем. Поворот подбирает основание под плоскую крышу (Ю), левый скат (З), конёк (С) или правый скат (В).</ClassicRPG_Belfry.description>
+  <ClassicRPG_Shutters.label>окно со ставнями</ClassicRPG_Shutters.label>
+  <ClassicRPG_Shutters.description>Заменяет одну секцию фасада. Между бликами на стекле виден фон. Поверните для выбора варианта.</ClassicRPG_Shutters.description>
+  <ClassicRPG_RoseWindow.label>круглый витраж</ClassicRPG_RoseWindow.label>
+  <ClassicRPG_RoseWindow.description>Витраж в каменной раме вместо одной секции фасада. В просветах виден фон. Поверните для выбора варианта.</ClassicRPG_RoseWindow.description>
+  <ClassicRPG_TownClock.label>циферблат башенных часов</ClassicRPG_TownClock.label>
+  <ClassicRPG_TownClock.description>Циферблат на двух боковых кронштейнах и полке. Стрелки неподвижны. Поверните для выбора варианта.</ClassicRPG_TownClock.description>
+  <ClassicRPG_Awning.label>полосатый навес лавки</ClassicRPG_Awning.label>
+  <ClassicRPG_Awning.description>Закрепите рейку на стене на клетку выше входа. Навес выступает вперёд. Поверните для выбора варианта.</ClassicRPG_Awning.description>
+  <ClassicRPG_TradeSign.label>подвесная вывеска</ClassicRPG_TradeSign.label>
+  <ClassicRPG_TradeSign.description>Вывеска на двух ремнях с кружкой, хлебом, луной или рыбой. Поверните для выбора варианта.</ClassicRPG_TradeSign.description>
+  <ClassicRPG_Sconce.label>декоративный фонарь</ClassicRPG_Sconce.label>
+  <ClassicRPG_Sconce.description>Фонарь на настенной металлической пластине обращён вперёд. Света не даёт. Поверните для выбора варианта.</ClassicRPG_Sconce.description>
+  <ClassicRPG_WindowBox.label>оконный ящик с цветами</ClassicRPG_WindowBox.label>
+  <ClassicRPG_WindowBox.description>Закрепите на клетку ниже окна. Цветы бывают красными, белыми, синими и розовыми. Поверните для выбора варианта.</ClassicRPG_WindowBox.description>
+  <ClassicRPG_Pennant.label>знамя с гербом</ClassicRPG_Pennant.label>
+  <ClassicRPG_Pennant.description>Знамя на перекладине, закреплённой на стене с двух сторон. На выбор корона, солнце, дерево или звезда. Поверните для выбора варианта.</ClassicRPG_Pennant.description>
+</LanguageData>

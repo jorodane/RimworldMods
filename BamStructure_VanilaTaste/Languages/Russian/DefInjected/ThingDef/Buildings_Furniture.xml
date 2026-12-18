@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BamHammock.label>гамак</BamHammock.label>
+  <BamHammock.description>Удобное полотнище для отдыха, натянутое на деревянный каркас.</BamHammock.description>
+  <WoodBed.label>деревянная кровать</WoodBed.label>
+  <WoodBed.description>Деревянная кровать с удобным матрасом и постельным бельём.</WoodBed.description>
+  <WoodDoubleBed.label>двуспальная кровать</WoodDoubleBed.label>
+  <WoodDoubleBed.description>Простая деревянная кровать для двоих.</WoodDoubleBed.description>
+  <GoldRoyalBed.label>королевская кровать</GoldRoyalBed.label>
+  <GoldRoyalBed.description>Роскошная кровать для двоих с золотой инкрустацией. Удобная и красивая, она достойна знати.</GoldRoyalBed.description>
+  <BamSleepingBag.label>спальный мешок</BamSleepingBag.label>
+  <BamSleepingBag.description>Походная постель из ткани или кожи, часто на меху. Уступает кровати в удобстве, зато мало весит, легко сворачивается и улучшает сон в караване.</BamSleepingBag.description>
+  <SchoolChair.label>школьный стул</SchoolChair.label>
+  <SchoolChair.description>Симпатичный, но неудобный стул для обеденных столов и верстаков.</SchoolChair.description>
+  <RoundStool.label>круглая табуретка</RoundStool.label>
+  <RoundStool.description>Простое круглое сиденье для стола или верстака. Не слишком удобное.</RoundStool.description>
+  <LinkedTable.label>составной стол</LinkedTable.label>
+  <LinkedTable.description>Соединяется с соседними столами. Если поставить стулья, колонисты смогут здесь есть.</LinkedTable.description>
+  <LinkedCoveredTable.label>составной стол со скатертью</LinkedCoveredTable.label>
+  <LinkedCoveredTable.description>Соединяется с соседними столами. Если поставить стулья, колонисты смогут здесь есть.</LinkedCoveredTable.description>
+  <LinkedPlantPotRound.label>круглая сборная клумба</LinkedPlantPotRound.label>
+  <LinkedPlantPotRound.description>Соединяется с соседними клумбами. Цветы поднимают настроение тем, кто рядом.</LinkedPlantPotRound.description>
+  <LinkedPlantPotSquare.label>квадратная сборная клумба</LinkedPlantPotSquare.label>
+  <LinkedPlantPotSquare.description>Соединяется с соседними клумбами. Цветы поднимают настроение тем, кто рядом.</LinkedPlantPotSquare.description>
+  <ElectricFan.label>электровентилятор</ElectricFan.label>
+  <ElectricFan.description>Работает от сети и обдувает небольшой участок.</ElectricFan.description>
+  <SimpleStreetLamp.label>простой уличный фонарь</SimpleStreetLamp.label>
+  <SimpleStreetLamp.description>Даёт мягкий свет, подходит для улицы.</SimpleStreetLamp.description>
+  <Window.label>окно</Window.label>
+  <Window.description>Окно для установки на стену.</Window.description>
+</LanguageData>

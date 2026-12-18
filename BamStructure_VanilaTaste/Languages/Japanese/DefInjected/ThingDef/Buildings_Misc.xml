@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Coffin.label>棺</Coffin.label>
+  <Coffin.description>故人を丁重に葬るための装飾を施した棺。</Coffin.description>
+  <LightPenMarker.label>照明付き家畜囲いマーカー</LightPenMarker.label>
+  <LightPenMarker.description>柵やバリケード、壁、扉で囲んだ場所に立てる照明付きの標識。受け入れる動物を指定すると調教師が連れてきます。</LightPenMarker.description>
+</LanguageData>

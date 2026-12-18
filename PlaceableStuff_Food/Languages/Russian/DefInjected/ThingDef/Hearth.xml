@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RusticLoaf.label>хлеб на доске</TB_FoodProps_RusticLoaf.label>
+  <TB_FoodProps_RusticLoaf.description>Деревенский хлеб на доске, целый или нарезанный.</TB_FoodProps_RusticLoaf.description>
+  <TB_FoodProps_CheeseWheel.label>нарезанный сыр</TB_FoodProps_CheeseWheel.label>
+  <TB_FoodProps_CheeseWheel.description>Головка сыра, разрезанная на дольки разного размера.</TB_FoodProps_CheeseWheel.description>
+  <TB_FoodProps_Porridge.label>миска каши</TB_FoodProps_Porridge.label>
+  <TB_FoodProps_Porridge.description>Густая каша. Поворотом выберите добавку или почти пустую миску.</TB_FoodProps_Porridge.description>
+  <TB_FoodProps_HandPie.label>румяный пирожок</TB_FoodProps_HandPie.label>
+  <TB_FoodProps_HandPie.description>Целый или разрезанный пирожок на деревянном блюде.</TB_FoodProps_HandPie.description>
+  <TB_FoodProps_HoneyPot.label>горшочек мёда</TB_FoodProps_HoneyPot.label>
+  <TB_FoodProps_HoneyPot.description>Маленький жёлтый горшочек с мёдом.</TB_FoodProps_HoneyPot.description>
+  <TB_FoodProps_ApplePlate.label>тарелка яблок</TB_FoodProps_ApplePlate.label>
+  <TB_FoodProps_ApplePlate.description>Яблоки на тарелке, целые или нарезанные.</TB_FoodProps_ApplePlate.description>
+  <TB_FoodProps_BerryTart.label>ягодный тарт</TB_FoodProps_BerryTart.label>
+  <TB_FoodProps_BerryTart.description>Золотистый тарт. Поворотом выберите смесь ягод, клубнику, чернику или тарт без одного куска.</TB_FoodProps_BerryTart.description>
+  <TB_FoodProps_ButterDish.label>маслёнка</TB_FoodProps_ButterDish.label>
+  <TB_FoodProps_ButterDish.description>Небольшое блюдце для масла.</TB_FoodProps_ButterDish.description>
+  <TB_FoodProps_RoastVegetables.label>печёные овощи</TB_FoodProps_RoastVegetables.label>
+  <TB_FoodProps_RoastVegetables.description>Печёная морковь и другие корнеплоды на светлой керамической тарелке.</TB_FoodProps_RoastVegetables.description>
+  <TB_FoodProps_GarlicBraid.label>коса чеснока</TB_FoodProps_GarlicBraid.label>
+  <TB_FoodProps_GarlicBraid.description>Чеснок сушится на кухонном крючке. Поверните лицом в комнату и совместите крепление с краем стены.</TB_FoodProps_GarlicBraid.description>
+  <TB_FoodProps_GarlicBraidPair.label>две головки чеснока</TB_FoodProps_GarlicBraidPair.label>
+  <TB_FoodProps_GarlicBraidPair.description>Чеснок сушится на кухонном крючке. Поверните лицом в комнату и совместите крепление с краем стены.</TB_FoodProps_GarlicBraidPair.description>
+  <TB_FoodProps_GarlicBraidFour.label>большая коса чеснока</TB_FoodProps_GarlicBraidFour.label>
+  <TB_FoodProps_GarlicBraidFour.description>Чеснок сушится на кухонном крючке. Поверните лицом в комнату и совместите крепление с краем стены.</TB_FoodProps_GarlicBraidFour.description>
+  <TB_FoodProps_GarlicBraidLeaves.label>чеснок с ботвой</TB_FoodProps_GarlicBraidLeaves.label>
+  <TB_FoodProps_GarlicBraidLeaves.description>Чеснок сушится на кухонном крючке. Поверните лицом в комнату и совместите крепление с краем стены.</TB_FoodProps_GarlicBraidLeaves.description>
+  <TB_FoodProps_CuredSausages.label>два кольца колбасы</TB_FoodProps_CuredSausages.label>
+  <TB_FoodProps_CuredSausages.description>Вяленая колбаса на кухонной перекладине. Поверните лицом в комнату и совместите крепление с краем стены.</TB_FoodProps_CuredSausages.description>
+  <TB_FoodProps_CuredSausagesSingle.label>кольцо колбасы</TB_FoodProps_CuredSausagesSingle.label>
+  <TB_FoodProps_CuredSausagesSingle.description>Вяленая колбаса на кухонной перекладине. Поверните лицом в комнату и совместите крепление с краем стены.</TB_FoodProps_CuredSausagesSingle.description>
+  <TB_FoodProps_CuredSausagesThree.label>три кольца колбасы</TB_FoodProps_CuredSausagesThree.label>
+  <TB_FoodProps_CuredSausagesThree.description>Вяленая колбаса на кухонной перекладине. Поверните лицом в комнату и совместите крепление с краем стены.</TB_FoodProps_CuredSausagesThree.description>
+  <TB_FoodProps_CuredSausagesMixed.label>ассорти колбас</TB_FoodProps_CuredSausagesMixed.label>
+  <TB_FoodProps_CuredSausagesMixed.description>Вяленая колбаса на кухонной перекладине. Поверните лицом в комнату и совместите крепление с краем стены.</TB_FoodProps_CuredSausagesMixed.description>
+  <TB_FoodProps_VegetableBasket.label>корзина редиса</TB_FoodProps_VegetableBasket.label>
+  <TB_FoodProps_VegetableBasket.description>Неглубокая плетёная корзина редиса для кухонной полки.</TB_FoodProps_VegetableBasket.description>
+  <TB_FoodProps_OliveDish.label>блюдце оливок</TB_FoodProps_OliveDish.label>
+  <TB_FoodProps_OliveDish.description>Маленькое блюдце с чёрными или зелёными оливками.</TB_FoodProps_OliveDish.description>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Roof_LeftSide.label>左坡屋顶</Roof_LeftSide.label>
+  <Roof_Flat.label>平屋顶</Roof_Flat.label>
+  <Roof_RightSide.label>右坡屋顶</Roof_RightSide.label>
+  <Chimney_Simple.label>简易烟囱</Chimney_Simple.label>
+  <Chimney_Crown.label>带顶盖的烟囱</Chimney_Crown.label>
+</LanguageData>

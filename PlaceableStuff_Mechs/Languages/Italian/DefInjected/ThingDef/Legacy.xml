@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_WorkshopStool.label>sgabello da officina in polimero</TB_ColonyProps_WorkshopStool.label>
+  <TB_ColonyProps_WorkshopStool.description>Sgabello con seduta blu e tre gambe robuste.</TB_ColonyProps_WorkshopStool.description>
+  <TB_ColonyProps_SupplyTote.label>contenitore con chiusura</TB_ColonyProps_SupplyTote.label>
+  <TB_ColonyProps_SupplyTote.description>Cassetta verde acqua con fibbia gialla e impugnature incassate.</TB_ColonyProps_SupplyTote.description>
+  <TB_ColonyProps_DrainCover.label>griglia di scarico</TB_ColonyProps_DrainCover.label>
+  <TB_ColonyProps_DrainCover.description>Griglia piana in acciaio con viti incassate.</TB_ColonyProps_DrainCover.description>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Coffin.label>棺材</Coffin.label>
+  <Coffin.description>用于安葬逝者的精美棺木。</Coffin.description>
+  <LightPenMarker.label>带灯畜栏标记</LightPenMarker.label>
+  <LightPenMarker.description>兼作照明的畜栏标记。放在由栅栏、路障、墙和门围成的区域内，指定接收哪些动物，驯兽师就会把它们带进来。</LightPenMarker.description>
+</LanguageData>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TinyDish.label>접시 (원형)</TinyDish.label>
+  <TinyDishSquare.label>접시 (사각형)</TinyDishSquare.label>
+  <TinySpoon.label>숟가락</TinySpoon.label>
+  <TinyKnife.label>나이프</TinyKnife.label>
+  <TinyFork.label>포크</TinyFork.label>
+  <TinyChopStick.label>젓가락</TinyChopStick.label>
+  <TinyScissors.label>가위</TinyScissors.label>
+  <TinyMug.label>머그컵</TinyMug.label>
+  <TinyTeaCup_Orient.label>동양식 찻잔</TinyTeaCup_Orient.label>
+  <TinyTeaCup_Occident.label>서양식 찻잔</TinyTeaCup_Occident.label>
+  <TinyWineGlass.label>와인잔</TinyWineGlass.label>
+  <TinyNapkinBox.label>냅킨 상자</TinyNapkinBox.label>
+  <TinyCuttingBoard.label>도마</TinyCuttingBoard.label>
+  <TinyBook.label>책</TinyBook.label>
+  <TinyBookVertical.label>세워 놓은 책</TinyBookVertical.label>
+  <TinyBookOpen.label>펼쳐 놓은 책</TinyBookOpen.label>
+  <TinyBookDown.label>엎어 놓은 책</TinyBookDown.label>
+  <TinyBookend.label>북엔드</TinyBookend.label>
+  <TinyBallPointPen.label>볼펜</TinyBallPointPen.label>
+  <TinyPencil.label>연필</TinyPencil.label>
+  <TinyPillow.label>큰 베개</TinyPillow.label>
+  <TinyPillowSmall.label>작은 베개</TinyPillowSmall.label>
+  <TinyPlantPotFlower.label>화분 (꽃)</TinyPlantPotFlower.label>
+  <TinyPlantPotPlant.label>화분 (식물)</TinyPlantPotPlant.label>
+  <TinyBeerBottle.label>맥주병</TinyBeerBottle.label>
+  <TinyWineBottle.label>와인병</TinyWineBottle.label>
+  <TinyCylinder_Black.label>실린더 (검은색)</TinyCylinder_Black.label>
+  <TinyCylinder_White.label>실린더 (흰색)</TinyCylinder_White.label>
+  <TinyTube.label>튜브</TinyTube.label>
+  <TinyLipStick.label>립스틱</TinyLipStick.label>
+  <TinyDiffuser.label>디퓨저</TinyDiffuser.label>
+  <TinyPortraitRound.label>원형 액자</TinyPortraitRound.label>
+  <TinyPortraitRound.description>작은 원형 벽걸이 액자. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TinyPortraitRound.description>
+  <TinyPortraitSquare.label>사각형 액자</TinyPortraitSquare.label>
+  <TinyPortraitSquare.description>작은 사각 벽걸이 액자. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TinyPortraitSquare.description>
+  <TinyLandscapetSquare.label>풍경화</TinyLandscapetSquare.label>
+  <TinyLandscapetSquare.description>산과 해가 그려진 가로로 긴 벽걸이 액자. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TinyLandscapetSquare.description>
+  <TinyPhone.label>휴대전화</TinyPhone.label>
+  <RecessedLight.label>매립등</RecessedLight.label>
+  <TinyDeskLamp.label>책상등</TinyDeskLamp.label>
+  <TinyCandle.label>양초</TinyCandle.label>
+</LanguageData>

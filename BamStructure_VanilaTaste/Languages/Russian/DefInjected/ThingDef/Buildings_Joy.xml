@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DartBoard.label>мишень для дротиков</DartBoard.label>
+  <DartBoard.description>Игроки метают дротики в круглую мишень на стене и набирают очки. Игра развлекает и тренирует стрельбу.</DartBoard.description>
+  <RoundMirror.label>круглое зеркало</RoundMirror.label>
+  <RoundMirror.description>В круглом зеркале видно своё отражение. Красивым людям порой приятно прихорашиваться.</RoundMirror.description>
+  <SquareMirror.label>квадратное зеркало</SquareMirror.label>
+  <SquareMirror.description>В квадратном зеркале видно своё отражение. Красивым людям порой приятно прихорашиваться.</SquareMirror.description>
+</LanguageData>

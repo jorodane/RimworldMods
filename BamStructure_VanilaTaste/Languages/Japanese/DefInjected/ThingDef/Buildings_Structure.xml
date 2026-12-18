@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HalfHeightWall.label>腰壁</HalfHeightWall.label>
+  <HalfHeightWall.description>通行を遮り、屋根を支えます。上に物を1つ置けます。</HalfHeightWall.description>
+  <HalfWoodWall.label>木飾りの壁</HalfWoodWall.label>
+  <HalfWoodWall.description>木で飾った壁。通行を遮り、屋根を支えます。</HalfWoodWall.description>
+  <GlassWall.label>ガラス壁</GlassWall.label>
+  <GlassWall.description>中央にガラスをはめた壁。通行を遮り、屋根を支えます。</GlassWall.description>
+  <GlassWallOutside.label>ガラス外壁</GlassWallOutside.label>
+  <GlassWallOutside.description>広いガラス壁の外周に使います。</GlassWallOutside.description>
+  <FenceLight.label>照明付きの柵</FenceLight.label>
+  <FenceLight.description>家畜用の照明付きの柵。一部の動物は越えられます。捕食者は柵越しに狩りませんが、迷い込むことはあります。</FenceLight.description>
+  <FenceAutoLightGate.label>照明付き自動柵扉</FenceAutoLightGate.label>
+  <FenceAutoLightGate.description>一部の動物を遮り、調教師は家畜を連れて通れます。通電すると周囲を照らし、減速せず通れます。</FenceAutoLightGate.description>
+  <GlassDoor.label>ガラス扉</GlassDoor.label>
+  <GlassDoor.description>部屋を仕切るガラス扉。手で開けるため通行に時間がかかり、開閉速度は素材によって変わります。</GlassDoor.description>
+  <GlassAutodoor.label>ガラス自動扉</GlassAutodoor.label>
+  <GlassAutodoor.description>部屋を仕切るガラス扉。通電中は自動で開き、減速せず通れます。</GlassAutodoor.description>
+
+</LanguageData>

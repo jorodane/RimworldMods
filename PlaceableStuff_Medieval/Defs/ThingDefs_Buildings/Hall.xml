@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="TinyBase_Asc" Abstract="true" Name="TB_MedievalProps_PortraitWallBase">
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <altitudeLayer>ItemImportant</altitudeLayer>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>133</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>0.90</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+      <li>Stony</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_PortraitWallBase">
+    <defName>TB_MedievalProps_Portrait</defName>
+    <label>portrait in a bonnet</label>
+    <description>A small oval portrait in a thick frame. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>200</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/Portrait</texPath>
+      <drawSize>(0.4678,0.4678)</drawSize>
+    </graphicData>
+    <uiIconScale>1.9402</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_PortraitWallBase">
+    <defName>TB_MedievalProps_PortraitFarmer</defName>
+    <label>portrait in a straw hat</label>
+    <description>A small oval portrait in a thick frame. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>201</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/PortraitFarmer</texPath>
+      <drawSize>(0.4678,0.4678)</drawSize>
+    </graphicData>
+    <uiIconScale>1.9402</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_PortraitWallBase">
+    <defName>TB_MedievalProps_PortraitElder</defName>
+    <label>portrait of an elder</label>
+    <description>A small oval portrait in a thick frame. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>202</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/PortraitElder</texPath>
+      <drawSize>(0.4678,0.4678)</drawSize>
+    </graphicData>
+    <uiIconScale>1.9402</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_PortraitWallBase">
+    <defName>TB_MedievalProps_PortraitBeard</defName>
+    <label>portrait of a bearded man</label>
+    <description>A small oval portrait in a thick frame. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>203</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/PortraitBeard</texPath>
+      <drawSize>(0.4678,0.4678)</drawSize>
+    </graphicData>
+    <uiIconScale>1.9402</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc" Abstract="true" Name="TB_MedievalProps_WovenBannerWallBase">
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <altitudeLayer>ItemImportant</altitudeLayer>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>144</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>1.03</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>4</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_WovenBannerWallBase">
+    <defName>TB_MedievalProps_WovenBanner</defName>
+    <label>diamond wall hanging</label>
+    <description>An embroidered cloth hanging from a wooden rod. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>204</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/WovenBanner</texPath>
+      <drawSize>(0.64,0.64)</drawSize>
+    </graphicData>
+    <uiIconScale>1.4182</uiIconScale>
+    <uiIconOffset>(0,-0.1664)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_WovenBannerWallBase">
+    <defName>TB_MedievalProps_WovenBannerSun</defName>
+    <label>sun wall hanging</label>
+    <description>An embroidered cloth hanging from a wooden rod. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>205</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/WovenBannerSun</texPath>
+      <drawSize>(0.64,0.64)</drawSize>
+    </graphicData>
+    <uiIconScale>1.4182</uiIconScale>
+    <uiIconOffset>(0,-0.1664)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_WovenBannerWallBase">
+    <defName>TB_MedievalProps_WovenBannerOak</defName>
+    <label>oak leaf wall hanging</label>
+    <description>An embroidered cloth hanging from a wooden rod. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>206</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/WovenBannerOak</texPath>
+      <drawSize>(0.64,0.64)</drawSize>
+    </graphicData>
+    <uiIconScale>1.4182</uiIconScale>
+    <uiIconOffset>(0,-0.1664)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_WovenBannerWallBase">
+    <defName>TB_MedievalProps_WovenBannerLion</defName>
+    <label>lion wall hanging</label>
+    <description>An embroidered cloth hanging from a wooden rod. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>207</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/WovenBannerLion</texPath>
+      <drawSize>(0.64,0.64)</drawSize>
+    </graphicData>
+    <uiIconScale>1.4182</uiIconScale>
+    <uiIconOffset>(0,-0.1664)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TinyLamp">
+    <defName>TB_MedievalProps_CandleSconce</defName>
+    <label>wall candle sconce</label>
+    <tickerType>Normal</tickerType>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <description>A wall candle in a metal bracket. The flame goes out when the fuel runs out. The light color is adjustable. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>208</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <altitudeLayer>ItemImportant</altitudeLayer>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/CandleSconce</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.512,0.512)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.5</uiIconScale>
+    <uiIconOffset>(0,-0.223)</uiIconOffset>
+    <costList Inherit="False">
+      <WoodLog>1</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>120</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.75</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <comps Inherit="False">
+      <li Class="TinyBuilder.CompProperties_TinyThing">
+        <sortDescending>true</sortDescending>
+      </li>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>0.35</fuelConsumptionRate>
+        <fuelCapacity>5</fuelCapacity>
+        <initialFuelPercent>1</initialFuelPercent>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+        <fuelFilter>
+          <thingDefs>
+            <li>WoodLog</li>
+          </thingDefs>
+        </fuelFilter>
+      </li>
+      <li Class="TinyBuilder.CompProperties_GlowerWithNotify">
+        <glowRadius>1.8</glowRadius>
+        <glowColor>(255,189,126,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+        <darklightToggle>true</darklightToggle>
+      </li>
+      <li Class="CompProperties_FireOverlay">
+        <fireSize>0.1</fireSize>
+        <offsetSouth>(0,0,-0.098)</offsetSouth>
+        <offsetEast>(0.128,0,0.03)</offsetEast>
+        <offsetNorth>(0,0,0.158)</offsetNorth>
+        <offsetWest>(-0.128,0,0.03)</offsetWest>
+      </li>
+    </comps>
+    <researchPrerequisites Inherit="False" />
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>3</costStuffCount>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_MedievalProps_FoldedBlanket</defName>
+    <label>folded blanket</label>
+    <description>A soft blanket with gold trim. Rotate to change how it is folded.</description>
+    <uiOrder>209</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/FoldedBlanket</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.663704,0.663704)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.366599</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>138</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>0.96</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>4</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_MedievalProps_SpoonBowl</defName>
+    <label>bowl and spoon</label>
+    <description>A round bowl with a little wooden spoon resting inside.</description>
+    <uiOrder>210</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/SpoonBowl</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.31744,0.31744)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.857238</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <WoodLog>1</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>97</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.49</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_TerracottaJug</defName>
+    <label>glazed jug</label>
+    <description>A glazed jug for the kitchen table.</description>
+    <uiOrder>211</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/TerracottaJug</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.328145,0.328145)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.763976</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>114</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.69</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_MedievalProps_ClaspBooks</defName>
+    <label>clasped books</label>
+    <description>Two leather-bound books with brass clasps.</description>
+    <uiOrder>212</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/ClaspBooks</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.276645,0.276645)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.278571</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <WoodLog>2</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>110</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.65</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Leathery</li>
+      <li>Fabric</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_ToyKnight</defName>
+    <label>toy knight</label>
+    <description>A painted knight on a toy horse.</description>
+    <uiOrder>213</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/ToyKnight</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.180364,0.180364)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>5.028748</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>103</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.55</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_MedievalProps_CandleSnuffer</defName>
+    <label>candle snuffer</label>
+    <description>A small bell-shaped snuffer with a slender handle.</description>
+    <uiOrder>214</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/CandleSnuffer</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.266667,0.266667)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.401254</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>96</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.48</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_MedievalProps_SealKit</defName>
+    <label>wax seal kit</label>
+    <description>A letter seal and two pieces of wax laid out on a folded cloth.</description>
+    <uiOrder>215</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/SealKit</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.234467,0.234467)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.868297</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <statBases>
+      <WorkToBuild>105</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.58</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_MedievalProps_HandMirror</defName>
+    <label>hand mirror</label>
+    <description>A small mirror with a brass rim and a short handle.</description>
+    <uiOrder>216</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/HandMirror</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.260655,0.260655)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.479697</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Steel>2</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>107</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.60</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyLamp">
+    <defName>TB_MedievalProps_BrassOilLamp</defName>
+    <label>oil lantern</label>
+    <tickerType>Normal</tickerType>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <description>A refillable oil lantern with a glass shade. The flame goes out when the fuel runs out. The light color is adjustable.</description>
+    <uiOrder>217</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/BrassOilLamp</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.299055,0.299055)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.032828</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList Inherit="False">
+      <WoodLog>1</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>116</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.70</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <comps Inherit="False">
+      <li Class="TinyBuilder.CompProperties_TinyThing">
+        <sortDescending>true</sortDescending>
+      </li>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>0.35</fuelConsumptionRate>
+        <fuelCapacity>5</fuelCapacity>
+        <initialFuelPercent>1</initialFuelPercent>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+        <fuelFilter>
+          <thingDefs>
+            <li>WoodLog</li>
+          </thingDefs>
+        </fuelFilter>
+      </li>
+      <li Class="TinyBuilder.CompProperties_GlowerWithNotify">
+        <glowRadius>2.6</glowRadius>
+        <glowColor>(251,210,153,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+        <darklightToggle>true</darklightToggle>
+      </li>
+      <li Class="CompProperties_FireOverlay">
+        <fireSize>0.080596</fireSize>
+        <offsetSouth>(0.000721,0,-0.015602)</offsetSouth>
+        <offsetEast>(-0.000687,0,-0.015602)</offsetEast>
+        <offsetNorth>(-0.000925,0,-0.014948)</offsetNorth>
+        <offsetWest>(0.000687,0,-0.015118)</offsetWest>
+      </li>
+    </comps>
+    <researchPrerequisites Inherit="False" />
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>3</costStuffCount>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_Bookrest</defName>
+    <label>tabletop bookrest</label>
+    <description>A small sloped reading stand holding a leather-bound book.</description>
+    <uiOrder>218</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/Bookrest</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.467738,0.467738)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.939114</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <statBases>
+      <WorkToBuild>123</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.80</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+      <li>Stony</li>
+    </stuffCategories>
+  </ThingDef>
+</Defs>

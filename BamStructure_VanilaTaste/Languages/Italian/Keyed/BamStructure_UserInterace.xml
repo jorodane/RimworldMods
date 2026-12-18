@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BamStructure_UseCategoryIntegration>Raggruppa nella categoria BamStructure (richiede riavvio)</BamStructure_UseCategoryIntegration>
+  <BamStructure_Use_Ownership_Color>Mostra colore del proprietario</BamStructure_Use_Ownership_Color>
+  <BamStructure_Fan_Level_Desc>Ventilazione attuale — {CurrentLevel}</BamStructure_Fan_Level_Desc>
+  <BamStructure_Fan_Button_Desc>Passa a «{NextLevel}» (ora «{CurrentLevel}»)</BamStructure_Fan_Button_Desc>
+  <BamStructure_Fan_Gentle>Lieve</BamStructure_Fan_Gentle>
+  <BamStructure_Fan_Light>Moderato</BamStructure_Fan_Light>
+  <BamStructure_Fan_Strong>Forte</BamStructure_Fan_Strong>
+</LanguageData>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_SewingBasket.label>корзинка для шитья</TB_MedievalProps_SewingBasket.label>
+  <TB_MedievalProps_SewingBasket.description>Низкая корзинка, чтобы нитки и швейные принадлежности были под рукой.</TB_MedievalProps_SewingBasket.description>
+  <TB_MedievalProps_ThreadBobbin.label>катушка ниток</TB_MedievalProps_ThreadBobbin.label>
+  <TB_MedievalProps_ThreadBobbin.description>Катушка швейных ниток. Поворот меняет цвет и количество ниток.</TB_MedievalProps_ThreadBobbin.description>
+  <TB_MedievalProps_TailorShears.label>портновские ножницы</TB_MedievalProps_TailorShears.label>
+  <TB_MedievalProps_TailorShears.description>Тяжёлые железные ножницы с широкими кольцами для работы в перчатках.</TB_MedievalProps_TailorShears.description>
+  <TB_MedievalProps_ShoeLast.label>сапожная колодка</TB_MedievalProps_ShoeLast.label>
+  <TB_MedievalProps_ShoeLast.description>Форма в виде ступни для изготовления обуви.</TB_MedievalProps_ShoeLast.description>
+  <TB_MedievalProps_ApprenticeSlate.label>доска с отметками</TB_MedievalProps_ApprenticeSlate.label>
+  <TB_MedievalProps_ApprenticeSlate.description>Грифельная доска в тонкой раме с рисунком мелом. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_ApprenticeSlate.description>
+  <TB_MedievalProps_ApprenticeSlateBread.label>доска пекарни</TB_MedievalProps_ApprenticeSlateBread.label>
+  <TB_MedievalProps_ApprenticeSlateBread.description>Грифельная доска в тонкой раме с рисунком мелом. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_ApprenticeSlateBread.description>
+  <TB_MedievalProps_ApprenticeSlateFlower.label>доска с цветком</TB_MedievalProps_ApprenticeSlateFlower.label>
+  <TB_MedievalProps_ApprenticeSlateFlower.description>Грифельная доска в тонкой раме с рисунком мелом. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_ApprenticeSlateFlower.description>
+  <TB_MedievalProps_ApprenticeSlateSun.label>доска с восходом</TB_MedievalProps_ApprenticeSlateSun.label>
+  <TB_MedievalProps_ApprenticeSlateSun.description>Грифельная доска в тонкой раме с рисунком мелом. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_ApprenticeSlateSun.description>
+  <TB_MedievalProps_TiedParchment.label>связка пергамента</TB_MedievalProps_TiedParchment.label>
+  <TB_MedievalProps_TiedParchment.description>Пачка сложенных листов, перевязанных шнуром.</TB_MedievalProps_TiedParchment.description>
+  <TB_MedievalProps_Inkwell.label>перо и чернильница</TB_MedievalProps_Inkwell.label>
+  <TB_MedievalProps_Inkwell.description>Чернильница с перьями для письма.</TB_MedievalProps_Inkwell.description>
+  <TB_MedievalProps_Mortar.label>ступка с пестиком</TB_MedievalProps_Mortar.label>
+  <TB_MedievalProps_Mortar.description>Неглубокая каменная ступка для измельчения пряностей и трав.</TB_MedievalProps_Mortar.description>
+  <TB_MedievalProps_SeedJar.label>горшок для семян</TB_MedievalProps_SeedJar.label>
+  <TB_MedievalProps_SeedJar.description>Глазурованный горшок для хранения семян.</TB_MedievalProps_SeedJar.description>
+  <TB_MedievalProps_CooperMallet.label>киянка бондаря</TB_MedievalProps_CooperMallet.label>
+  <TB_MedievalProps_CooperMallet.description>Киянка для подгонки клёпок и обручей бочки.</TB_MedievalProps_CooperMallet.description>
+  <TB_MedievalProps_ToyBlocks.label>кубики</TB_MedievalProps_ToyBlocks.label>
+  <TB_MedievalProps_ToyBlocks.description>Набор кубиков для сборки башен и ворот.</TB_MedievalProps_ToyBlocks.description>
+  <TB_MedievalProps_MerchantScales.label>весы торговца</TB_MedievalProps_MerchantScales.label>
+  <TB_MedievalProps_MerchantScales.description>Настольные весы. Поворот меняет груз на чашах.</TB_MedievalProps_MerchantScales.description>
+  <TB_MedievalProps_CopperKettle.label>чайник</TB_MedievalProps_CopperKettle.label>
+  <TB_MedievalProps_CopperKettle.description>Приземистый чайник с дугообразной ручкой.</TB_MedievalProps_CopperKettle.description>
+  <TB_MedievalProps_WorkshopHooks.label>планка со щёткой и клещами</TB_MedievalProps_WorkshopHooks.label>
+  <TB_MedievalProps_WorkshopHooks.description>Настенная планка для инструментов мастерской. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_WorkshopHooks.description>
+  <TB_MedievalProps_WorkshopHooksMallet.label>планка с киянкой и клещами</TB_MedievalProps_WorkshopHooksMallet.label>
+  <TB_MedievalProps_WorkshopHooksMallet.description>Настенная планка для инструментов мастерской. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_WorkshopHooksMallet.description>
+  <TB_MedievalProps_WorkshopHooksSaw.label>планка со щёткой и пилой</TB_MedievalProps_WorkshopHooksSaw.label>
+  <TB_MedievalProps_WorkshopHooksSaw.description>Настенная планка для инструментов мастерской. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_WorkshopHooksSaw.description>
+  <TB_MedievalProps_WorkshopHooksKeys.label>ключница</TB_MedievalProps_WorkshopHooksKeys.label>
+  <TB_MedievalProps_WorkshopHooksKeys.description>Настенная планка для инструментов мастерской. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_WorkshopHooksKeys.description>
+</LanguageData>

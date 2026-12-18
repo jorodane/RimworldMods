@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TinyBuilderClear_Label>Svuota cache</TinyBuilderClear_Label>
+  <TinyBuilderClear_Description>Elimina i dati di posizionamento errati per poter costruire di nuovo nel punto desiderato.</TinyBuilderClear_Description>
+  <TinyBuilderClear_Warning>Svuotare la cache di costruzione? Gli spostamenti degli oggetti in costruzione potrebbero azzerarsi.</TinyBuilderClear_Warning>
+  <TinyBuilderClear_Complete>Cache di costruzione svuotata.</TinyBuilderClear_Complete>
+  <TinyBuilderSelect_Label>Seleziona decoro</TinyBuilderSelect_Label>
+  <TinyBuilderSelect_Description>Seleziona il decoro più vicino al cursore nella casella indicata.</TinyBuilderSelect_Description>
+  <TinyBuilderSelect_NoTinyThing>Nessun decoro in questa casella.</TinyBuilderSelect_NoTinyThing>
+  <TinyBuilderDeconstruct_Label>Smonta decoro</TinyBuilderDeconstruct_Label>
+  <TinyBuilderDeconstruct_Description>Smonta il decoro più vicino al cursore nella casella indicata.</TinyBuilderDeconstruct_Description>
+  <TinyBuilderCancel_Label>Annulla decoro</TinyBuilderCancel_Label>
+  <TinyBuilderCancel_Description>Annulla la costruzione del decoro più vicino al cursore nella casella indicata.</TinyBuilderCancel_Description>
+</LanguageData>

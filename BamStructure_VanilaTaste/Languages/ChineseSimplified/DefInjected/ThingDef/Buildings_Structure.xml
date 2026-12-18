@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HalfHeightWall.label>半高墙</HalfHeightWall.label>
+  <HalfHeightWall.description>阻挡通行并支撑屋顶。墙顶可放一件物品。</HalfHeightWall.description>
+  <HalfWoodWall.label>木饰墙</HalfWoodWall.label>
+  <HalfWoodWall.description>带木饰的墙，阻挡通行并支撑屋顶。</HalfWoodWall.description>
+  <GlassWall.label>玻璃墙</GlassWall.label>
+  <GlassWall.description>中间镶有玻璃，阻挡通行并支撑屋顶。</GlassWall.description>
+  <GlassWallOutside.label>玻璃外墙</GlassWallOutside.label>
+  <GlassWallOutside.description>用于大面积玻璃墙的外缘。</GlassWallOutside.description>
+  <FenceLight.label>带灯栅栏</FenceLight.label>
+  <FenceLight.description>用于圈养动物的带灯栅栏。有些动物可以翻过。捕食者不会隔着栅栏捕猎，但仍可能进入。</FenceLight.description>
+  <FenceAutoLightGate.label>带灯自动栅栏门</FenceAutoLightGate.label>
+  <FenceAutoLightGate.description>挡住部分动物，驯兽师可带动物通过。通电时照亮四周，行人无需减速。</FenceAutoLightGate.description>
+  <GlassDoor.label>玻璃门</GlassDoor.label>
+  <GlassDoor.description>分隔房间的玻璃门。手动开门会减慢通行，速度取决于门的材质。</GlassDoor.description>
+  <GlassAutodoor.label>玻璃自动门</GlassAutodoor.label>
+  <GlassAutodoor.description>分隔房间的玻璃门。通电后自动开关，行人无需减速。</GlassAutodoor.description>
+</LanguageData>

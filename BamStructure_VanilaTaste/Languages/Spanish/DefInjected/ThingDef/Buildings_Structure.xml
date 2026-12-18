@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HalfHeightWall.label>muro bajo</HalfHeightWall.label>
+  <HalfHeightWall.description>Impide el paso y sostiene el techo. Admite un objeto encima.</HalfHeightWall.description>
+  <HalfWoodWall.label>muro con adornos de madera</HalfWoodWall.label>
+  <HalfWoodWall.description>Muro decorado con madera. Impide el paso y sostiene el techo.</HalfWoodWall.description>
+  <GlassWall.label>muro de cristal</GlassWall.label>
+  <GlassWall.description>Muro con una franja central de cristal. Impide el paso y sostiene el techo.</GlassWall.description>
+  <GlassWallOutside.label>muro exterior de cristal</GlassWallOutside.label>
+  <GlassWallOutside.description>Para el borde exterior de grandes paredes de cristal.</GlassWallOutside.description>
+  <FenceLight.label>valla con luz</FenceLight.label>
+  <FenceLight.description>Valla iluminada que algunos animales pueden cruzar. Los depredadores no cazan al otro lado, aunque pueden entrar.</FenceLight.description>
+  <FenceAutoLightGate.label>portón automático con luz</FenceAutoLightGate.label>
+  <FenceAutoLightGate.description>Retiene a algunos animales y permite que los cuidadores los guíen. Con electricidad ilumina y no ralentiza el paso.</FenceAutoLightGate.description>
+  <GlassDoor.label>puerta de cristal</GlassDoor.label>
+  <GlassDoor.description>Separa habitaciones. La apertura manual ralentiza el paso según el material.</GlassDoor.description>
+  <GlassAutodoor.label>puerta automática de cristal</GlassAutodoor.label>
+  <GlassAutodoor.description>Separa habitaciones. Con electricidad se abre automáticamente sin ralentizar el paso.</GlassAutodoor.description>
+</LanguageData>

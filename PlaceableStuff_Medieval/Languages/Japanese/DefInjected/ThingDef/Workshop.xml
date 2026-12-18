@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_SewingBasket.label>裁縫かご</TB_MedievalProps_SewingBasket.label>
+  <TB_MedievalProps_SewingBasket.description>糸や裁縫道具を手元に置ける浅いかご。</TB_MedievalProps_SewingBasket.description>
+  <TB_MedievalProps_ThreadBobbin.label>糸巻き</TB_MedievalProps_ThreadBobbin.label>
+  <TB_MedievalProps_ThreadBobbin.description>縫い糸の糸巻き。回転で色と残量を選べます。</TB_MedievalProps_ThreadBobbin.description>
+  <TB_MedievalProps_TailorShears.label>裁ちばさみ</TB_MedievalProps_TailorShears.label>
+  <TB_MedievalProps_TailorShears.description>手袋をしたまま使える大きな持ち手の重い鉄ばさみ。</TB_MedievalProps_TailorShears.description>
+  <TB_MedievalProps_ShoeLast.label>靴型</TB_MedievalProps_ShoeLast.label>
+  <TB_MedievalProps_ShoeLast.description>靴を作るための足の形をした型。</TB_MedievalProps_ShoeLast.description>
+  <TB_MedievalProps_ApprenticeSlate.label>数え印の黒板</TB_MedievalProps_ApprenticeSlate.label>
+  <TB_MedievalProps_ApprenticeSlate.description>薄い額縁に入ったチョーク画の小さな黒板。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_ApprenticeSlate.description>
+  <TB_MedievalProps_ApprenticeSlateBread.label>パン屋の黒板</TB_MedievalProps_ApprenticeSlateBread.label>
+  <TB_MedievalProps_ApprenticeSlateBread.description>薄い額縁に入ったチョーク画の小さな黒板。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_ApprenticeSlateBread.description>
+  <TB_MedievalProps_ApprenticeSlateFlower.label>花の黒板</TB_MedievalProps_ApprenticeSlateFlower.label>
+  <TB_MedievalProps_ApprenticeSlateFlower.description>薄い額縁に入ったチョーク画の小さな黒板。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_ApprenticeSlateFlower.description>
+  <TB_MedievalProps_ApprenticeSlateSun.label>日の出の黒板</TB_MedievalProps_ApprenticeSlateSun.label>
+  <TB_MedievalProps_ApprenticeSlateSun.description>薄い額縁に入ったチョーク画の小さな黒板。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_ApprenticeSlateSun.description>
+  <TB_MedievalProps_TiedParchment.label>ひもで束ねた羊皮紙</TB_MedievalProps_TiedParchment.label>
+  <TB_MedievalProps_TiedParchment.description>折り畳んだ紙をひもで束ねたもの。</TB_MedievalProps_TiedParchment.description>
+  <TB_MedievalProps_Inkwell.label>羽根ペンとインク壺</TB_MedievalProps_Inkwell.label>
+  <TB_MedievalProps_Inkwell.description>すぐに書けるよう羽根ペンを挿したインク壺。</TB_MedievalProps_Inkwell.description>
+  <TB_MedievalProps_Mortar.label>乳鉢と乳棒</TB_MedievalProps_Mortar.label>
+  <TB_MedievalProps_Mortar.description>香辛料や薬草をすり潰す浅い石の乳鉢。</TB_MedievalProps_Mortar.description>
+  <TB_MedievalProps_SeedJar.label>種の壺</TB_MedievalProps_SeedJar.label>
+  <TB_MedievalProps_SeedJar.description>種を保存する釉薬をかけた壺。</TB_MedievalProps_SeedJar.description>
+  <TB_MedievalProps_CooperMallet.label>樽職人の木槌</TB_MedievalProps_CooperMallet.label>
+  <TB_MedievalProps_CooperMallet.description>樽の側板やたがをはめる木槌。</TB_MedievalProps_CooperMallet.description>
+  <TB_MedievalProps_ToyBlocks.label>積み木</TB_MedievalProps_ToyBlocks.label>
+  <TB_MedievalProps_ToyBlocks.description>小さな塔や門を作れる積み木のセット。</TB_MedievalProps_ToyBlocks.description>
+  <TB_MedievalProps_MerchantScales.label>商人の天秤</TB_MedievalProps_MerchantScales.label>
+  <TB_MedievalProps_MerchantScales.description>卓上用の天秤。回転で皿に載せる物を変えられます。</TB_MedievalProps_MerchantScales.description>
+  <TB_MedievalProps_CopperKettle.label>やかん</TB_MedievalProps_CopperKettle.label>
+  <TB_MedievalProps_CopperKettle.description>弓形の持ち手が付いた背の低いやかん。</TB_MedievalProps_CopperKettle.description>
+  <TB_MedievalProps_WorkshopHooks.label>ブラシとやっとこの掛け具</TB_MedievalProps_WorkshopHooks.label>
+  <TB_MedievalProps_WorkshopHooks.description>工房の道具を掛ける壁付けの棒。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_WorkshopHooks.description>
+  <TB_MedievalProps_WorkshopHooksMallet.label>木槌とやっとこの掛け具</TB_MedievalProps_WorkshopHooksMallet.label>
+  <TB_MedievalProps_WorkshopHooksMallet.description>工房の道具を掛ける壁付けの棒。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_WorkshopHooksMallet.description>
+  <TB_MedievalProps_WorkshopHooksSaw.label>ブラシとのこぎりの掛け具</TB_MedievalProps_WorkshopHooksSaw.label>
+  <TB_MedievalProps_WorkshopHooksSaw.description>工房の道具を掛ける壁付けの棒。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_WorkshopHooksSaw.description>
+  <TB_MedievalProps_WorkshopHooksKeys.label>鍵掛け</TB_MedievalProps_WorkshopHooksKeys.label>
+  <TB_MedievalProps_WorkshopHooksKeys.description>工房の道具を掛ける壁付けの棒。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_WorkshopHooksKeys.description>
+</LanguageData>

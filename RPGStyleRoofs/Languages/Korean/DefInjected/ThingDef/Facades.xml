@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_TimberFascia.label>가로 판벽</ClassicRPG_TimberFascia.label>
+  <ClassicRPG_TimberFascia.description>가로로 켠 널판에 양쪽 기둥을 덧댑니다. 지붕이 있는 칸에 놓는 외벽 장식으로 지붕을 지탱하지 않습니다.</ClassicRPG_TimberFascia.description>
+  <ClassicRPG_HalfTimber.label>목골 회벽</ClassicRPG_HalfTimber.label>
+  <ClassicRPG_HalfTimber.description>밝은 회벽 위로 나무 버팀대가 교차합니다. 지붕이 있는 칸에 놓는 외벽 장식으로 지붕을 지탱하지 않습니다.</ClassicRPG_HalfTimber.description>
+  <ClassicRPG_Fieldstone.label>들돌 벽면</ClassicRPG_Fieldstone.label>
+  <ClassicRPG_Fieldstone.description>크기가 다른 둥근 돌을 맞대어 쌓았습니다. 지붕이 있는 칸에 놓는 외벽 장식으로 지붕을 지탱하지 않습니다.</ClassicRPG_Fieldstone.description>
+  <ClassicRPG_Brickwork.label>벽돌 벽면</ClassicRPG_Brickwork.label>
+  <ClassicRPG_Brickwork.description>작은 벽돌을 엇갈려 쌓고 밑단에 받침돌을 댔습니다. 지붕이 있는 칸에 놓는 외벽 장식으로 지붕을 지탱하지 않습니다.</ClassicRPG_Brickwork.description>
+  <ClassicRPG_BoardBatten.label>세로 판벽</ClassicRPG_BoardBatten.label>
+  <ClassicRPG_BoardBatten.description>세로 판자 사이를 좁은 쫄대로 덮고 띠장을 박았습니다. 지붕이 있는 칸에 놓는 외벽 장식으로 지붕을 지탱하지 않습니다.</ClassicRPG_BoardBatten.description>
+</LanguageData>

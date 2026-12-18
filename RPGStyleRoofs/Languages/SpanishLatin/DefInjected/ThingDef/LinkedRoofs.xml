@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_LinkedRoof_DiagonalNW.label>tejado de tejas redondeadas (faldón izquierdo)</ClassicRPG_LinkedRoof_DiagonalNW.label>
+  <ClassicRPG_LinkedRoof_DiagonalNW.description>Hileras superpuestas de tejas redondeadas. Al avanzar a la derecha, sube cada columna una casilla. Coloca sobre un techo existente.</ClassicRPG_LinkedRoof_DiagonalNW.description>
+  <ClassicRPG_LinkedRoof_Flat.label>tejado de tejas redondeadas (tramo plano)</ClassicRPG_LinkedRoof_Flat.label>
+  <ClassicRPG_LinkedRoof_Flat.description>Hileras superpuestas de tejas redondeadas. Úsalo entre faldones o para cubrir una superficie ancha. Coloca sobre un techo existente.</ClassicRPG_LinkedRoof_Flat.description>
+  <ClassicRPG_LinkedRoof_DiagonalNE.label>tejado de tejas redondeadas (faldón derecho)</ClassicRPG_LinkedRoof_DiagonalNE.label>
+  <ClassicRPG_LinkedRoof_DiagonalNE.description>Hileras superpuestas de tejas redondeadas. Al avanzar a la derecha, baja cada columna una casilla. Coloca sobre un techo existente.</ClassicRPG_LinkedRoof_DiagonalNE.description>
+  <ClassicRPG_LinkedRoof_Corner.label>tejado de tejas redondeadas (vértice)</ClassicRPG_LinkedRoof_Corner.label>
+  <ClassicRPG_LinkedRoof_Corner.description>Hileras superpuestas de tejas redondeadas. La cima y las muescas se adaptan a los tramos contiguos. Coloca sobre un techo existente.</ClassicRPG_LinkedRoof_Corner.description>
+  <ClassicRPG_Lapboard_DiagonalNW.label>tejado de tablas solapadas (faldón izquierdo)</ClassicRPG_Lapboard_DiagonalNW.label>
+  <ClassicRPG_Lapboard_DiagonalNW.description>Tablas largas solapadas con sombras profundas bajo los bordes. Al avanzar a la derecha, sube cada columna una casilla. Coloca sobre un techo existente.</ClassicRPG_Lapboard_DiagonalNW.description>
+  <ClassicRPG_Lapboard_Flat.label>tejado de tablas solapadas (tramo plano)</ClassicRPG_Lapboard_Flat.label>
+  <ClassicRPG_Lapboard_Flat.description>Tablas largas solapadas con sombras profundas bajo los bordes. Úsalo entre faldones o para cubrir una superficie ancha. Coloca sobre un techo existente.</ClassicRPG_Lapboard_Flat.description>
+  <ClassicRPG_Lapboard_DiagonalNE.label>tejado de tablas solapadas (faldón derecho)</ClassicRPG_Lapboard_DiagonalNE.label>
+  <ClassicRPG_Lapboard_DiagonalNE.description>Tablas largas solapadas con sombras profundas bajo los bordes. Al avanzar a la derecha, baja cada columna una casilla. Coloca sobre un techo existente.</ClassicRPG_Lapboard_DiagonalNE.description>
+  <ClassicRPG_Lapboard_Corner.label>tejado de tablas solapadas (vértice)</ClassicRPG_Lapboard_Corner.label>
+  <ClassicRPG_Lapboard_Corner.description>Tablas largas solapadas con sombras profundas bajo los bordes. La cima y las muescas se adaptan a los tramos contiguos. Coloca sobre un techo existente.</ClassicRPG_Lapboard_Corner.description>
+  <ClassicRPG_Diamond_DiagonalNW.label>tejado de pizarra en rombos (faldón izquierdo)</ClassicRPG_Diamond_DiagonalNW.label>
+  <ClassicRPG_Diamond_DiagonalNW.description>Losas de pizarra puntiagudas con biseles claros. Al avanzar a la derecha, sube cada columna una casilla. Coloca sobre un techo existente.</ClassicRPG_Diamond_DiagonalNW.description>
+  <ClassicRPG_Diamond_Flat.label>tejado de pizarra en rombos (tramo plano)</ClassicRPG_Diamond_Flat.label>
+  <ClassicRPG_Diamond_Flat.description>Losas de pizarra puntiagudas con biseles claros. Úsalo entre faldones o para cubrir una superficie ancha. Coloca sobre un techo existente.</ClassicRPG_Diamond_Flat.description>
+  <ClassicRPG_Diamond_DiagonalNE.label>tejado de pizarra en rombos (faldón derecho)</ClassicRPG_Diamond_DiagonalNE.label>
+  <ClassicRPG_Diamond_DiagonalNE.description>Losas de pizarra puntiagudas con biseles claros. Al avanzar a la derecha, baja cada columna una casilla. Coloca sobre un techo existente.</ClassicRPG_Diamond_DiagonalNE.description>
+  <ClassicRPG_Diamond_Corner.label>tejado de pizarra en rombos (vértice)</ClassicRPG_Diamond_Corner.label>
+  <ClassicRPG_Diamond_Corner.description>Losas de pizarra puntiagudas con biseles claros. La cima y las muescas se adaptan a los tramos contiguos. Coloca sobre un techo existente.</ClassicRPG_Diamond_Corner.description>
+  <ClassicRPG_Ridge.label>cumbrera rematada</ClassicRPG_Ridge.label>
+  <ClassicRPG_Ridge.description>Coloca una fila vertical de remates entre los faldones de un techo existente.</ClassicRPG_Ridge.description>
+</LanguageData>

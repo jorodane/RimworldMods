@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CurbStoneStraight.label>直線の縁石</CurbStoneStraight.label>
+  <CurbStoneStraight.description>道の境界を示す石。</CurbStoneStraight.description>
+  <CurbStoneCorner.label>曲がり角の縁石</CurbStoneCorner.label>
+  <CurbStoneCorner.description>道の境界を示す石。</CurbStoneCorner.description>
+  <CurbStoneEdge.label>隅の縁石</CurbStoneEdge.label>
+  <CurbStoneEdge.description>道の境界を示す石。</CurbStoneEdge.description>
+  <CurbStoneDoubleEdge.label>両隅の縁石</CurbStoneDoubleEdge.label>
+  <CurbStoneDoubleEdge.description>道の境界を示す石。</CurbStoneDoubleEdge.description>
+  <CurbStoneDoubleEdgeEnd.label>両隅付き直線縁石</CurbStoneDoubleEdgeEnd.label>
+  <CurbStoneDoubleEdgeEnd.description>道の境界を示す石。</CurbStoneDoubleEdgeEnd.description>
+  <CurbStoneLeftEdgeEnd.label>左隅付き直線縁石</CurbStoneLeftEdgeEnd.label>
+  <CurbStoneLeftEdgeEnd.description>道の境界を示す石。</CurbStoneLeftEdgeEnd.description>
+  <CurbStoneRightEdgeEnd.label>右隅付き直線縁石</CurbStoneRightEdgeEnd.label>
+  <CurbStoneRightEdgeEnd.description>道の境界を示す石。</CurbStoneRightEdgeEnd.description>
+  <CurbStoneTripleEdge.label>三隅の縁石</CurbStoneTripleEdge.label>
+  <CurbStoneTripleEdge.description>道の境界を示す石。</CurbStoneTripleEdge.description>
+  <CurbStoneEveryEdge.label>四隅の縁石</CurbStoneEveryEdge.label>
+  <CurbStoneEveryEdge.description>道の境界を示す石。</CurbStoneEveryEdge.description>
+  <CurbStoneSquare.label>四角い縁石</CurbStoneSquare.label>
+  <CurbStoneSquare.description>道の境界を示す石。</CurbStoneSquare.description>
+  <CurbStoneDoubleStraight.label>平行な縁石</CurbStoneDoubleStraight.label>
+  <CurbStoneDoubleStraight.description>道の境界を示す石。</CurbStoneDoubleStraight.description>
+  <CurbStoneDoubleCorner.label>二重の曲がり角の縁石</CurbStoneDoubleCorner.label>
+  <CurbStoneDoubleCorner.description>道の境界を示す石。</CurbStoneDoubleCorner.description>
+  <CurbStoneDoubleEnd.label>両端の縁石</CurbStoneDoubleEnd.label>
+  <CurbStoneDoubleEnd.description>道の境界を示す石。</CurbStoneDoubleEnd.description>
+</LanguageData>

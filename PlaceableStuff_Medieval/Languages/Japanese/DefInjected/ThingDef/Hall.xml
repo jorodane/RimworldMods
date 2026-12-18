@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_Portrait.label>ボンネット姿の肖像画</TB_MedievalProps_Portrait.label>
+  <TB_MedievalProps_Portrait.description>厚い額縁に収めた小さな楕円の肖像画。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_Portrait.description>
+  <TB_MedievalProps_PortraitFarmer.label>麦わら帽子の肖像画</TB_MedievalProps_PortraitFarmer.label>
+  <TB_MedievalProps_PortraitFarmer.description>厚い額縁に収めた小さな楕円の肖像画。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_PortraitFarmer.description>
+  <TB_MedievalProps_PortraitElder.label>老人の肖像画</TB_MedievalProps_PortraitElder.label>
+  <TB_MedievalProps_PortraitElder.description>厚い額縁に収めた小さな楕円の肖像画。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_PortraitElder.description>
+  <TB_MedievalProps_PortraitBeard.label>ひげの男性の肖像画</TB_MedievalProps_PortraitBeard.label>
+  <TB_MedievalProps_PortraitBeard.description>厚い額縁に収めた小さな楕円の肖像画。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_PortraitBeard.description>
+  <TB_MedievalProps_WovenBanner.label>ひし形の壁掛け</TB_MedievalProps_WovenBanner.label>
+  <TB_MedievalProps_WovenBanner.description>木の棒に掛けた刺繍布。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_WovenBanner.description>
+  <TB_MedievalProps_WovenBannerSun.label>太陽の壁掛け</TB_MedievalProps_WovenBannerSun.label>
+  <TB_MedievalProps_WovenBannerSun.description>木の棒に掛けた刺繍布。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_WovenBannerSun.description>
+  <TB_MedievalProps_WovenBannerOak.label>オークの葉の壁掛け</TB_MedievalProps_WovenBannerOak.label>
+  <TB_MedievalProps_WovenBannerOak.description>木の棒に掛けた刺繍布。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_WovenBannerOak.description>
+  <TB_MedievalProps_WovenBannerLion.label>獅子の壁掛け</TB_MedievalProps_WovenBannerLion.label>
+  <TB_MedievalProps_WovenBannerLion.description>木の棒に掛けた刺繍布。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_WovenBannerLion.description>
+  <TB_MedievalProps_CandleSconce.label>壁掛け燭台</TB_MedievalProps_CandleSconce.label>
+  <TB_MedievalProps_CandleSconce.description>金具で壁に固定したろうそく。燃料が尽きると火が消えます。光の色を変更できます。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_MedievalProps_CandleSconce.description>
+  <TB_MedievalProps_FoldedBlanket.label>畳んだ毛布</TB_MedievalProps_FoldedBlanket.label>
+  <TB_MedievalProps_FoldedBlanket.description>金縁の柔らかい毛布。回転で畳み方を変えられます。</TB_MedievalProps_FoldedBlanket.description>
+  <TB_MedievalProps_SpoonBowl.label>器とさじ</TB_MedievalProps_SpoonBowl.label>
+  <TB_MedievalProps_SpoonBowl.description>小さな木のさじを入れた丸い器。</TB_MedievalProps_SpoonBowl.description>
+  <TB_MedievalProps_TerracottaJug.label>釉薬をかけた水差し</TB_MedievalProps_TerracottaJug.label>
+  <TB_MedievalProps_TerracottaJug.description>食卓用の釉薬をかけた水差し。</TB_MedievalProps_TerracottaJug.description>
+  <TB_MedievalProps_ClaspBooks.label>留め金付きの本</TB_MedievalProps_ClaspBooks.label>
+  <TB_MedievalProps_ClaspBooks.description>真鍮の留め金が付いた革装の本2冊。</TB_MedievalProps_ClaspBooks.description>
+  <TB_MedievalProps_ToyKnight.label>騎士のおもちゃ</TB_MedievalProps_ToyKnight.label>
+  <TB_MedievalProps_ToyKnight.description>おもちゃの馬に乗った彩色済みの騎士。</TB_MedievalProps_ToyKnight.description>
+  <TB_MedievalProps_CandleSnuffer.label>ろうそく消し</TB_MedievalProps_CandleSnuffer.label>
+  <TB_MedievalProps_CandleSnuffer.description>細い柄の付いた小さな釣鐘形の火消し。</TB_MedievalProps_CandleSnuffer.description>
+  <TB_MedievalProps_SealKit.label>封蝋セット</TB_MedievalProps_SealKit.label>
+  <TB_MedievalProps_SealKit.description>畳んだ布の上に印章と封蝋を2つ並べました。</TB_MedievalProps_SealKit.description>
+  <TB_MedievalProps_HandMirror.label>手鏡</TB_MedievalProps_HandMirror.label>
+  <TB_MedievalProps_HandMirror.description>真鍮の縁と短い柄が付いた小さな鏡。</TB_MedievalProps_HandMirror.description>
+  <TB_MedievalProps_BrassOilLamp.label>オイルランタン</TB_MedievalProps_BrassOilLamp.label>
+  <TB_MedievalProps_BrassOilLamp.description>ガラスのほやが付いた、燃料を補給できるランタン。燃料が尽きると火が消えます。光の色を変更できます。</TB_MedievalProps_BrassOilLamp.description>
+  <TB_MedievalProps_Bookrest.label>卓上書見台</TB_MedievalProps_Bookrest.label>
+  <TB_MedievalProps_Bookrest.description>革装の本を載せた小さな傾斜付きの書見台。</TB_MedievalProps_Bookrest.description>
+</LanguageData>

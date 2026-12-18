@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_DrinkCarton.label>cartón de leche con tapón</TB_FoodProps_DrinkCarton.label>
+  <TB_FoodProps_DrinkCarton.description>Cartón de leche con tapón de rosca en la cara inclinada.</TB_FoodProps_DrinkCarton.description>
+  <TB_FoodProps_DrinkCartonSealed.label>cartón de leche sellado</TB_FoodProps_DrinkCartonSealed.label>
+  <TB_FoodProps_DrinkCartonSealed.description>Cartón azul de leche con la junta superior sellada.</TB_FoodProps_DrinkCartonSealed.description>
+  <TB_FoodProps_DrinkCartonStraw.label>cartón de leche con pajita</TB_FoodProps_DrinkCartonStraw.label>
+  <TB_FoodProps_DrinkCartonStraw.description>Una pajita a rayas insertada en la abertura del cartón azul de leche.</TB_FoodProps_DrinkCartonStraw.description>
+  <TB_FoodProps_DrinkCartonOpen.label>cartón de leche abierto</TB_FoodProps_DrinkCartonOpen.label>
+  <TB_FoodProps_DrinkCartonOpen.description>Un extremo plegado del cartón azul se ha abierto hacia fuera para verter la leche.</TB_FoodProps_DrinkCartonOpen.description>
+  <TB_FoodProps_DriedFruitPouch.label>bolsa de albaricoques secos</TB_FoodProps_DriedFruitPouch.label>
+  <TB_FoodProps_DriedFruitPouch.description>Bolsa sellada de fruta deshidratada, colocada en plano con el contenido visible.</TB_FoodProps_DriedFruitPouch.description>
+  <TB_FoodProps_DriedFruitPouchBerries.label>bolsa de bayas secas</TB_FoodProps_DriedFruitPouchBerries.label>
+  <TB_FoodProps_DriedFruitPouchBerries.description>Bolsa sellada de fruta deshidratada, colocada en plano con el contenido visible.</TB_FoodProps_DriedFruitPouchBerries.description>
+  <TB_FoodProps_DriedFruitPouchPineapple.label>bolsa de piña seca</TB_FoodProps_DriedFruitPouchPineapple.label>
+  <TB_FoodProps_DriedFruitPouchPineapple.description>Bolsa sellada de fruta deshidratada, colocada en plano con el contenido visible.</TB_FoodProps_DriedFruitPouchPineapple.description>
+  <TB_FoodProps_DriedFruitPouchKiwi.label>bolsa de kiwi seco</TB_FoodProps_DriedFruitPouchKiwi.label>
+  <TB_FoodProps_DriedFruitPouchKiwi.description>Bolsa sellada de fruta deshidratada, colocada en plano con el contenido visible.</TB_FoodProps_DriedFruitPouchKiwi.description>
+  <TB_FoodProps_ProteinBars.label>dos barritas de proteínas</TB_FoodProps_ProteinBars.label>
+  <TB_FoodProps_ProteinBars.description>Un tentempié en la encimera para los turnos largos.</TB_FoodProps_ProteinBars.description>
+  <TB_FoodProps_ProteinBarsSingle.label>barrita de proteínas</TB_FoodProps_ProteinBarsSingle.label>
+  <TB_FoodProps_ProteinBarsSingle.description>Un tentempié en la encimera para los turnos largos.</TB_FoodProps_ProteinBarsSingle.description>
+  <TB_FoodProps_ProteinBarsStack.label>pila de barritas de proteínas</TB_FoodProps_ProteinBarsStack.label>
+  <TB_FoodProps_ProteinBarsStack.description>Un tentempié en la encimera para los turnos largos.</TB_FoodProps_ProteinBarsStack.description>
+  <TB_FoodProps_ProteinBarsOpen.label>barrita de proteínas abierta</TB_FoodProps_ProteinBarsOpen.label>
+  <TB_FoodProps_ProteinBarsOpen.description>Un tentempié en la encimera para los turnos largos.</TB_FoodProps_ProteinBarsOpen.description>
+  <TB_FoodProps_SmokedFish.label>dos pescados ahumados</TB_FoodProps_SmokedFish.label>
+  <TB_FoodProps_SmokedFish.description>Pescado ahumado sobre papel. Gira el papel para alinearlo con la mesa.</TB_FoodProps_SmokedFish.description>
+  <TB_FoodProps_SmokedFishSingle.label>pescado ahumado</TB_FoodProps_SmokedFishSingle.label>
+  <TB_FoodProps_SmokedFishSingle.description>Pescado ahumado sobre papel. Gira el papel para alinearlo con la mesa.</TB_FoodProps_SmokedFishSingle.description>
+  <TB_FoodProps_SmokedFishThree.label>tres pescados ahumados</TB_FoodProps_SmokedFishThree.label>
+  <TB_FoodProps_SmokedFishThree.description>Pescado ahumado sobre papel. Gira el papel para alinearlo con la mesa.</TB_FoodProps_SmokedFishThree.description>
+  <TB_FoodProps_SmokedFishOpposed.label>pescados ahumados contrapuestos</TB_FoodProps_SmokedFishOpposed.label>
+  <TB_FoodProps_SmokedFishOpposed.description>Pescado ahumado sobre papel. Gira el papel para alinearlo con la mesa.</TB_FoodProps_SmokedFishOpposed.description>
+</LanguageData>

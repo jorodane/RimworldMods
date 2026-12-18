@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_DrinkCarton.label>뚜껑 우유 팩</TB_FoodProps_DrinkCarton.label>
+  <TB_FoodProps_DrinkCarton.description>경사진 윗면에 돌려 여는 뚜껑이 달린 우유 팩.</TB_FoodProps_DrinkCarton.description>
+  <TB_FoodProps_DrinkCartonSealed.label>미개봉 우유 팩</TB_FoodProps_DrinkCartonSealed.label>
+  <TB_FoodProps_DrinkCartonSealed.description>윗부분을 접어 밀봉한 파란 우유 팩.</TB_FoodProps_DrinkCartonSealed.description>
+  <TB_FoodProps_DrinkCartonStraw.label>빨대 우유 팩</TB_FoodProps_DrinkCartonStraw.label>
+  <TB_FoodProps_DrinkCartonStraw.description>한쪽을 펼친 종이팩 입구에 줄무늬 빨대를 꽂은 우유 팩.</TB_FoodProps_DrinkCartonStraw.description>
+  <TB_FoodProps_DrinkCartonOpen.label>개봉한 우유 팩</TB_FoodProps_DrinkCartonOpen.label>
+  <TB_FoodProps_DrinkCartonOpen.description>한쪽 끝에 접혀 있던 종이를 바깥으로 펼쳐 따르기 쉽게 만든 우유 팩.</TB_FoodProps_DrinkCartonOpen.description>
+  <TB_FoodProps_DriedFruitPouch.label>말린 살구 파우치</TB_FoodProps_DriedFruitPouch.label>
+  <TB_FoodProps_DriedFruitPouch.description>말린 과일이 보이도록 눕혀 둔 밀봉 파우치.</TB_FoodProps_DriedFruitPouch.description>
+  <TB_FoodProps_DriedFruitPouchBerries.label>말린 베리 파우치</TB_FoodProps_DriedFruitPouchBerries.label>
+  <TB_FoodProps_DriedFruitPouchBerries.description>말린 과일이 보이도록 눕혀 둔 밀봉 파우치.</TB_FoodProps_DriedFruitPouchBerries.description>
+  <TB_FoodProps_DriedFruitPouchPineapple.label>파인애플 파우치</TB_FoodProps_DriedFruitPouchPineapple.label>
+  <TB_FoodProps_DriedFruitPouchPineapple.description>말린 과일이 보이도록 눕혀 둔 밀봉 파우치.</TB_FoodProps_DriedFruitPouchPineapple.description>
+  <TB_FoodProps_DriedFruitPouchKiwi.label>말린 키위 파우치</TB_FoodProps_DriedFruitPouchKiwi.label>
+  <TB_FoodProps_DriedFruitPouchKiwi.description>말린 과일이 보이도록 눕혀 둔 밀봉 파우치.</TB_FoodProps_DriedFruitPouchKiwi.description>
+  <TB_FoodProps_ProteinBars.label>단백질 바 두 개</TB_FoodProps_ProteinBars.label>
+  <TB_FoodProps_ProteinBars.description>긴 교대 근무에 대비해 조리대 위에 챙겨 둔 간식.</TB_FoodProps_ProteinBars.description>
+  <TB_FoodProps_ProteinBarsSingle.label>단백질 바 한 개</TB_FoodProps_ProteinBarsSingle.label>
+  <TB_FoodProps_ProteinBarsSingle.description>긴 교대 근무에 대비해 조리대 위에 챙겨 둔 간식.</TB_FoodProps_ProteinBarsSingle.description>
+  <TB_FoodProps_ProteinBarsStack.label>단백질 바 세 개</TB_FoodProps_ProteinBarsStack.label>
+  <TB_FoodProps_ProteinBarsStack.description>긴 교대 근무에 대비해 조리대 위에 챙겨 둔 간식.</TB_FoodProps_ProteinBarsStack.description>
+  <TB_FoodProps_ProteinBarsOpen.label>포장을 뜯은 바</TB_FoodProps_ProteinBarsOpen.label>
+  <TB_FoodProps_ProteinBarsOpen.description>긴 교대 근무에 대비해 조리대 위에 챙겨 둔 간식.</TB_FoodProps_ProteinBarsOpen.description>
+  <TB_FoodProps_SmokedFish.label>훈제 생선 두 마리</TB_FoodProps_SmokedFish.label>
+  <TB_FoodProps_SmokedFish.description>종이에 받쳐 내놓은 훈제 생선. 식탁 모서리에 맞춰 종이째 돌려 놓을 수 있다.</TB_FoodProps_SmokedFish.description>
+  <TB_FoodProps_SmokedFishSingle.label>훈제 생선 한 마리</TB_FoodProps_SmokedFishSingle.label>
+  <TB_FoodProps_SmokedFishSingle.description>종이에 받쳐 내놓은 훈제 생선. 식탁 모서리에 맞춰 종이째 돌려 놓을 수 있다.</TB_FoodProps_SmokedFishSingle.description>
+  <TB_FoodProps_SmokedFishThree.label>훈제 생선 세 마리</TB_FoodProps_SmokedFishThree.label>
+  <TB_FoodProps_SmokedFishThree.description>종이에 받쳐 내놓은 훈제 생선. 식탁 모서리에 맞춰 종이째 돌려 놓을 수 있다.</TB_FoodProps_SmokedFishThree.description>
+  <TB_FoodProps_SmokedFishOpposed.label>엇갈린 훈제 생선</TB_FoodProps_SmokedFishOpposed.label>
+  <TB_FoodProps_SmokedFishOpposed.description>종이에 받쳐 내놓은 훈제 생선. 식탁 모서리에 맞춰 종이째 돌려 놓을 수 있다.</TB_FoodProps_SmokedFishOpposed.description>
+</LanguageData>

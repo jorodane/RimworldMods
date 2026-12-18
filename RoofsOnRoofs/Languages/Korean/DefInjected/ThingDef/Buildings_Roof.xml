@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Roof_LeftSide.label>지붕 (왼쪽 경사)</Roof_LeftSide.label>
+  <Roof_Flat.label>지붕 (평면)</Roof_Flat.label>
+  <Roof_RightSide.label>지붕 (오른쪽 경사)</Roof_RightSide.label>
+  <Chimney_Simple.label>단순 굴뚝</Chimney_Simple.label>
+  <Chimney_Crown.label>갓 달린 굴뚝</Chimney_Crown.label>
+</LanguageData>

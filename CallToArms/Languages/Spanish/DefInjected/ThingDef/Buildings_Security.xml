@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EmergencyAlarm.label>alarma de emergencia</EmergencyAlarm.label>
+  <EmergencyAlarm.description>Alarma de pared que reúne a los colonos en un punto a 8 casillas como máximo.</EmergencyAlarm.description>
+  <Mini_Town_Bell.label>campana de alarma pequeña</Mini_Town_Bell.label>
+  <Mini_Town_Bell.description>Reúne a los colonos en un punto situado en un radio de 12 casillas.</Mini_Town_Bell.description>
+  <Medium_Town_Bell.label>campana de alarma mediana</Medium_Town_Bell.label>
+  <Medium_Town_Bell.description>Reúne a los colonos en un punto situado en un radio de 25 casillas.</Medium_Town_Bell.description>
+</LanguageData>

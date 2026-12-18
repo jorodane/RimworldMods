@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_RushRug.label>素編地墊</TB_MedievalProps_RushRug.label>
+  <TB_MedievalProps_RushRug.description>用編帶製成的橢圓地墊。旋轉時編織圖案保持不變。</TB_MedievalProps_RushRug.description>
+  <TB_MedievalProps_RushRugRing.label>棕環編織墊</TB_MedievalProps_RushRugRing.label>
+  <TB_MedievalProps_RushRugRing.description>用編帶製成的橢圓地墊。旋轉時編織圖案保持不變。</TB_MedievalProps_RushRugRing.description>
+  <TB_MedievalProps_RushRugDoubleRing.label>藍環編織墊</TB_MedievalProps_RushRugDoubleRing.label>
+  <TB_MedievalProps_RushRugDoubleRing.description>用編帶製成的橢圓地墊。旋轉時編織圖案保持不變。</TB_MedievalProps_RushRugDoubleRing.description>
+  <TB_MedievalProps_RushRugDiamond.label>菱紋編織墊</TB_MedievalProps_RushRugDiamond.label>
+  <TB_MedievalProps_RushRugDiamond.description>用編帶製成的橢圓地墊。旋轉時編織圖案保持不變。</TB_MedievalProps_RushRugDiamond.description>
+  <TB_MedievalProps_RushRugSun.label>太陽紋編織墊</TB_MedievalProps_RushRugSun.label>
+  <TB_MedievalProps_RushRugSun.description>用編帶製成的橢圓地墊。旋轉時編織圖案保持不變。</TB_MedievalProps_RushRugSun.description>
+  <TB_MedievalProps_OpenLedger.label>空白帳簿</TB_MedievalProps_OpenLedger.label>
+  <TB_MedievalProps_OpenLedger.description>攤在桌上的裝訂帳簿。可轉向讀者。</TB_MedievalProps_OpenLedger.description>
+  <TB_MedievalProps_OpenLedgerRibbon.label>帶書簽的帳簿</TB_MedievalProps_OpenLedgerRibbon.label>
+  <TB_MedievalProps_OpenLedgerRibbon.description>攤在桌上的裝訂帳簿。可轉向讀者。</TB_MedievalProps_OpenLedgerRibbon.description>
+  <TB_MedievalProps_OpenLedgerHerb.label>夾著壓乾草藥的帳簿</TB_MedievalProps_OpenLedgerHerb.label>
+  <TB_MedievalProps_OpenLedgerHerb.description>攤在桌上的裝訂帳簿。可轉向讀者。</TB_MedievalProps_OpenLedgerHerb.description>
+  <TB_MedievalProps_OpenLedgerMap.label>帶地圖的帳簿</TB_MedievalProps_OpenLedgerMap.label>
+  <TB_MedievalProps_OpenLedgerMap.description>攤在桌上的裝訂帳簿。可轉向讀者。</TB_MedievalProps_OpenLedgerMap.description>
+  <TB_MedievalProps_OpenLedgerTally.label>帶計數符號的帳簿</TB_MedievalProps_OpenLedgerTally.label>
+  <TB_MedievalProps_OpenLedgerTally.description>攤在桌上的裝訂帳簿。可轉向讀者。</TB_MedievalProps_OpenLedgerTally.description>
+  <TB_MedievalProps_DinnerCloth.label>葉紋鑲邊桌布</TB_MedievalProps_DinnerCloth.label>
+  <TB_MedievalProps_DinnerCloth.description>手繡方桌布。刺繡圖案隨桌布一起旋轉。</TB_MedievalProps_DinnerCloth.description>
+  <TB_MedievalProps_DinnerClothLavender.label>薰衣草桌布</TB_MedievalProps_DinnerClothLavender.label>
+  <TB_MedievalProps_DinnerClothLavender.description>手繡方桌布。刺繡圖案隨桌布一起旋轉。</TB_MedievalProps_DinnerClothLavender.description>
+  <TB_MedievalProps_DinnerClothZigzag.label>鋸齒紋桌布</TB_MedievalProps_DinnerClothZigzag.label>
+  <TB_MedievalProps_DinnerClothZigzag.description>手繡方桌布。刺繡圖案隨桌布一起旋轉。</TB_MedievalProps_DinnerClothZigzag.description>
+  <TB_MedievalProps_DinnerClothSun.label>太陽雛菊桌布</TB_MedievalProps_DinnerClothSun.label>
+  <TB_MedievalProps_DinnerClothSun.description>手繡方桌布。刺繡圖案隨桌布一起旋轉。</TB_MedievalProps_DinnerClothSun.description>
+  <TB_MedievalProps_DinnerClothStars.label>星紋鑲邊桌布</TB_MedievalProps_DinnerClothStars.label>
+  <TB_MedievalProps_DinnerClothStars.description>手繡方桌布。刺繡圖案隨桌布一起旋轉。</TB_MedievalProps_DinnerClothStars.description>
+</LanguageData>

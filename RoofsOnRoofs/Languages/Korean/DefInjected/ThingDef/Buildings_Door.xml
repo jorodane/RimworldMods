@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FilledDoor.label>꽉찬문</FilledDoor.label>
+	<FilledAutodoor.label>꽉찬 자동문</FilledAutodoor.label>
+	<RevolvingDoor.label>회전문</RevolvingDoor.label>
+</LanguageData>

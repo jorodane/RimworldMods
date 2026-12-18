@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Roof_LeftSide.label>falda sinistra</Roof_LeftSide.label>
+  <Roof_Flat.label>tetto piano</Roof_Flat.label>
+  <Roof_RightSide.label>falda destra</Roof_RightSide.label>
+  <Chimney_Simple.label>comignolo semplice</Chimney_Simple.label>
+  <Chimney_Crown.label>comignolo con cappello</Chimney_Crown.label>
+</LanguageData>

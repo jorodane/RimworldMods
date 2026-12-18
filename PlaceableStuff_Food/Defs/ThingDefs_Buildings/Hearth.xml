@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_RusticLoaf</defName>
+    <label>bread on a board</label>
+    <description>A country loaf on a wooden board, whole or sliced.</description>
+    <uiOrder>413</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/RusticLoaf</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.378128,0.378128)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.39865</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawRice>3</RawRice>
+      <WoodLog>1</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>113</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.68</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_CheeseWheel</defName>
+    <label>cut cheese</label>
+    <description>A wheel of cheese cut into wedges of different sizes.</description>
+    <uiOrder>414</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/CheeseWheel</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.262982,0.262982)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.448936</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Milk>3</Milk>
+    </costList>
+    <statBases>
+      <WorkToBuild>113</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.68</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_Porridge</defName>
+    <label>bowl of porridge</label>
+    <description>A serving of thick grain porridge. Rotate to pick a topping or a nearly empty bowl.</description>
+    <uiOrder>415</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/Porridge</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.257164,0.257164)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.526877</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawRice>2</RawRice>
+    </costList>
+    <statBases>
+      <WorkToBuild>103</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.55</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_HandPie</defName>
+    <label>golden hand pie</label>
+    <description>A golden pie on a wooden platter, whole or sliced.</description>
+    <uiOrder>416</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/HandPie</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.193761,0.193761)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.681031</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawRice>2</RawRice>
+      <RawBerries>1</RawBerries>
+    </costList>
+    <statBases>
+      <WorkToBuild>107</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.60</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_FoodProps_HoneyPot</defName>
+    <label>honey pot</label>
+    <description>A small yellow honey pot.</description>
+    <uiOrder>417</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/HoneyPot</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.259084,0.259084)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.500773</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <WoodLog>1</WoodLog>
+      <RawBerries>2</RawBerries>
+    </costList>
+    <statBases>
+      <WorkToBuild>112</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.66</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_ApplePlate</defName>
+    <label>plate of apples</label>
+    <description>A plate of apples, whole or sliced.</description>
+    <uiOrder>418</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/ApplePlate</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.339782,0.339782)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.669327</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawBerries>3</RawBerries>
+    </costList>
+    <statBases>
+      <WorkToBuild>121</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.77</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_BerryTart</defName>
+    <label>berry tart</label>
+    <description>A golden tart. Rotate to choose mixed berries, strawberries, blueberries or a tart with a slice missing.</description>
+    <uiOrder>419</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/BerryTart</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.261872,0.261872)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.463508</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawRice>2</RawRice>
+      <RawBerries>2</RawBerries>
+    </costList>
+    <statBases>
+      <WorkToBuild>110</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.65</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_ButterDish</defName>
+    <label>butter dish</label>
+    <description>A small dish for serving butter.</description>
+    <uiOrder>420</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/ButterDish</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.199111,0.199111)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.555233</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Milk>2</Milk>
+    </costList>
+    <statBases>
+      <WorkToBuild>96</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.48</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_RoastVegetables</defName>
+    <label>plate of roast vegetables</label>
+    <description>Roasted roots and carrots on a pale ceramic plate.</description>
+    <uiOrder>421</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/RoastVegetables</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.348771,0.348771)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.600539</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawPotatoes>3</RawPotatoes>
+    </costList>
+    <statBases>
+      <WorkToBuild>120</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.75</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc" Abstract="true" Name="TB_FoodProps_GarlicBraidWallBase">
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <altitudeLayer>ItemImportant</altitudeLayer>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <costList>
+      <RawPotatoes>2</RawPotatoes>
+      <Cloth>1</Cloth>
+    </costList>
+    <statBases>
+      <WorkToBuild>114</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.69</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_GarlicBraidWallBase">
+    <defName>TB_FoodProps_GarlicBraid</defName>
+    <label>garlic braid</label>
+    <description>Garlic drying on a kitchen hook. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>422</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/GarlicBraid</texPath>
+      <drawSize>(0.3223,0.3223)</drawSize>
+    </graphicData>
+    <uiIconScale>2.8161</uiIconScale>
+    <uiIconOffset>(0,-0.1785)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_GarlicBraidWallBase">
+    <defName>TB_FoodProps_GarlicBraidPair</defName>
+    <label>garlic pair</label>
+    <description>Garlic drying on a kitchen hook. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>423</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/GarlicBraidPair</texPath>
+      <drawSize>(0.2956,0.2956)</drawSize>
+    </graphicData>
+    <uiIconScale>3.0705</uiIconScale>
+    <uiIconOffset>(0,-0.1725)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_GarlicBraidWallBase">
+    <defName>TB_FoodProps_GarlicBraidFour</defName>
+    <label>large garlic braid</label>
+    <description>Garlic drying on a kitchen hook. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>424</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/GarlicBraidFour</texPath>
+      <drawSize>(0.3747,0.3747)</drawSize>
+    </graphicData>
+    <uiIconScale>2.4223</uiIconScale>
+    <uiIconOffset>(0,-0.1604)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_GarlicBraidWallBase">
+    <defName>TB_FoodProps_GarlicBraidLeaves</defName>
+    <label>leafy garlic braid</label>
+    <description>Garlic drying on a kitchen hook. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>425</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/GarlicBraidLeaves</texPath>
+      <drawSize>(0.3665,0.3665)</drawSize>
+    </graphicData>
+    <uiIconScale>2.4765</uiIconScale>
+    <uiIconOffset>(0,-0.1725)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc" Abstract="true" Name="TB_FoodProps_CuredSausagesWallBase">
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <altitudeLayer>ItemImportant</altitudeLayer>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <costList>
+      <MealSimple>1</MealSimple>
+    </costList>
+    <statBases>
+      <WorkToBuild>118</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.73</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_CuredSausagesWallBase">
+    <defName>TB_FoodProps_CuredSausages</defName>
+    <label>pair of sausage loops</label>
+    <description>Cured sausage hanging from a wooden kitchen rail. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>426</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/CuredSausages</texPath>
+      <drawSize>(0.4049,0.4049)</drawSize>
+    </graphicData>
+    <uiIconScale>2.2416</uiIconScale>
+    <uiIconOffset>(0,-0.1785)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_CuredSausagesWallBase">
+    <defName>TB_FoodProps_CuredSausagesSingle</defName>
+    <label>single sausage loop</label>
+    <description>Cured sausage hanging from a wooden kitchen rail. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>427</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/CuredSausagesSingle</texPath>
+      <drawSize>(0.3607,0.3607)</drawSize>
+    </graphicData>
+    <uiIconScale>2.5163</uiIconScale>
+    <uiIconOffset>(0,-0.1845)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_CuredSausagesWallBase">
+    <defName>TB_FoodProps_CuredSausagesThree</defName>
+    <label>three sausage loops</label>
+    <description>Cured sausage hanging from a wooden kitchen rail. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>428</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/CuredSausagesThree</texPath>
+      <drawSize>(0.4748,0.4748)</drawSize>
+    </graphicData>
+    <uiIconScale>1.9116</uiIconScale>
+    <uiIconOffset>(0,-0.1664)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_CuredSausagesWallBase">
+    <defName>TB_FoodProps_CuredSausagesMixed</defName>
+    <label>mixed sausages</label>
+    <description>Cured sausage hanging from a wooden kitchen rail. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>429</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/CuredSausagesMixed</texPath>
+      <drawSize>(0.4108,0.4108)</drawSize>
+    </graphicData>
+    <uiIconScale>2.2094</uiIconScale>
+    <uiIconOffset>(0,-0.1785)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_FoodProps_VegetableBasket</defName>
+    <label>basket of radishes</label>
+    <description>A shallow wicker basket of radishes sized for a kitchen shelf.</description>
+    <uiOrder>430</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/VegetableBasket</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.465778,0.465778)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.947274</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawPotatoes>3</RawPotatoes>
+    </costList>
+    <statBases>
+      <WorkToBuild>123</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.80</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_OliveDish</defName>
+    <label>dish of olives</label>
+    <description>A small dish of black or green olives.</description>
+    <uiOrder>431</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/OliveDish</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.185018,0.185018)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.902207</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawBerries>2</RawBerries>
+    </costList>
+    <statBases>
+      <WorkToBuild>96</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.48</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+</Defs>

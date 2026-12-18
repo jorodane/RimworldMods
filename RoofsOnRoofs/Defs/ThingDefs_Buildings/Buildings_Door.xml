@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+	<ThingDef Name="FilledDoor" ParentName="DoorBase">
+		<defName>FilledDoor</defName>
+		<label>filled door</label>
+		<statBases>
+			<WorkToBuild>900</WorkToBuild>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Door/FilledDoorSimple_Mover</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<damageData>
+				<enabled>false</enabled>
+			</damageData>
+		</graphicData>
+		<uiIconPath>Things/Building/Door/FilledDoorSimple_MenuIcon</uiIconPath>
+		<costStuffCount>30</costStuffCount>
+		<designationHotKey>Misc1</designationHotKey>
+		<building>
+			<isStuffableAirtight>true</isStuffableAirtight>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Door/FilledDoor_Blueprint</texPath>
+			</blueprintGraphicData>
+		</building>
+	</ThingDef>
+
+	<ThingDef Name="FilledAutodoor" ParentName="DoorBase">
+		<defName>FilledAutodoor</defName>
+		<label>filled autodoor</label>
+		<statBases>
+			<WorkToBuild>1100</WorkToBuild>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Door/FilledAutodoor_Mover</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<damageData>
+				<enabled>false</enabled>
+			</damageData>
+		</graphicData>
+		<uiIconPath>Things/Building/Door/FilledAutodoor_MenuIcon</uiIconPath>
+		<costList>
+			<Steel>50</Steel>
+			<ComponentIndustrial>2</ComponentIndustrial>
+		</costList>
+		<costStuffCount>20</costStuffCount>
+		<comps>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>50</basePowerConsumption>
+			</li>
+			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_Styleable" />
+		</comps>
+		<designationHotKey>Misc2</designationHotKey>
+		<researchPrerequisites>
+			<li>Autodoors</li>
+		</researchPrerequisites>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<building>
+			<isStuffableAirtight>true</isStuffableAirtight>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Door/FilledAutodoor_Blueprint</texPath>
+			</blueprintGraphicData>
+		</building>
+	</ThingDef>
+
+	<ThingDef Name="RevolvingDoor" ParentName="DoorBase">
+		<defName>RevolvingDoor</defName>
+		<label>revolving door</label>
+		<altitudeLayer>Pawn</altitudeLayer>
+		<statBases>
+			<WorkToBuild>1100</WorkToBuild>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Door/RevolvingDoor_Mover</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<damageData>
+				<enabled>false</enabled>
+			</damageData>
+		</graphicData>
+		<uiIconPath>Things/Building/Door/RevolvingDoor_MenuIcon</uiIconPath>
+		<costList>
+			<Steel>50</Steel>
+			<ComponentIndustrial>2</ComponentIndustrial>
+		</costList>
+		<costStuffCount>20</costStuffCount>
+		<comps>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>50</basePowerConsumption>
+			</li>
+			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_Styleable" />
+		</comps>
+		<designationHotKey>Misc2</designationHotKey>
+		<researchPrerequisites>
+			<li>Autodoors</li>
+		</researchPrerequisites>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<building>
+			<isStuffableAirtight>true</isStuffableAirtight>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Door/RevolvingDoor_Blueprint</texPath>
+			</blueprintGraphicData>
+		</building>
+	</ThingDef>
+</Defs>

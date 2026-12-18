@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_BenchToolCase.label>набор торцевых ключей</TB_ColonyProps_BenchToolCase.label>
+  <TB_ColonyProps_BenchToolCase.description>Открытый футляр размером с ладонь с трещоткой и головками.</TB_ColonyProps_BenchToolCase.description>
+  <TB_ColonyProps_HandScanner.label>ручной сканер</TB_ColonyProps_HandScanner.label>
+  <TB_ColonyProps_HandScanner.description>Ручной сканер с зелёным экраном.</TB_ColonyProps_HandScanner.description>
+  <TB_ColonyProps_CalibrationGauge.label>калибровочный прибор</TB_ColonyProps_CalibrationGauge.label>
+  <TB_ColonyProps_CalibrationGauge.description>Круглый стрелочный прибор на прочной серой подставке.</TB_ColonyProps_CalibrationGauge.description>
+  <TB_ColonyProps_CoiledCable.label>бухта кабеля</TB_ColonyProps_CoiledCable.label>
+  <TB_ColonyProps_CoiledCable.description>Свёрнутый кольцом кабель с тёмной вилкой.</TB_ColonyProps_CoiledCable.description>
+  <TB_ColonyProps_InspectionLamp.label>лампа для осмотра</TB_ColonyProps_InspectionLamp.label>
+  <TB_ColonyProps_InspectionLamp.description>Шарнирная лампа для верстака с регулируемым цветом рассеивателя.</TB_ColonyProps_InspectionLamp.description>
+  <TB_ColonyProps_ElectronicsTray.label>лоток с электроникой</TB_ColonyProps_ElectronicsTray.label>
+  <TB_ColonyProps_ElectronicsTray.description>Неглубокий лоток с платой и двумя креплениями.</TB_ColonyProps_ElectronicsTray.description>
+  <TB_ColonyProps_BenchVise.label>настольные тиски</TB_ColonyProps_BenchVise.label>
+  <TB_ColonyProps_BenchVise.description>Небольшие тиски с открытым воротком.</TB_ColonyProps_BenchVise.description>
+  <TB_ColonyProps_CeramicCell.label>керамический энергоэлемент</TB_ColonyProps_CeramicCell.label>
+  <TB_ColonyProps_CeramicCell.description>Небольшой изолированный элемент с бирюзовыми клеммами.</TB_ColonyProps_CeramicCell.description>
+  <TB_ColonyProps_CartridgeRack.label>стойка картриджей</TB_ColonyProps_CartridgeRack.label>
+  <TB_ColonyProps_CartridgeRack.description>Компактная стойка для картриджей с данными.</TB_ColonyProps_CartridgeRack.description>
+  <TB_ColonyProps_WeatherReceiver.label>метеоприёмник</TB_ColonyProps_WeatherReceiver.label>
+  <TB_ColonyProps_WeatherReceiver.description>Квадратный приёмник с антенной и маленьким индикатором облачности.</TB_ColonyProps_WeatherReceiver.description>
+  <TB_ColonyProps_Dynamo.label>малая динамо-машина</TB_ColonyProps_Dynamo.label>
+  <TB_ColonyProps_Dynamo.description>Настольная динамо-машина с открытыми обмотками.</TB_ColonyProps_Dynamo.description>
+  <TB_ColonyProps_Terrarium.label>настольный террариум</TB_ColonyProps_Terrarium.label>
+  <TB_ColonyProps_Terrarium.description>Стеклянный ящик для растений и грибов. Поверните, чтобы выбрать содержимое.</TB_ColonyProps_Terrarium.description>
+  <TB_ColonyProps_VialRack.label>штатив для образцов</TB_ColonyProps_VialRack.label>
+  <TB_ColonyProps_VialRack.description>Металлический штатив для пробирок. Поворот меняет образцы.</TB_ColonyProps_VialRack.description>
+  <TB_ColonyProps_FastenerDish.label>блюдце с крепежом</TB_ColonyProps_FastenerDish.label>
+  <TB_ColonyProps_FastenerDish.description>Мелкое блюдце с тремя болтами.</TB_ColonyProps_FastenerDish.description>
+  <TB_ColonyProps_BunkNightlight.label>прикроватный ночник</TB_ColonyProps_BunkNightlight.label>
+  <TB_ColonyProps_BunkNightlight.description>Небольшой электрический ночник с матовым куполом и сменой цвета.</TB_ColonyProps_BunkNightlight.description>
+</LanguageData>

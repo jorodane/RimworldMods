@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RationTin.label>ración en lata</TB_FoodProps_RationTin.label>
+  <TB_FoodProps_RationTin.description>Una ración de emergencia. Gira para abrir la lata.</TB_FoodProps_RationTin.description>
+  <TB_FoodProps_NoodleBowl.label>cuenco de fideos</TB_FoodProps_NoodleBowl.label>
+  <TB_FoodProps_NoodleBowl.description>Fideos con ingredientes a elegir.</TB_FoodProps_NoodleBowl.description>
+  <TB_FoodProps_OpenSoupCan.label>lata de sopa abierta</TB_FoodProps_OpenSoupCan.label>
+  <TB_FoodProps_OpenSoupCan.description>Una lata abierta de sopa de tomate.</TB_FoodProps_OpenSoupCan.description>
+  <TB_FoodProps_SaladTray.label>bandeja de ensalada hidropónica</TB_FoodProps_SaladTray.label>
+  <TB_FoodProps_SaladTray.description>Verduras del cultivo hidropónico de la colonia en una bandeja transparente.</TB_FoodProps_SaladTray.description>
+  <TB_FoodProps_MealBox.label>fiambrera abierta</TB_FoodProps_MealBox.label>
+  <TB_FoodProps_MealBox.description>Una fiambrera dividida en compartimentos con varias guarniciones.</TB_FoodProps_MealBox.description>
+  <TB_FoodProps_JuiceBottle.label>botella de zumo</TB_FoodProps_JuiceBottle.label>
+  <TB_FoodProps_JuiceBottle.description>Botella redonda de zumo. Gira para elegir el sabor o la cantidad.</TB_FoodProps_JuiceBottle.description>
+  <TB_FoodProps_PartyCupcake.label>pastelito de fiesta</TB_FoodProps_PartyCupcake.label>
+  <TB_FoodProps_PartyCupcake.description>Pastelito con un remolino de glaseado en un molde de papel oscuro.</TB_FoodProps_PartyCupcake.description>
+  <TB_FoodProps_TableWaterCarafe.label>jarra de agua</TB_FoodProps_TableWaterCarafe.label>
+  <TB_FoodProps_TableWaterCarafe.description>Una jarrita de agua potable con tapón azul.</TB_FoodProps_TableWaterCarafe.description>
+  <TB_FoodProps_PotatoSack.label>saco de patatas</TB_FoodProps_PotatoSack.label>
+  <TB_FoodProps_PotatoSack.description>Un saquito de patatas para la despensa.</TB_FoodProps_PotatoSack.description>
+  <TB_FoodProps_PickledBerries.label>tarro de bayas en conserva</TB_FoodProps_PickledBerries.label>
+  <TB_FoodProps_PickledBerries.description>Bayas en conserva en un tarro con tapa metálica.</TB_FoodProps_PickledBerries.description>
+  <TB_FoodProps_PopcornBowl.label>cuenco de palomitas</TB_FoodProps_PopcornBowl.label>
+  <TB_FoodProps_PopcornBowl.description>Palomitas para una noche de cine. Gira para cambiar la ración.</TB_FoodProps_PopcornBowl.description>
+  <TB_FoodProps_ToastBites.label>bandeja de tostadas</TB_FoodProps_ToastBites.label>
+  <TB_FoodProps_ToastBites.description>Trocitos de pan tostado en bandeja. Gira para cambiar la ración.</TB_FoodProps_ToastBites.description>
+  <TB_FoodProps_HerbalTea.label>taza de infusión</TB_FoodProps_HerbalTea.label>
+  <TB_FoodProps_HerbalTea.description>Taza con platillo. Gira para elegir el adorno o la taza vacía.</TB_FoodProps_HerbalTea.description>
+</LanguageData>

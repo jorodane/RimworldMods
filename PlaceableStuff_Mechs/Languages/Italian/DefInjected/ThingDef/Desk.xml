@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_MemoPad.label>blocco a spirale vuoto</TB_ColonyProps_MemoPad.label>
+  <TB_ColonyProps_MemoPad.description>Blocco tascabile a spirale metallica. Orientalo verso il lato desiderato della scrivania.</TB_ColonyProps_MemoPad.description>
+  <TB_ColonyProps_MemoPadCheck.label>blocco con elenco</TB_ColonyProps_MemoPadCheck.label>
+  <TB_ColonyProps_MemoPadCheck.description>Blocco tascabile a spirale metallica. Orientalo verso il lato desiderato della scrivania.</TB_ColonyProps_MemoPadCheck.description>
+  <TB_ColonyProps_MemoPadPencil.label>blocco da disegno e matita</TB_ColonyProps_MemoPadPencil.label>
+  <TB_ColonyProps_MemoPadPencil.description>Blocco tascabile a spirale metallica. Orientalo verso il lato desiderato della scrivania.</TB_ColonyProps_MemoPadPencil.description>
+  <TB_ColonyProps_MemoPadAlert.label>appunto urgente</TB_ColonyProps_MemoPadAlert.label>
+  <TB_ColonyProps_MemoPadAlert.description>Blocco tascabile a spirale metallica. Orientalo verso il lato desiderato della scrivania.</TB_ColonyProps_MemoPadAlert.description>
+  <TB_ColonyProps_MemoPadGears.label>nota di manutenzione</TB_ColonyProps_MemoPadGears.label>
+  <TB_ColonyProps_MemoPadGears.description>Blocco tascabile a spirale metallica. Orientalo verso il lato desiderato della scrivania.</TB_ColonyProps_MemoPadGears.description>
+  <TB_ColonyProps_MagneticMat.label>tappetino magnetico vuoto</TB_ColonyProps_MagneticMat.label>
+  <TB_ColonyProps_MagneticMat.description>Quattro scomparti magnetici impediscono ai pezzi di rotolare giù dal banco.</TB_ColonyProps_MagneticMat.description>
+  <TB_ColonyProps_MagneticMatBolts.label>tappetino con bulloni</TB_ColonyProps_MagneticMatBolts.label>
+  <TB_ColonyProps_MagneticMatBolts.description>Quattro scomparti magnetici impediscono ai pezzi di rotolare giù dal banco.</TB_ColonyProps_MagneticMatBolts.description>
+  <TB_ColonyProps_MagneticMatWashers.label>tappetino con dadi e rondelle</TB_ColonyProps_MagneticMatWashers.label>
+  <TB_ColonyProps_MagneticMatWashers.description>Quattro scomparti magnetici impediscono ai pezzi di rotolare giù dal banco.</TB_ColonyProps_MagneticMatWashers.description>
+  <TB_ColonyProps_MagneticMatScrews.label>tappetino con viti</TB_ColonyProps_MagneticMatScrews.label>
+  <TB_ColonyProps_MagneticMatScrews.description>Quattro scomparti magnetici impediscono ai pezzi di rotolare giù dal banco.</TB_ColonyProps_MagneticMatScrews.description>
+  <TB_ColonyProps_TechManuals.label>manuali di manutenzione</TB_ColonyProps_TechManuals.label>
+  <TB_ColonyProps_TechManuals.description>Due manuali contrassegnati da un ingranaggio.</TB_ColonyProps_TechManuals.description>
+  <TB_ColonyProps_DataTerminal.label>terminale portatile</TB_ColonyProps_DataTerminal.label>
+  <TB_ColonyProps_DataTerminal.description>Terminale aperto con custodia robusta e piccola tastiera.</TB_ColonyProps_DataTerminal.description>
+  <TB_ColonyProps_DataCartridge.label>cartuccia dati</TB_ColonyProps_DataCartridge.label>
+  <TB_ColonyProps_DataCartridge.description>Piccola cartuccia dati con connettore color ambra.</TB_ColonyProps_DataCartridge.description>
+  <TB_ColonyProps_BatteryDock.label>base per batterie di riserva</TB_ColonyProps_BatteryDock.label>
+  <TB_ColonyProps_BatteryDock.description>Piccola base di ricarica. Ruota per cambiare il numero di batterie di riserva.</TB_ColonyProps_BatteryDock.description>
+</LanguageData>

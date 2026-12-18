@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TinyDish.label>圆盘</TinyDish.label>
+  <TinyDishSquare.label>方盘</TinyDishSquare.label>
+  <TinySpoon.label>勺子</TinySpoon.label>
+  <TinyKnife.label>餐刀</TinyKnife.label>
+  <TinyFork.label>餐叉</TinyFork.label>
+  <TinyChopStick.label>筷子</TinyChopStick.label>
+  <TinyScissors.label>剪刀</TinyScissors.label>
+  <TinyMug.label>马克杯</TinyMug.label>
+  <TinyTeaCup_Orient.label>东方茶杯</TinyTeaCup_Orient.label>
+  <TinyTeaCup_Occident.label>西式茶杯</TinyTeaCup_Occident.label>
+  <TinyWineGlass.label>葡萄酒杯</TinyWineGlass.label>
+  <TinyNapkinBox.label>餐巾纸盒</TinyNapkinBox.label>
+  <TinyCuttingBoard.label>砧板</TinyCuttingBoard.label>
+  <TinyBook.label>书</TinyBook.label>
+  <TinyBookVertical.label>竖放的书</TinyBookVertical.label>
+  <TinyBookOpen.label>摊开的书</TinyBookOpen.label>
+  <TinyBookDown.label>倒扣的书</TinyBookDown.label>
+  <TinyBookend.label>书立</TinyBookend.label>
+  <TinyBallPointPen.label>圆珠笔</TinyBallPointPen.label>
+  <TinyPencil.label>铅笔</TinyPencil.label>
+  <TinyPillow.label>大枕头</TinyPillow.label>
+  <TinyPillowSmall.label>小枕头</TinyPillowSmall.label>
+  <TinyPlantPotFlower.label>盆花</TinyPlantPotFlower.label>
+  <TinyPlantPotPlant.label>绿植盆栽</TinyPlantPotPlant.label>
+  <TinyBeerBottle.label>啤酒瓶</TinyBeerBottle.label>
+  <TinyWineBottle.label>葡萄酒瓶</TinyWineBottle.label>
+  <TinyCylinder_Black.label>黑色圆筒</TinyCylinder_Black.label>
+  <TinyCylinder_White.label>白色圆筒</TinyCylinder_White.label>
+  <TinyTube.label>软管</TinyTube.label>
+  <TinyLipStick.label>口红</TinyLipStick.label>
+  <TinyDiffuser.label>扩香瓶</TinyDiffuser.label>
+  <TinyPortraitRound.label>圆框肖像</TinyPortraitRound.label>
+  <TinyPortraitRound.description>壁挂式小圆框肖像。旋转使正面朝向室内，将固定件对齐墙边。</TinyPortraitRound.description>
+  <TinyPortraitSquare.label>方框肖像</TinyPortraitSquare.label>
+  <TinyPortraitSquare.description>壁挂式小方框肖像。旋转使正面朝向室内，将固定件对齐墙边。</TinyPortraitSquare.description>
+  <TinyLandscapetSquare.label>装框风景画</TinyLandscapetSquare.label>
+  <TinyLandscapetSquare.description>壁挂式带框风景画。旋转使正面朝向室内，将固定件对齐墙边。</TinyLandscapetSquare.description>
+  <TinyPhone.label>手机</TinyPhone.label>
+  <RecessedLight.label>嵌灯</RecessedLight.label>
+  <TinyDeskLamp.label>台灯</TinyDeskLamp.label>
+  <TinyCandle.label>蜡烛</TinyCandle.label>
+</LanguageData>

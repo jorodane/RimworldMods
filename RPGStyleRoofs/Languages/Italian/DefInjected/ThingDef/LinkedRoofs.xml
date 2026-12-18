@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_LinkedRoof_DiagonalNW.label>tetto di tegole tonde (falda sinistra)</ClassicRPG_LinkedRoof_DiagonalNW.label>
+  <ClassicRPG_LinkedRoof_DiagonalNW.description>File sovrapposte di tegole arrotondate. Sposta ogni colonna di una casella in alto procedendo verso destra. Posa sopra un tetto esistente.</ClassicRPG_LinkedRoof_DiagonalNW.description>
+  <ClassicRPG_LinkedRoof_Flat.label>tetto di tegole tonde (sezione piana)</ClassicRPG_LinkedRoof_Flat.label>
+  <ClassicRPG_LinkedRoof_Flat.description>File sovrapposte di tegole arrotondate. Usala tra le falde o per un tetto ampio. Posa sopra un tetto esistente.</ClassicRPG_LinkedRoof_Flat.description>
+  <ClassicRPG_LinkedRoof_DiagonalNE.label>tetto di tegole tonde (falda destra)</ClassicRPG_LinkedRoof_DiagonalNE.label>
+  <ClassicRPG_LinkedRoof_DiagonalNE.description>File sovrapposte di tegole arrotondate. Sposta ogni colonna di una casella in basso procedendo verso destra. Posa sopra un tetto esistente.</ClassicRPG_LinkedRoof_DiagonalNE.description>
+  <ClassicRPG_LinkedRoof_Corner.label>tetto di tegole tonde (cuspide)</ClassicRPG_LinkedRoof_Corner.label>
+  <ClassicRPG_LinkedRoof_Corner.description>File sovrapposte di tegole arrotondate. La cima e gli incavi si adattano alle sezioni adiacenti. Posa sopra un tetto esistente.</ClassicRPG_LinkedRoof_Corner.description>
+  <ClassicRPG_Lapboard_DiagonalNW.label>tetto di assi sovrapposte (falda sinistra)</ClassicRPG_Lapboard_DiagonalNW.label>
+  <ClassicRPG_Lapboard_DiagonalNW.description>Assi lunghe sovrapposte con ombre profonde sotto i bordi. Sposta ogni colonna di una casella in alto procedendo verso destra. Posa sopra un tetto esistente.</ClassicRPG_Lapboard_DiagonalNW.description>
+  <ClassicRPG_Lapboard_Flat.label>tetto di assi sovrapposte (sezione piana)</ClassicRPG_Lapboard_Flat.label>
+  <ClassicRPG_Lapboard_Flat.description>Assi lunghe sovrapposte con ombre profonde sotto i bordi. Usala tra le falde o per un tetto ampio. Posa sopra un tetto esistente.</ClassicRPG_Lapboard_Flat.description>
+  <ClassicRPG_Lapboard_DiagonalNE.label>tetto di assi sovrapposte (falda destra)</ClassicRPG_Lapboard_DiagonalNE.label>
+  <ClassicRPG_Lapboard_DiagonalNE.description>Assi lunghe sovrapposte con ombre profonde sotto i bordi. Sposta ogni colonna di una casella in basso procedendo verso destra. Posa sopra un tetto esistente.</ClassicRPG_Lapboard_DiagonalNE.description>
+  <ClassicRPG_Lapboard_Corner.label>tetto di assi sovrapposte (cuspide)</ClassicRPG_Lapboard_Corner.label>
+  <ClassicRPG_Lapboard_Corner.description>Assi lunghe sovrapposte con ombre profonde sotto i bordi. La cima e gli incavi si adattano alle sezioni adiacenti. Posa sopra un tetto esistente.</ClassicRPG_Lapboard_Corner.description>
+  <ClassicRPG_Diamond_DiagonalNW.label>tetto di ardesia a rombi (falda sinistra)</ClassicRPG_Diamond_DiagonalNW.label>
+  <ClassicRPG_Diamond_DiagonalNW.description>Lastre di ardesia appuntite con bordi smussati chiari. Sposta ogni colonna di una casella in alto procedendo verso destra. Posa sopra un tetto esistente.</ClassicRPG_Diamond_DiagonalNW.description>
+  <ClassicRPG_Diamond_Flat.label>tetto di ardesia a rombi (sezione piana)</ClassicRPG_Diamond_Flat.label>
+  <ClassicRPG_Diamond_Flat.description>Lastre di ardesia appuntite con bordi smussati chiari. Usala tra le falde o per un tetto ampio. Posa sopra un tetto esistente.</ClassicRPG_Diamond_Flat.description>
+  <ClassicRPG_Diamond_DiagonalNE.label>tetto di ardesia a rombi (falda destra)</ClassicRPG_Diamond_DiagonalNE.label>
+  <ClassicRPG_Diamond_DiagonalNE.description>Lastre di ardesia appuntite con bordi smussati chiari. Sposta ogni colonna di una casella in basso procedendo verso destra. Posa sopra un tetto esistente.</ClassicRPG_Diamond_DiagonalNE.description>
+  <ClassicRPG_Diamond_Corner.label>tetto di ardesia a rombi (cuspide)</ClassicRPG_Diamond_Corner.label>
+  <ClassicRPG_Diamond_Corner.description>Lastre di ardesia appuntite con bordi smussati chiari. La cima e gli incavi si adattano alle sezioni adiacenti. Posa sopra un tetto esistente.</ClassicRPG_Diamond_Corner.description>
+  <ClassicRPG_Ridge.label>colmo con copertura</ClassicRPG_Ridge.label>
+  <ClassicRPG_Ridge.description>Posa una fila verticale di coppi tra le due falde di un tetto esistente.</ClassicRPG_Ridge.description>
+</LanguageData>

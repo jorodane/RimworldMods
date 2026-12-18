@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_MemoPad.label>bloc de espiral en blanco</TB_ColonyProps_MemoPad.label>
+  <TB_ColonyProps_MemoPad.description>Bloc de bolsillo con espiral metálica. Gíralo hacia cualquier lado del escritorio.</TB_ColonyProps_MemoPad.description>
+  <TB_ColonyProps_MemoPadCheck.label>bloc de tareas</TB_ColonyProps_MemoPadCheck.label>
+  <TB_ColonyProps_MemoPadCheck.description>Bloc de bolsillo con espiral metálica. Gíralo hacia cualquier lado del escritorio.</TB_ColonyProps_MemoPadCheck.description>
+  <TB_ColonyProps_MemoPadPencil.label>bloc de dibujo y lápiz</TB_ColonyProps_MemoPadPencil.label>
+  <TB_ColonyProps_MemoPadPencil.description>Bloc de bolsillo con espiral metálica. Gíralo hacia cualquier lado del escritorio.</TB_ColonyProps_MemoPadPencil.description>
+  <TB_ColonyProps_MemoPadAlert.label>nota urgente</TB_ColonyProps_MemoPadAlert.label>
+  <TB_ColonyProps_MemoPadAlert.description>Bloc de bolsillo con espiral metálica. Gíralo hacia cualquier lado del escritorio.</TB_ColonyProps_MemoPadAlert.description>
+  <TB_ColonyProps_MemoPadGears.label>nota de mantenimiento</TB_ColonyProps_MemoPadGears.label>
+  <TB_ColonyProps_MemoPadGears.description>Bloc de bolsillo con espiral metálica. Gíralo hacia cualquier lado del escritorio.</TB_ColonyProps_MemoPadGears.description>
+  <TB_ColonyProps_MagneticMat.label>tapete magnético vacío</TB_ColonyProps_MagneticMat.label>
+  <TB_ColonyProps_MagneticMat.description>Cuatro compartimentos magnéticos evitan que las piezas pequeñas rueden fuera del banco.</TB_ColonyProps_MagneticMat.description>
+  <TB_ColonyProps_MagneticMatBolts.label>tapete con pernos</TB_ColonyProps_MagneticMatBolts.label>
+  <TB_ColonyProps_MagneticMatBolts.description>Cuatro compartimentos magnéticos evitan que las piezas pequeñas rueden fuera del banco.</TB_ColonyProps_MagneticMatBolts.description>
+  <TB_ColonyProps_MagneticMatWashers.label>tapete con tuercas y arandelas</TB_ColonyProps_MagneticMatWashers.label>
+  <TB_ColonyProps_MagneticMatWashers.description>Cuatro compartimentos magnéticos evitan que las piezas pequeñas rueden fuera del banco.</TB_ColonyProps_MagneticMatWashers.description>
+  <TB_ColonyProps_MagneticMatScrews.label>tapete con tornillos</TB_ColonyProps_MagneticMatScrews.label>
+  <TB_ColonyProps_MagneticMatScrews.description>Cuatro compartimentos magnéticos evitan que las piezas pequeñas rueden fuera del banco.</TB_ColonyProps_MagneticMatScrews.description>
+  <TB_ColonyProps_TechManuals.label>manuales de mantenimiento</TB_ColonyProps_TechManuals.label>
+  <TB_ColonyProps_TechManuals.description>Dos manuales de mantenimiento con el símbolo de un engranaje.</TB_ColonyProps_TechManuals.description>
+  <TB_ColonyProps_DataTerminal.label>terminal portátil</TB_ColonyProps_DataTerminal.label>
+  <TB_ColonyProps_DataTerminal.description>Terminal abierto con carcasa resistente y teclado pequeño.</TB_ColonyProps_DataTerminal.description>
+  <TB_ColonyProps_DataCartridge.label>cartucho de datos</TB_ColonyProps_DataCartridge.label>
+  <TB_ColonyProps_DataCartridge.description>Pequeño cartucho con conector de color ámbar.</TB_ColonyProps_DataCartridge.description>
+  <TB_ColonyProps_BatteryDock.label>base para pilas de repuesto</TB_ColonyProps_BatteryDock.label>
+  <TB_ColonyProps_BatteryDock.description>Base de carga pequeña. Gira para cambiar la cantidad de pilas de repuesto.</TB_ColonyProps_BatteryDock.description>
+</LanguageData>

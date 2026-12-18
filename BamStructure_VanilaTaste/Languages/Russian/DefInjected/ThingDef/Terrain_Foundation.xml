@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CurbStoneStraight.label>прямой бордюр</CurbStoneStraight.label>
+  <CurbStoneStraight.description>Камень для обозначения края дороги.</CurbStoneStraight.description>
+  <CurbStoneCorner.label>угловой бордюр</CurbStoneCorner.label>
+  <CurbStoneCorner.description>Камень для обозначения края дороги.</CurbStoneCorner.description>
+  <CurbStoneEdge.label>бордюр с выступом</CurbStoneEdge.label>
+  <CurbStoneEdge.description>Камень для обозначения края дороги.</CurbStoneEdge.description>
+  <CurbStoneDoubleEdge.label>бордюр с двумя выступами</CurbStoneDoubleEdge.label>
+  <CurbStoneDoubleEdge.description>Камень для обозначения края дороги.</CurbStoneDoubleEdge.description>
+  <CurbStoneDoubleEdgeEnd.label>прямой бордюр с двумя выступами</CurbStoneDoubleEdgeEnd.label>
+  <CurbStoneDoubleEdgeEnd.description>Камень для обозначения края дороги.</CurbStoneDoubleEdgeEnd.description>
+  <CurbStoneLeftEdgeEnd.label>бордюр с левым выступом</CurbStoneLeftEdgeEnd.label>
+  <CurbStoneLeftEdgeEnd.description>Камень для обозначения края дороги.</CurbStoneLeftEdgeEnd.description>
+  <CurbStoneRightEdgeEnd.label>бордюр с правым выступом</CurbStoneRightEdgeEnd.label>
+  <CurbStoneRightEdgeEnd.description>Камень для обозначения края дороги.</CurbStoneRightEdgeEnd.description>
+  <CurbStoneTripleEdge.label>бордюр с тремя выступами</CurbStoneTripleEdge.label>
+  <CurbStoneTripleEdge.description>Камень для обозначения края дороги.</CurbStoneTripleEdge.description>
+  <CurbStoneEveryEdge.label>бордюр с четырьмя выступами</CurbStoneEveryEdge.label>
+  <CurbStoneEveryEdge.description>Камень для обозначения края дороги.</CurbStoneEveryEdge.description>
+  <CurbStoneSquare.label>квадратный бордюр</CurbStoneSquare.label>
+  <CurbStoneSquare.description>Камень для обозначения края дороги.</CurbStoneSquare.description>
+  <CurbStoneDoubleStraight.label>двойной прямой бордюр</CurbStoneDoubleStraight.label>
+  <CurbStoneDoubleStraight.description>Камень для обозначения края дороги.</CurbStoneDoubleStraight.description>
+  <CurbStoneDoubleCorner.label>двойной угловой бордюр</CurbStoneDoubleCorner.label>
+  <CurbStoneDoubleCorner.description>Камень для обозначения края дороги.</CurbStoneDoubleCorner.description>
+  <CurbStoneDoubleEnd.label>двусторонний торец бордюра</CurbStoneDoubleEnd.label>
+  <CurbStoneDoubleEnd.description>Камень для обозначения края дороги.</CurbStoneDoubleEnd.description>
+</LanguageData>

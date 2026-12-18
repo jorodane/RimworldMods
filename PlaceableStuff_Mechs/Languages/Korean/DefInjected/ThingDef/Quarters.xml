@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_NoticeFrame.label>메모 공지판</TB_ColonyProps_NoticeFrame.label>
+  <TB_ColonyProps_NoticeFrame.description>아래쪽에 경고 띠가 있는 벽걸이 공지판. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_ColonyProps_NoticeFrame.description>
+  <TB_ColonyProps_NoticeFrameMedical.label>의무실 공지판</TB_ColonyProps_NoticeFrameMedical.label>
+  <TB_ColonyProps_NoticeFrameMedical.description>아래쪽에 경고 띠가 있는 벽걸이 공지판. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_ColonyProps_NoticeFrameMedical.description>
+  <TB_ColonyProps_NoticeFrameMemos.label>쪽지 공지판</TB_ColonyProps_NoticeFrameMemos.label>
+  <TB_ColonyProps_NoticeFrameMemos.description>아래쪽에 경고 띠가 있는 벽걸이 공지판. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_ColonyProps_NoticeFrameMemos.description>
+  <TB_ColonyProps_NoticeFrameMap.label>지도 공지판</TB_ColonyProps_NoticeFrameMap.label>
+  <TB_ColonyProps_NoticeFrameMap.description>아래쪽에 경고 띠가 있는 벽걸이 공지판. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_ColonyProps_NoticeFrameMap.description>
+  <TB_ColonyProps_ColonyPennant.label>두 색 깃발</TB_ColonyProps_ColonyPennant.label>
+  <TB_ColonyProps_ColonyPennant.description>고정쇠 두 개로 봉에 매달아 둔 작은 깃발. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_ColonyProps_ColonyPennant.description>
+  <TB_ColonyProps_ColonyPennantChevrons.label>갈매기무늬 깃발</TB_ColonyProps_ColonyPennantChevrons.label>
+  <TB_ColonyProps_ColonyPennantChevrons.description>고정쇠 두 개로 봉에 매달아 둔 작은 깃발. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_ColonyProps_ColonyPennantChevrons.description>
+  <TB_ColonyProps_ColonyPennantStar.label>별 깃발</TB_ColonyProps_ColonyPennantStar.label>
+  <TB_ColonyProps_ColonyPennantStar.description>고정쇠 두 개로 봉에 매달아 둔 작은 깃발. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_ColonyProps_ColonyPennantStar.description>
+  <TB_ColonyProps_ColonyPennantBolt.label>번개 깃발</TB_ColonyProps_ColonyPennantBolt.label>
+  <TB_ColonyProps_ColonyPennantBolt.description>고정쇠 두 개로 봉에 매달아 둔 작은 깃발. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_ColonyProps_ColonyPennantBolt.description>
+  <TB_ColonyProps_UtilitySconce.label>산업용 벽등</TB_ColonyProps_UtilitySconce.label>
+  <TB_ColonyProps_UtilitySconce.description>불빛의 색상을 조절할 수 있는 전기 벽등. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_ColonyProps_UtilitySconce.description>
+  <TB_ColonyProps_BunkBlanket.label>접은 침상 담요</TB_ColonyProps_BunkBlanket.label>
+  <TB_ColonyProps_BunkBlanket.description>푸른색으로 가장자리를 두른 침상 담요. 회전하면 접은 모양과 무늬가 바뀐다.</TB_ColonyProps_BunkBlanket.description>
+  <TB_ColonyProps_RubberRunner.label>작은 고무 매트</TB_ColonyProps_RubberRunner.label>
+  <TB_ColonyProps_RubberRunner.description>한쪽 모서리에 표시 줄을 칠한 작은 고무 매트.</TB_ColonyProps_RubberRunner.description>
+  <TB_ColonyProps_CupTray.label>쟁반과 법랑 잔</TB_ColonyProps_CupTray.label>
+  <TB_ColonyProps_CupTray.description>작은 식사 쟁반 위에 놓인 초록 법랑 잔.</TB_ColonyProps_CupTray.description>
+  <TB_ColonyProps_WorkGloves.label>작업 장갑</TB_ColonyProps_WorkGloves.label>
+  <TB_ColonyProps_WorkGloves.description>도구 옆에 나란히 펴 놓은 보호 장갑 한 켤레.</TB_ColonyProps_WorkGloves.description>
+  <TB_ColonyProps_ToyRover.label>태엽 탐사차</TB_ColonyProps_ToyRover.label>
+  <TB_ColonyProps_ToyRover.description>작은 무한궤도 위를 굴러가는 태엽 장난감 탐사차.</TB_ColonyProps_ToyRover.description>
+  <TB_ColonyProps_ColonyRadio.label>탁상용 통신기</TB_ColonyProps_ColonyRadio.label>
+  <TB_ColonyProps_ColonyRadio.description>호박색 눈금판과 안테나가 달린 낮은 탁상용 통신기.</TB_ColonyProps_ColonyRadio.description>
+</LanguageData>

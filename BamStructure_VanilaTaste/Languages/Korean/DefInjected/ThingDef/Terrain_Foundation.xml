@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CurbStoneStraight.label>직선 경계석</CurbStoneStraight.label>
+  <CurbStoneStraight.description>길을 표시하기 위한 경계석입니다.</CurbStoneStraight.description>
+  <CurbStoneCorner.label>모퉁이 경계석</CurbStoneCorner.label>
+  <CurbStoneCorner.description>길을 표시하기 위한 경계석입니다.</CurbStoneCorner.description>
+  <CurbStoneEdge.label>모서리 경계석</CurbStoneEdge.label>
+  <CurbStoneEdge.description>길을 표시하기 위한 경계석입니다.</CurbStoneEdge.description>
+  <CurbStoneDoubleEdge.label>양측 모서리 경계석</CurbStoneDoubleEdge.label>
+  <CurbStoneDoubleEdge.description>길을 표시하기 위한 경계석입니다.</CurbStoneDoubleEdge.description>
+  <CurbStoneDoubleEdgeEnd.label>직선과 양측 모서리 경계석</CurbStoneDoubleEdgeEnd.label>
+  <CurbStoneDoubleEdgeEnd.description>길을 표시하기 위한 경계석입니다.</CurbStoneDoubleEdgeEnd.description>
+  <CurbStoneLeftEdgeEnd.label>직선과 좌측 모서리 경계석</CurbStoneLeftEdgeEnd.label>
+  <CurbStoneLeftEdgeEnd.description>길을 표시하기 위한 경계석입니다.</CurbStoneLeftEdgeEnd.description>
+  <CurbStoneRightEdgeEnd.label>직선과 우측 모서리 경계석</CurbStoneRightEdgeEnd.label>
+  <CurbStoneRightEdgeEnd.description>길을 표시하기 위한 경계석입니다.</CurbStoneRightEdgeEnd.description>
+  <CurbStoneTripleEdge.label>세 방향 모서리 경계석</CurbStoneTripleEdge.label>
+  <CurbStoneTripleEdge.description>길을 표시하기 위한 경계석입니다.</CurbStoneTripleEdge.description>
+  <CurbStoneEveryEdge.label>전방향 모서리 경계석</CurbStoneEveryEdge.label>
+  <CurbStoneEveryEdge.description>길을 표시하기 위한 경계석입니다.</CurbStoneEveryEdge.description>
+  <CurbStoneSquare.label>전방향 직선 경계석</CurbStoneSquare.label>
+  <CurbStoneSquare.description>길을 표시하기 위한 경계석입니다.</CurbStoneSquare.description>
+  <CurbStoneDoubleStraight.label>양방향 직선 경계석</CurbStoneDoubleStraight.label>
+  <CurbStoneDoubleStraight.description>길을 표시하기 위한 경계석입니다.</CurbStoneDoubleStraight.description>
+  <CurbStoneDoubleCorner.label>양방향 모퉁이 경계석</CurbStoneDoubleCorner.label>
+  <CurbStoneDoubleCorner.description>길을 표시하기 위한 경계석입니다.</CurbStoneDoubleCorner.description>
+  <CurbStoneDoubleEnd.label>양방향 마무리 경계석</CurbStoneDoubleEnd.label>
+  <CurbStoneDoubleEnd.description>길을 표시하기 위한 경계석입니다.</CurbStoneDoubleEnd.description>
+</LanguageData>

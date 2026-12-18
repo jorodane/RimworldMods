@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TinyBuilderClear_Label>Vaciar caché</TinyBuilderClear_Label>
+  <TinyBuilderClear_Description>Borra los datos de posición erróneos para volver a construir en el lugar correcto.</TinyBuilderClear_Description>
+  <TinyBuilderClear_Warning>¿Vaciar la caché de construcción? Podrían perderse los ajustes de posición de las obras en curso.</TinyBuilderClear_Warning>
+  <TinyBuilderClear_Complete>Se ha vaciado la caché de construcción.</TinyBuilderClear_Complete>
+  <TinyBuilderSelect_Label>Elegir adorno</TinyBuilderSelect_Label>
+  <TinyBuilderSelect_Description>Selecciona el adorno más próximo al cursor en esta casilla.</TinyBuilderSelect_Description>
+  <TinyBuilderSelect_NoTinyThing>No hay adornos en esta casilla.</TinyBuilderSelect_NoTinyThing>
+  <TinyBuilderDeconstruct_Label>Desmontar adorno</TinyBuilderDeconstruct_Label>
+  <TinyBuilderDeconstruct_Description>Desmonta el adorno más próximo al cursor en esta casilla.</TinyBuilderDeconstruct_Description>
+  <TinyBuilderCancel_Label>Cancelar adorno</TinyBuilderCancel_Label>
+  <TinyBuilderCancel_Description>Cancela la construcción del adorno más próximo al cursor en esta casilla.</TinyBuilderCancel_Description>
+</LanguageData>

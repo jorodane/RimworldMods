@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_Chimney.label>磚煙囪</ClassicRPG_Chimney.label>
+  <ClassicRPG_Chimney.description>磚砌煙囪，底部有金屬泛水板。旋轉以適配平頂（南）、左坡（西）、屋脊（北）或右坡（東）。</ClassicRPG_Chimney.description>
+  <ClassicRPG_Dormer.label>山牆老虎窗</ClassicRPG_Dormer.label>
+  <ClassicRPG_Dormer.description>帶琥珀色玻璃的小山牆窗。裝在屋脊時放在前端，透過開口能看到後方。旋轉以適配平頂（南）、左坡（西）、屋脊（北）或右坡（東）。</ClassicRPG_Dormer.description>
+  <ClassicRPG_Vane.label>風向標</ClassicRPG_Vane.label>
+  <ClassicRPG_Vane.description>螺栓固定的風向標。旋轉選擇底座，公雞適合平頂，帆船適合左坡，燕子適合屋脊，彎月適合右坡。</ClassicRPG_Vane.description>
+  <ClassicRPG_Belfry.label>屋頂鐘樓</ClassicRPG_Belfry.label>
+  <ClassicRPG_Belfry.description>木柱上的小銅鐘。用於平頂或屋脊時將底座對齊上緣。旋轉以適配平頂（南）、左坡（西）、屋脊（北）或右坡（東）。</ClassicRPG_Belfry.description>
+  <ClassicRPG_Shutters.label>百葉窗</ClassicRPG_Shutters.label>
+  <ClassicRPG_Shutters.description>用這扇鉸鏈窗替換一格牆面。透過反光之間的縫隙可看到後方。旋轉選擇樣式。</ClassicRPG_Shutters.description>
+  <ClassicRPG_RoseWindow.label>圓形彩窗</ClassicRPG_RoseWindow.label>
+  <ClassicRPG_RoseWindow.description>用石框彩窗替換一格牆面。可透過彩玻璃間的空隙看到後方。旋轉選擇樣式。</ClassicRPG_RoseWindow.description>
+  <ClassicRPG_TownClock.label>鐘樓錶盤</ClassicRPG_TownClock.label>
+  <ClassicRPG_TownClock.description>兩側支架和底座托著的鐘，指針不會轉動。旋轉選擇樣式。</ClassicRPG_TownClock.description>
+  <ClassicRPG_Awning.label>商鋪條紋遮陽篷</ClassicRPG_Awning.label>
+  <ClassicRPG_Awning.description>把橫桿固定在入口上方一格的牆面上。篷布向前伸出。旋轉選擇樣式。</ClassicRPG_Awning.description>
+  <ClassicRPG_TradeSign.label>懸掛式店招</ClassicRPG_TradeSign.label>
+  <ClassicRPG_TradeSign.description>用兩條帶子懸於牆桿，可選酒杯、麵包、月亮或魚。旋轉選擇樣式。</ClassicRPG_TradeSign.description>
+  <ClassicRPG_Sconce.label>裝飾壁燈</ClassicRPG_Sconce.label>
+  <ClassicRPG_Sconce.description>朝前的燈籠固定在金屬壁板上，僅作裝飾，不發光。旋轉選擇樣式。</ClassicRPG_Sconce.description>
+  <ClassicRPG_WindowBox.label>窗台花箱</ClassicRPG_WindowBox.label>
+  <ClassicRPG_WindowBox.description>裝在窗下方一格，有紅、白、藍、粉四色花朵。旋轉選擇樣式。</ClassicRPG_WindowBox.description>
+  <ClassicRPG_Pennant.label>紋章掛旗</ClassicRPG_Pennant.label>
+  <ClassicRPG_Pennant.description>橫桿兩端固定在牆上。圖案有王冠、太陽、樹和星星。旋轉選擇樣式。</ClassicRPG_Pennant.description>
+</LanguageData>

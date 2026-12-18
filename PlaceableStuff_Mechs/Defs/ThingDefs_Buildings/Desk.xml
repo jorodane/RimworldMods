@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="TinyBase_Asc" Name="TB_ColonyProps_MemoPadBase" Abstract="true">
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.184755,0.184755)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.909174</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <WoodLog>1</WoodLog>
+      <Steel>1</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>95</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.46</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_MemoPadBase">
+    <defName>TB_ColonyProps_MemoPad</defName>
+    <label>blank spiral pad</label>
+    <description>A pocket memo pad with a wire binding. Turn it to face either side of a desk.</description>
+    <uiOrder>300</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/MemoPad</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_MemoPadBase">
+    <defName>TB_ColonyProps_MemoPadCheck</defName>
+    <label>checklist pad</label>
+    <description>A pocket memo pad with a wire binding. Turn it to face either side of a desk.</description>
+    <uiOrder>301</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/MemoPadCheck</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_MemoPadBase">
+    <defName>TB_ColonyProps_MemoPadPencil</defName>
+    <label>sketch pad and pencil</label>
+    <description>A pocket memo pad with a wire binding. Turn it to face either side of a desk.</description>
+    <uiOrder>302</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/MemoPadPencil</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_MemoPadBase">
+    <defName>TB_ColonyProps_MemoPadAlert</defName>
+    <label>urgent memo</label>
+    <description>A pocket memo pad with a wire binding. Turn it to face either side of a desk.</description>
+    <uiOrder>303</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/MemoPadAlert</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_MemoPadBase">
+    <defName>TB_ColonyProps_MemoPadGears</defName>
+    <label>maintenance memo</label>
+    <description>A pocket memo pad with a wire binding. Turn it to face either side of a desk.</description>
+    <uiOrder>304</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/MemoPadGears</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc" Name="TB_ColonyProps_MagneticMatBase" Abstract="true">
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.432762,0.432762)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.09586</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Steel>2</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>130</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.87</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_MagneticMatBase">
+    <defName>TB_ColonyProps_MagneticMat</defName>
+    <label>empty magnetic mat</label>
+    <description>A magnetic mat with four compartments to stop small parts rolling off the bench.</description>
+    <uiOrder>305</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/MagneticMat</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_MagneticMatBase">
+    <defName>TB_ColonyProps_MagneticMatBolts</defName>
+    <label>magnetic mat with bolts</label>
+    <description>A magnetic mat with four compartments to stop small parts rolling off the bench.</description>
+    <uiOrder>306</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/MagneticMatBolts</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_MagneticMatBase">
+    <defName>TB_ColonyProps_MagneticMatWashers</defName>
+    <label>magnetic mat with nuts and washers</label>
+    <description>A magnetic mat with four compartments to stop small parts rolling off the bench.</description>
+    <uiOrder>307</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/MagneticMatWashers</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_MagneticMatBase">
+    <defName>TB_ColonyProps_MagneticMatScrews</defName>
+    <label>magnetic mat with screws</label>
+    <description>A magnetic mat with four compartments to stop small parts rolling off the bench.</description>
+    <uiOrder>308</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/MagneticMatScrews</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_ColonyProps_TechManuals</defName>
+    <label>maintenance manuals</label>
+    <description>A pair of maintenance handbooks with simple gear markings.</description>
+    <uiOrder>309</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/TechManuals</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.2944,0.2944)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.080855</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <WoodLog>2</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>109</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.63</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Leathery</li>
+      <li>Fabric</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_DataTerminal</defName>
+    <label>portable data terminal</label>
+    <description>An open terminal in a rugged housing with a small keyboard.</description>
+    <uiOrder>310</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/DataTerminal</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.453818,0.453818)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.998635</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <WorkToBuild>140</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>0.99</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>5</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_ColonyProps_DataCartridge</defName>
+    <label>data cartridge</label>
+    <description>A small data cartridge with an amber connector.</description>
+    <uiOrder>311</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/DataCartridge</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.136453,0.136453)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>6.646938</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>91</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.42</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_BatteryDock</defName>
+    <label>spare battery dock</label>
+    <description>A small charging dock. Rotate to vary the number of spare batteries.</description>
+    <uiOrder>312</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/BatteryDock</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.247855,0.247855)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.659428</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>105</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.58</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+</Defs>

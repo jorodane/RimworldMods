@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CurbStoneStraight.label>cordolo diritto</CurbStoneStraight.label>
+  <CurbStoneStraight.description>Pietra che delimita il bordo della strada.</CurbStoneStraight.description>
+  <CurbStoneCorner.label>cordolo ad angolo</CurbStoneCorner.label>
+  <CurbStoneCorner.description>Pietra che delimita il bordo della strada.</CurbStoneCorner.description>
+  <CurbStoneEdge.label>cordolo a spigolo</CurbStoneEdge.label>
+  <CurbStoneEdge.description>Pietra che delimita il bordo della strada.</CurbStoneEdge.description>
+  <CurbStoneDoubleEdge.label>cordolo a due spigoli</CurbStoneDoubleEdge.label>
+  <CurbStoneDoubleEdge.description>Pietra che delimita il bordo della strada.</CurbStoneDoubleEdge.description>
+  <CurbStoneDoubleEdgeEnd.label>cordolo diritto a due spigoli</CurbStoneDoubleEdgeEnd.label>
+  <CurbStoneDoubleEdgeEnd.description>Pietra che delimita il bordo della strada.</CurbStoneDoubleEdgeEnd.description>
+  <CurbStoneLeftEdgeEnd.label>cordolo con spigolo sinistro</CurbStoneLeftEdgeEnd.label>
+  <CurbStoneLeftEdgeEnd.description>Pietra che delimita il bordo della strada.</CurbStoneLeftEdgeEnd.description>
+  <CurbStoneRightEdgeEnd.label>cordolo con spigolo destro</CurbStoneRightEdgeEnd.label>
+  <CurbStoneRightEdgeEnd.description>Pietra che delimita il bordo della strada.</CurbStoneRightEdgeEnd.description>
+  <CurbStoneTripleEdge.label>cordolo a tre spigoli</CurbStoneTripleEdge.label>
+  <CurbStoneTripleEdge.description>Pietra che delimita il bordo della strada.</CurbStoneTripleEdge.description>
+  <CurbStoneEveryEdge.label>cordolo a quattro spigoli</CurbStoneEveryEdge.label>
+  <CurbStoneEveryEdge.description>Pietra che delimita il bordo della strada.</CurbStoneEveryEdge.description>
+  <CurbStoneSquare.label>cordolo quadrato</CurbStoneSquare.label>
+  <CurbStoneSquare.description>Pietra che delimita il bordo della strada.</CurbStoneSquare.description>
+  <CurbStoneDoubleStraight.label>doppio cordolo diritto</CurbStoneDoubleStraight.label>
+  <CurbStoneDoubleStraight.description>Pietra che delimita il bordo della strada.</CurbStoneDoubleStraight.description>
+  <CurbStoneDoubleCorner.label>doppio cordolo ad angolo</CurbStoneDoubleCorner.label>
+  <CurbStoneDoubleCorner.description>Pietra che delimita il bordo della strada.</CurbStoneDoubleCorner.description>
+  <CurbStoneDoubleEnd.label>cordolo a doppia estremità</CurbStoneDoubleEnd.label>
+  <CurbStoneDoubleEnd.description>Pietra che delimita il bordo della strada.</CurbStoneDoubleEnd.description>
+</LanguageData>

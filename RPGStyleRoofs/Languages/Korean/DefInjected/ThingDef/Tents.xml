@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_MarketCanvas_DiagonalNW.label>장터 줄천막 (왼쪽 경사)</ClassicRPG_MarketCanvas_DiagonalNW.label>
+  <ClassicRPG_MarketCanvas_DiagonalNW.description>양쪽 경사를 맞대면 넓은 줄무늬가 산 모양으로 이어집니다. 오른쪽으로 갈수록 한 줄씩 위로 옮겨 놓으세요. 지붕이 있는 칸에 설치합니다. 같은 종류의 덧천으로 흰 띠에 다른 색을 입힐 수 있습니다.</ClassicRPG_MarketCanvas_DiagonalNW.description>
+  <ClassicRPG_MarketCanvas_Flat.label>장터 줄천막 (평면)</ClassicRPG_MarketCanvas_Flat.label>
+  <ClassicRPG_MarketCanvas_Flat.description>양쪽 경사를 맞대면 넓은 줄무늬가 산 모양으로 이어집니다. 두 경사 사이를 원하는 너비만큼 이어 붙이세요. 지붕이 있는 칸에 설치합니다. 같은 종류의 덧천으로 흰 띠에 다른 색을 입힐 수 있습니다.</ClassicRPG_MarketCanvas_Flat.description>
+  <ClassicRPG_MarketCanvas_DiagonalNE.label>장터 줄천막 (오른쪽 경사)</ClassicRPG_MarketCanvas_DiagonalNE.label>
+  <ClassicRPG_MarketCanvas_DiagonalNE.description>양쪽 경사를 맞대면 넓은 줄무늬가 산 모양으로 이어집니다. 오른쪽으로 갈수록 한 줄씩 아래로 옮겨 놓으세요. 지붕이 있는 칸에 설치합니다. 같은 종류의 덧천으로 흰 띠에 다른 색을 입힐 수 있습니다.</ClassicRPG_MarketCanvas_DiagonalNE.description>
+  <ClassicRPG_MarketCanvas_Corner.label>장터 줄천막 (뾰족 모서리)</ClassicRPG_MarketCanvas_Corner.label>
+  <ClassicRPG_MarketCanvas_Corner.description>양쪽 경사를 맞대면 넓은 줄무늬가 산 모양으로 이어집니다. 꼭짓점에 놓으세요. 이웃한 지붕에 따라 모양이 바뀝니다. 지붕이 있는 칸에 설치합니다. 같은 종류의 덧천으로 흰 띠에 다른 색을 입힐 수 있습니다.</ClassicRPG_MarketCanvas_Corner.description>
+  <ClassicRPG_FestivalCanvas_DiagonalNW.label>축제 자수천막 (왼쪽 경사)</ClassicRPG_FestivalCanvas_DiagonalNW.label>
+  <ClassicRPG_FestivalCanvas_DiagonalNW.description>마름모 자수와 꼬아 짠 테두리가 있는 천막입니다. 오른쪽으로 갈수록 한 줄씩 위로 옮겨 놓으세요. 지붕이 있는 칸에 설치합니다. 같은 종류의 덧천으로 흰 띠에 다른 색을 입힐 수 있습니다.</ClassicRPG_FestivalCanvas_DiagonalNW.description>
+  <ClassicRPG_FestivalCanvas_Flat.label>축제 자수천막 (평면)</ClassicRPG_FestivalCanvas_Flat.label>
+  <ClassicRPG_FestivalCanvas_Flat.description>마름모 자수와 꼬아 짠 테두리가 있는 천막입니다. 두 경사 사이를 원하는 너비만큼 이어 붙이세요. 지붕이 있는 칸에 설치합니다. 같은 종류의 덧천으로 흰 띠에 다른 색을 입힐 수 있습니다.</ClassicRPG_FestivalCanvas_Flat.description>
+  <ClassicRPG_FestivalCanvas_DiagonalNE.label>축제 자수천막 (오른쪽 경사)</ClassicRPG_FestivalCanvas_DiagonalNE.label>
+  <ClassicRPG_FestivalCanvas_DiagonalNE.description>마름모 자수와 꼬아 짠 테두리가 있는 천막입니다. 오른쪽으로 갈수록 한 줄씩 아래로 옮겨 놓으세요. 지붕이 있는 칸에 설치합니다. 같은 종류의 덧천으로 흰 띠에 다른 색을 입힐 수 있습니다.</ClassicRPG_FestivalCanvas_DiagonalNE.description>
+  <ClassicRPG_FestivalCanvas_Corner.label>축제 자수천막 (뾰족 모서리)</ClassicRPG_FestivalCanvas_Corner.label>
+  <ClassicRPG_FestivalCanvas_Corner.description>마름모 자수와 꼬아 짠 테두리가 있는 천막입니다. 꼭짓점에 놓으세요. 이웃한 지붕에 따라 모양이 바뀝니다. 지붕이 있는 칸에 설치합니다. 같은 종류의 덧천으로 흰 띠에 다른 색을 입힐 수 있습니다.</ClassicRPG_FestivalCanvas_Corner.description>
+  <ClassicRPG_PavilionCloth.label>천막 앞면 가림천</ClassicRPG_PavilionCloth.label>
+  <ClassicRPG_PavilionCloth.description>천막 앞쪽에 세로 주름이 잡힌 천을 늘어뜨립니다. 지주 윗부분을 가로질러 한 줄 놓고 경사 아래 빈 곳을 채워 보세요. 지붕이 있는 칸에만 설치할 수 있으며 지붕을 떠받치지는 않습니다.</ClassicRPG_PavilionCloth.description>
+  <ClassicRPG_PavilionPole.label>천막 지주</ClassicRPG_PavilionPole.label>
+  <ClassicRPG_PavilionPole.description>처마 아래에 한 칸 간격을 두고 두 개를 세우면 사이에 걸이줄을 달 수 있습니다. 회전하면 쇠띠, 나선무늬, 나무 조각, 금장으로 바뀝니다. 장식용으로, 지붕을 떠받치지는 않습니다.</ClassicRPG_PavilionPole.description>
+  <ClassicRPG_Tieback.label>묶은 입구 휘장</ClassicRPG_Tieback.label>
+  <ClassicRPG_Tieback.description>가림천 바로 아래에 달아 입구 양쪽으로 걷어 묶습니다. 회전하면 왼쪽(남), 오른쪽(서), 금술 왼쪽(북), 금술 오른쪽(동)으로 바뀝니다.</ClassicRPG_Tieback.description>
+  <ClassicRPG_Festoon.label>천막 걸이줄</ClassicRPG_Festoon.label>
+  <ClassicRPG_Festoon.description>나란히 세운 지주 두 개 사이의 빈 한 칸에 놓으면 양끝이 고리에 걸립니다. 회전하면 삼각기, 등불, 술 장식, 꽃으로 바뀝니다. 등불은 장식용입니다.</ClassicRPG_Festoon.description>
+  <ClassicRPG_Finial.label>천막 꼭대기 깃발</ClassicRPG_Finial.label>
+  <ClassicRPG_Finial.description>천막 뒤쪽 맨 윗줄에 놓으세요. 두 칸 사이가 꼭대기라면 오른쪽 칸에 남향, 왼쪽 칸에 서향으로 놓습니다. 한 칸 가운데에는 해 문양(북)이나 두 갈래 깃발(동)이 맞습니다.</ClassicRPG_Finial.description>
+  <ClassicRPG_Valance.label>천막 앞자락</ClassicRPG_Valance.label>
+  <ClassicRPG_Valance.description>입구 위에 한 칸씩 이어 붙이는 천막 끝자락입니다. 회전하면 둥근 단, 뾰족한 단, 늘어뜨린 술, 마름모 자수로 바뀝니다.</ClassicRPG_Valance.description>
+  <ClassicRPG_MarketBand.label>장터 덧천 (면)</ClassicRPG_MarketBand.label>
+  <ClassicRPG_MarketBand.description>장터 줄천막의 흰 띠에 다른 재질 색을 덧입힙니다. 평면(남), 왼쪽 경사 전체 칸(서), 단독 꼭짓점(북), 오른쪽 경사 전체 칸(동)에 맞춰 회전하세요. 한 칸에 다른 지붕 장식과 함께 놓을 수 없습니다.</ClassicRPG_MarketBand.description>
+  <ClassicRPG_MarketTip.label>장터 덧천 (끝)</ClassicRPG_MarketTip.label>
+  <ClassicRPG_MarketTip.description>장터 줄천막의 흰 띠에 다른 재질 색을 덧입힙니다. 삼각형으로 잘린 끝 칸에 사용하세요. 왼쪽 뒤(남), 왼쪽 앞(서), 오른쪽 뒤(북), 오른쪽 앞(동)에 맞춰 회전하세요. 한 칸에 다른 지붕 장식과 함께 놓을 수 없습니다.</ClassicRPG_MarketTip.description>
+  <ClassicRPG_FestivalBand.label>축제 덧천 (면)</ClassicRPG_FestivalBand.label>
+  <ClassicRPG_FestivalBand.description>축제 자수천막의 흰 띠에 다른 재질 색을 덧입힙니다. 평면(남), 왼쪽 경사 전체 칸(서), 단독 꼭짓점(북), 오른쪽 경사 전체 칸(동)에 맞춰 회전하세요. 한 칸에 다른 지붕 장식과 함께 놓을 수 없습니다.</ClassicRPG_FestivalBand.description>
+  <ClassicRPG_FestivalTip.label>축제 덧천 (끝)</ClassicRPG_FestivalTip.label>
+  <ClassicRPG_FestivalTip.description>축제 자수천막의 흰 띠에 다른 재질 색을 덧입힙니다. 삼각형으로 잘린 끝 칸에 사용하세요. 왼쪽 뒤(남), 왼쪽 앞(서), 오른쪽 뒤(북), 오른쪽 앞(동)에 맞춰 회전하세요. 한 칸에 다른 지붕 장식과 함께 놓을 수 없습니다.</ClassicRPG_FestivalTip.description>
+</LanguageData>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_BenchToolCase.label>set di chiavi a bussola</TB_ColonyProps_BenchToolCase.label>
+  <TB_ColonyProps_BenchToolCase.description>Custodia aperta grande quanto un palmo, con cricchetto e bussole.</TB_ColonyProps_BenchToolCase.description>
+  <TB_ColonyProps_HandScanner.label>scanner portatile</TB_ColonyProps_HandScanner.label>
+  <TB_ColonyProps_HandScanner.description>Scanner portatile con schermo verde.</TB_ColonyProps_HandScanner.description>
+  <TB_ColonyProps_CalibrationGauge.label>indicatore di taratura</TB_ColonyProps_CalibrationGauge.label>
+  <TB_ColonyProps_CalibrationGauge.description>Quadrante tondo su una solida base grigia.</TB_ColonyProps_CalibrationGauge.description>
+  <TB_ColonyProps_CoiledCable.label>cavo di alimentazione avvolto</TB_ColonyProps_CoiledCable.label>
+  <TB_ColonyProps_CoiledCable.description>Cavo avvolto con una spina scura.</TB_ColonyProps_CoiledCable.description>
+  <TB_ColonyProps_InspectionLamp.label>lampada da ispezione</TB_ColonyProps_InspectionLamp.label>
+  <TB_ColonyProps_InspectionLamp.description>Lampada da banco snodata con diffusore di colore regolabile.</TB_ColonyProps_InspectionLamp.description>
+  <TB_ColonyProps_ElectronicsTray.label>vassoio per componenti</TB_ColonyProps_ElectronicsTray.label>
+  <TB_ColonyProps_ElectronicsTray.description>Vassoio basso con un circuito stampato e due elementi di fissaggio.</TB_ColonyProps_ElectronicsTray.description>
+  <TB_ColonyProps_BenchVise.label>morsa da banco</TB_ColonyProps_BenchVise.label>
+  <TB_ColonyProps_BenchVise.description>Morsa compatta con manovella a vista.</TB_ColonyProps_BenchVise.description>
+  <TB_ColonyProps_CeramicCell.label>cella in ceramica</TB_ColonyProps_CeramicCell.label>
+  <TB_ColonyProps_CeramicCell.description>Piccola cella isolata con terminali turchesi.</TB_ColonyProps_CeramicCell.description>
+  <TB_ColonyProps_CartridgeRack.label>supporto per cartucce</TB_ColonyProps_CartridgeRack.label>
+  <TB_ColonyProps_CartridgeRack.description>Supporto compatto per conservare cartucce dati.</TB_ColonyProps_CartridgeRack.description>
+  <TB_ColonyProps_WeatherReceiver.label>ricevitore meteo</TB_ColonyProps_WeatherReceiver.label>
+  <TB_ColonyProps_WeatherReceiver.description>Ricevitore quadrato con antenna e piccolo indicatore di nuvolosità.</TB_ColonyProps_WeatherReceiver.description>
+  <TB_ColonyProps_Dynamo.label>dinamo compatta</TB_ColonyProps_Dynamo.label>
+  <TB_ColonyProps_Dynamo.description>Dinamo da banco con avvolgimenti a vista.</TB_ColonyProps_Dynamo.description>
+  <TB_ColonyProps_Terrarium.label>terrario da tavolo</TB_ColonyProps_Terrarium.label>
+  <TB_ColonyProps_Terrarium.description>Teca di vetro per piante e funghi. Ruota per scegliere cosa coltivare.</TB_ColonyProps_Terrarium.description>
+  <TB_ColonyProps_VialRack.label>portaprovette</TB_ColonyProps_VialRack.label>
+  <TB_ColonyProps_VialRack.description>Supporto metallico per fiale. Ruota per cambiare i campioni.</TB_ColonyProps_VialRack.description>
+  <TB_ColonyProps_FastenerDish.label>vaschetta per bulloni</TB_ColonyProps_FastenerDish.label>
+  <TB_ColonyProps_FastenerDish.description>Vaschetta bassa con tre bulloni sfusi.</TB_ColonyProps_FastenerDish.description>
+  <TB_ColonyProps_BunkNightlight.label>luce notturna da letto</TB_ColonyProps_BunkNightlight.label>
+  <TB_ColonyProps_BunkNightlight.description>Piccola luce elettrica con cupola satinata e colore regolabile.</TB_ColonyProps_BunkNightlight.description>
+</LanguageData>

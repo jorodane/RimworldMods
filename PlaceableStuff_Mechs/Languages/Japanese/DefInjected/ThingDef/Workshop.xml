@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_BenchToolCase.label>ソケットレンチセット</TB_ColonyProps_BenchToolCase.label>
+  <TB_ColonyProps_BenchToolCase.description>ラチェットとソケットが入った手のひらサイズの開いたケース。</TB_ColonyProps_BenchToolCase.description>
+  <TB_ColonyProps_HandScanner.label>ハンディスキャナー</TB_ColonyProps_HandScanner.label>
+  <TB_ColonyProps_HandScanner.description>緑の画面が付いた携帯スキャナー。</TB_ColonyProps_HandScanner.description>
+  <TB_ColonyProps_CalibrationGauge.label>校正用ゲージ</TB_ColonyProps_CalibrationGauge.label>
+  <TB_ColonyProps_CalibrationGauge.description>頑丈な灰色の台に載せた丸いダイヤルゲージ。</TB_ColonyProps_CalibrationGauge.description>
+  <TB_ColonyProps_CoiledCable.label>巻いた電源ケーブル</TB_ColonyProps_CoiledCable.label>
+  <TB_ColonyProps_CoiledCable.description>濃い色のプラグが付いたコイル状のケーブル。</TB_ColonyProps_CoiledCable.description>
+  <TB_ColonyProps_InspectionLamp.label>点検用ライト</TB_ColonyProps_InspectionLamp.label>
+  <TB_ColonyProps_InspectionLamp.description>関節アームと色を調節できる拡散板を備えた作業灯。</TB_ColonyProps_InspectionLamp.description>
+  <TB_ColonyProps_ElectronicsTray.label>電子部品トレー</TB_ColonyProps_ElectronicsTray.label>
+  <TB_ColonyProps_ElectronicsTray.description>基板1枚と留め具2個を入れた浅いトレー。</TB_ColonyProps_ElectronicsTray.description>
+  <TB_ColonyProps_BenchVise.label>卓上万力</TB_ColonyProps_BenchVise.label>
+  <TB_ColonyProps_BenchVise.description>ねじのハンドルが見える小型の万力。</TB_ColonyProps_BenchVise.description>
+  <TB_ColonyProps_CeramicCell.label>セラミック電池</TB_ColonyProps_CeramicCell.label>
+  <TB_ColonyProps_CeramicCell.description>青緑の端子が付いた小さな絶縁電池。</TB_ColonyProps_CeramicCell.description>
+  <TB_ColonyProps_CartridgeRack.label>カートリッジラック</TB_ColonyProps_CartridgeRack.label>
+  <TB_ColonyProps_CartridgeRack.description>データカートリッジを整理する小さな棚。</TB_ColonyProps_CartridgeRack.description>
+  <TB_ColonyProps_WeatherReceiver.label>気象受信機</TB_ColonyProps_WeatherReceiver.label>
+  <TB_ColonyProps_WeatherReceiver.description>アンテナと雲を表示する小さな画面が付いた四角い受信機。</TB_ColonyProps_WeatherReceiver.description>
+  <TB_ColonyProps_Dynamo.label>小型発電機</TB_ColonyProps_Dynamo.label>
+  <TB_ColonyProps_Dynamo.description>巻き線が見える卓上サイズの発電機。</TB_ColonyProps_Dynamo.description>
+  <TB_ColonyProps_Terrarium.label>卓上テラリウム</TB_ColonyProps_Terrarium.label>
+  <TB_ColonyProps_Terrarium.description>植物や菌類を育てるガラスケース。回転で中身を選べます。</TB_ColonyProps_Terrarium.description>
+  <TB_ColonyProps_VialRack.label>サンプル瓶ラック</TB_ColonyProps_VialRack.label>
+  <TB_ColonyProps_VialRack.description>試料瓶用の金属ラック。回転で試料を変えられます。</TB_ColonyProps_VialRack.description>
+  <TB_ColonyProps_FastenerDish.label>留め具の小皿</TB_ColonyProps_FastenerDish.label>
+  <TB_ColonyProps_FastenerDish.description>ボルトが3本入った浅い部品皿。</TB_ColonyProps_FastenerDish.description>
+  <TB_ColonyProps_BunkNightlight.label>枕元の常夜灯</TB_ColonyProps_BunkNightlight.label>
+  <TB_ColonyProps_BunkNightlight.description>光の色を変えられる、すりガラス風の丸い電気常夜灯。</TB_ColonyProps_BunkNightlight.description>
+</LanguageData>

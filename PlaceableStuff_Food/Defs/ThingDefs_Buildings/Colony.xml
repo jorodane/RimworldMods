@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_RationTin</defName>
+    <label>ration tin</label>
+    <description>A tin of emergency rations. Rotate to open it.</description>
+    <uiOrder>400</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/RationTin</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.203636,0.203636)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.453991</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawRice>2</RawRice>
+    </costList>
+    <statBases>
+      <WorkToBuild>101</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.54</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_NoodleBowl</defName>
+    <label>bowl of noodles</label>
+    <description>A bowl of noodles with a choice of toppings.</description>
+    <uiOrder>401</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/NoodleBowl</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.282764,0.282764)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.207615</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawRice>3</RawRice>
+    </costList>
+    <statBases>
+      <WorkToBuild>114</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.69</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_FoodProps_OpenSoupCan</defName>
+    <label>open soup can</label>
+    <description>An open can of tomato soup.</description>
+    <uiOrder>402</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/OpenSoupCan</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.181527,0.181527)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.996514</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawPotatoes>1</RawPotatoes>
+    </costList>
+    <statBases>
+      <WorkToBuild>100</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.52</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_SaladTray</defName>
+    <label>hydroponic salad tray</label>
+    <description>Greens from the colony hydroponics in a clear tray.</description>
+    <uiOrder>403</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/SaladTray</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.360514,0.360514)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.515866</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawPotatoes>2</RawPotatoes>
+      <RawBerries>1</RawBerries>
+    </costList>
+    <statBases>
+      <WorkToBuild>123</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.80</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_MealBox</defName>
+    <label>open meal box</label>
+    <description>A divided lunch box with several different sides.</description>
+    <uiOrder>404</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/MealBox</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.342899,0.342899)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.645137</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawRice>3</RawRice>
+      <Steel>1</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>122</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.78</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_FoodProps_JuiceBottle</defName>
+    <label>fruit drink bottle</label>
+    <description>A round bottle of fruit juice. Rotate to choose the flavor or fill level.</description>
+    <uiOrder>405</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/JuiceBottle</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.237382,0.237382)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.820885</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawBerries>2</RawBerries>
+    </costList>
+    <statBases>
+      <WorkToBuild>99</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.51</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_FoodProps_PartyCupcake</defName>
+    <label>party cupcake</label>
+    <description>A small cake in a dark paper cup with a swirl of icing.</description>
+    <uiOrder>406</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/PartyCupcake</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.137309,0.137309)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>6.605497</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawRice>1</RawRice>
+      <Milk>1</Milk>
+    </costList>
+    <statBases>
+      <WorkToBuild>96</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.48</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_FoodProps_TableWaterCarafe</defName>
+    <label>table water carafe</label>
+    <description>A small bottle of drinking water with a blue stopper.</description>
+    <uiOrder>407</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/TableWaterCarafe</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.337874,0.337874)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.684417</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Steel>1</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>101</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.54</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_FoodProps_PotatoSack</defName>
+    <label>potato sack</label>
+    <description>A small sack of potatoes for the pantry.</description>
+    <uiOrder>408</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/PotatoSack</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.489891,0.489891)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.851394</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Cloth>2</Cloth>
+      <RawPotatoes>4</RawPotatoes>
+    </costList>
+    <statBases>
+      <WorkToBuild>122</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.78</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_FoodProps_PickledBerries</defName>
+    <label>jar of pickled berries</label>
+    <description>A jar of preserved berries with a metal lid.</description>
+    <uiOrder>409</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/PickledBerries</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.221091,0.221091)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.102338</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawBerries>3</RawBerries>
+      <Steel>1</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>105</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.58</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_PopcornBowl</defName>
+    <label>bowl of popcorn</label>
+    <description>A bowl of popcorn for movie night. Rotate to vary the serving.</description>
+    <uiOrder>410</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/PopcornBowl</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.319413,0.319413)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.839629</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawCorn>2</RawCorn>
+    </costList>
+    <statBases>
+      <WorkToBuild>110</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.65</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_FoodProps_ToastBites</defName>
+    <label>tray of toast bites</label>
+    <description>Small pieces of toast served on a tray. Rotate to change the portion.</description>
+    <uiOrder>411</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/ToastBites</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.29945,0.29945)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.028922</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawRice>2</RawRice>
+    </costList>
+    <statBases>
+      <WorkToBuild>113</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.68</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_FoodProps_HerbalTea</defName>
+    <label>cup of herbal tea</label>
+    <description>A teacup and saucer. Rotate to choose a garnish or an empty cup.</description>
+    <uiOrder>412</uiOrder>
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/HerbalTea</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.228991,0.228991)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.960899</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawBerries>1</RawBerries>
+    </costList>
+    <statBases>
+      <WorkToBuild>101</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.54</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+</Defs>

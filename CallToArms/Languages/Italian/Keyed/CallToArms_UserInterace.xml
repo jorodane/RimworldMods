@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CallToArms_DraftContext_Label>Alle armi!</CallToArms_DraftContext_Label>
+  <CallToArms_Selected_Label>Chiama gli assegnati</CallToArms_Selected_Label>
+  <CallToArms_DrafterCount_Label>Coloni selezionati — {count}</CallToArms_DrafterCount_Label>
+  <CallToArms_Not_Selected_Description>Nessun colono selezionato per la chiamata.</CallToArms_Not_Selected_Description>
+  <CallToArms_HasNot_Draftable_Description>Nessun colono disponibile per la leva.</CallToArms_HasNot_Draftable_Description>
+  <CallToArms_Selected_Description>Chiama alle armi i coloni assegnati a questo edificio.</CallToArms_Selected_Description>
+  <CallToArms_All_Label>Chiama tutti</CallToArms_All_Label>
+  <CallToArms_All_Description>Chiama alle armi tutti i coloni.</CallToArms_All_Description>
+  <CallToArms_AllowCarryingBaby_Label>Includi chi porta neonati</CallToArms_AllowCarryingBaby_Label>
+  <CallToArms_AllowCarryingBaby_Description>Chi porta un neonato lo metterà al sicuro prima di raggiungere il punto di raccolta.</CallToArms_AllowCarryingBaby_Description>
+  <CallToArms_AllowDraftChild_Label>Includi i bambini</CallToArms_AllowDraftChild_Label>
+  <CallToArms_AllowDraftChild_Description>Permette di chiamare alle armi anche i coloni non ancora adulti.</CallToArms_AllowDraftChild_Description>
+  <CallToArms_AllowDraftWithoutWeapon_Label>Consenti senza armi</CallToArms_AllowDraftWithoutWeapon_Label>
+  <CallToArms_AllowDraftWithoutUtility_Label>Consenti senza accessori</CallToArms_AllowDraftWithoutUtility_Label>
+  <CallToArms_Tab_EquipmentSelecter>Equipaggiamento</CallToArms_Tab_EquipmentSelecter>
+  <CallToArms_Tab_DraftSelecter>Leva</CallToArms_Tab_DraftSelecter>
+  <CallToArms_Button_DraftAll>Recluta tutti</CallToArms_Button_DraftAll>
+  <CallToArms_Button_DraftAreaEmpty>Nessuna zona (qui vicino)</CallToArms_Button_DraftAreaEmpty>
+  <CallToArms_Message_DraftAreaNotEnough>Spazio insufficiente nella zona di raccolta. Coloni non reclutati — {count}.</CallToArms_Message_DraftAreaNotEnough>
+  <CallToArms_Message_DraftCancelByCarryingBaby>Coloni non reclutati perché portano un neonato — {count}.</CallToArms_Message_DraftCancelByCarryingBaby>
+</LanguageData>

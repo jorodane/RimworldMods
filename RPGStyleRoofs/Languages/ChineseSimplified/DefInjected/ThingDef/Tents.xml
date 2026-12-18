@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_MarketCanvas_DiagonalNW.label>条纹集市帐篷（左坡）</ClassicRPG_MarketCanvas_DiagonalNW.label>
+  <ClassicRPG_MarketCanvas_DiagonalNW.description>宽条纹在顶部交汇成人字形。向右每列升高一格。铺在已有的屋顶上。用另一种材料制作配套衬布，即可改变白色条纹的颜色。</ClassicRPG_MarketCanvas_DiagonalNW.description>
+  <ClassicRPG_MarketCanvas_Flat.label>条纹集市帐篷（平面）</ClassicRPG_MarketCanvas_Flat.label>
+  <ClassicRPG_MarketCanvas_Flat.description>宽条纹在顶部交汇成人字形。用任意宽度的平面连接两坡。铺在已有的屋顶上。用另一种材料制作配套衬布，即可改变白色条纹的颜色。</ClassicRPG_MarketCanvas_Flat.description>
+  <ClassicRPG_MarketCanvas_DiagonalNE.label>条纹集市帐篷（右坡）</ClassicRPG_MarketCanvas_DiagonalNE.label>
+  <ClassicRPG_MarketCanvas_DiagonalNE.description>宽条纹在顶部交汇成人字形。向右每列降低一格。铺在已有的屋顶上。用另一种材料制作配套衬布，即可改变白色条纹的颜色。</ClassicRPG_MarketCanvas_DiagonalNE.description>
+  <ClassicRPG_MarketCanvas_Corner.label>条纹集市帐篷（尖角）</ClassicRPG_MarketCanvas_Corner.label>
+  <ClassicRPG_MarketCanvas_Corner.description>宽条纹在顶部交汇成人字形。用一格做顶尖，轮廓会随相邻屋面变化。铺在已有的屋顶上。用另一种材料制作配套衬布，即可改变白色条纹的颜色。</ClassicRPG_MarketCanvas_Corner.description>
+  <ClassicRPG_FestivalCanvas_DiagonalNW.label>刺绣庆典帐篷（左坡）</ClassicRPG_FestivalCanvas_DiagonalNW.label>
+  <ClassicRPG_FestivalCanvas_DiagonalNW.description>菱形刺绣配编织滚边。向右每列升高一格。铺在已有的屋顶上。用另一种材料制作配套衬布，即可改变白色条纹的颜色。</ClassicRPG_FestivalCanvas_DiagonalNW.description>
+  <ClassicRPG_FestivalCanvas_Flat.label>刺绣庆典帐篷（平面）</ClassicRPG_FestivalCanvas_Flat.label>
+  <ClassicRPG_FestivalCanvas_Flat.description>菱形刺绣配编织滚边。用任意宽度的平面连接两坡。铺在已有的屋顶上。用另一种材料制作配套衬布，即可改变白色条纹的颜色。</ClassicRPG_FestivalCanvas_Flat.description>
+  <ClassicRPG_FestivalCanvas_DiagonalNE.label>刺绣庆典帐篷（右坡）</ClassicRPG_FestivalCanvas_DiagonalNE.label>
+  <ClassicRPG_FestivalCanvas_DiagonalNE.description>菱形刺绣配编织滚边。向右每列降低一格。铺在已有的屋顶上。用另一种材料制作配套衬布，即可改变白色条纹的颜色。</ClassicRPG_FestivalCanvas_DiagonalNE.description>
+  <ClassicRPG_FestivalCanvas_Corner.label>刺绣庆典帐篷（尖角）</ClassicRPG_FestivalCanvas_Corner.label>
+  <ClassicRPG_FestivalCanvas_Corner.description>菱形刺绣配编织滚边。用一格做顶尖，轮廓会随相邻屋面变化。铺在已有的屋顶上。用另一种材料制作配套衬布，即可改变白色条纹的颜色。</ClassicRPG_FestivalCanvas_Corner.description>
+  <ClassicRPG_PavilionCloth.label>褶裥帐篷前帘</ClassicRPG_PavilionCloth.label>
+  <ClassicRPG_PavilionCloth.description>用褶布填满正面两坡之间的山墙，在支柱上方横铺一排。仅作装饰，需要已有屋顶。</ClassicRPG_PavilionCloth.description>
+  <ClassicRPG_PavilionPole.label>帐篷立柱</ClassicRPG_PavilionPole.label>
+  <ClassicRPG_PavilionPole.description>在檐下放一对装饰柱，中间留一格挂彩串。旋转可选择铁箍、螺旋缠带、木雕或镀金饰边。不能支撑屋顶。</ClassicRPG_PavilionPole.description>
+  <ClassicRPG_Tieback.label>束起的帐帘</ClassicRPG_Tieback.label>
+  <ClassicRPG_Tieback.description>将横杆挂在前帘正下方。旋转可选素面左帘（南）、素面右帘（西）、流苏左帘（北）或流苏右帘（东）。</ClassicRPG_Tieback.description>
+  <ClassicRPG_Festoon.label>帐篷彩串</ClassicRPG_Festoon.label>
+  <ClassicRPG_Festoon.description>放在同一排两根立柱之间的一格内。旋转选择小旗、灯笼、流苏或鲜花。灯笼仅作装饰。</ClassicRPG_Festoon.description>
+  <ClassicRPG_Finial.label>帐顶旗</ClassicRPG_Finial.label>
+  <ClassicRPG_Finial.description>插在后缘。顶尖位于两格之间时，在右格朝南或左格朝西。平顶上可选居中太阳旗（北）或飘带（东）。</ClassicRPG_Finial.description>
+  <ClassicRPG_Valance.label>帐篷垂边</ClassicRPG_Valance.label>
+  <ClassicRPG_Valance.description>沿帐篷正面排成一列。旋转可选圆弧、尖角、流苏或菱形刺绣。</ClassicRPG_Valance.description>
+  <ClassicRPG_MarketBand.label>集市帐篷衬布（整片）</ClassicRPG_MarketBand.label>
+  <ClassicRPG_MarketBand.description>选用另一种材料覆盖集市帐篷的白色条纹。旋转可选平面（南）、完整左坡（西）、单格尖顶（北）或完整右坡（东）。占用该格的屋顶装饰位。</ClassicRPG_MarketBand.description>
+  <ClassicRPG_MarketTip.label>集市帐篷衬布（端部）</ClassicRPG_MarketTip.label>
+  <ClassicRPG_MarketTip.description>选用另一种材料覆盖集市帐篷的白色条纹。用于三角端部。旋转可选左后（南）、左前（西）、右后（北）或右前（东）。占用该格的屋顶装饰位。</ClassicRPG_MarketTip.description>
+  <ClassicRPG_FestivalBand.label>庆典帐篷衬布（整片）</ClassicRPG_FestivalBand.label>
+  <ClassicRPG_FestivalBand.description>选用另一种材料覆盖庆典帐篷的白色条纹。旋转可选平面（南）、完整左坡（西）、单格尖顶（北）或完整右坡（东）。占用该格的屋顶装饰位。</ClassicRPG_FestivalBand.description>
+  <ClassicRPG_FestivalTip.label>庆典帐篷衬布（端部）</ClassicRPG_FestivalTip.label>
+  <ClassicRPG_FestivalTip.description>选用另一种材料覆盖庆典帐篷的白色条纹。用于三角端部。旋转可选左后（南）、左前（西）、右后（北）或右前（东）。占用该格的屋顶装饰位。</ClassicRPG_FestivalTip.description>
+</LanguageData>

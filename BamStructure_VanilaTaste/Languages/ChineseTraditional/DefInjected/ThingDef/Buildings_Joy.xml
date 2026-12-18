@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DartBoard.label>飛鏢靶</DartBoard.label>
+  <DartBoard.description>向牆上的圓靶投擲飛鏢得分，既能娛樂又能鍛鍊射擊技巧。</DartBoard.description>
+  <RoundMirror.label>圓鏡</RoundMirror.label>
+  <RoundMirror.description>映出面容的圓鏡。相貌出眾的人有時會從梳妝中獲得樂趣。</RoundMirror.description>
+  <SquareMirror.label>方鏡</SquareMirror.label>
+  <SquareMirror.description>映出面容的方鏡。相貌出眾的人有時會從梳妝中獲得樂趣。</SquareMirror.description>
+</LanguageData>

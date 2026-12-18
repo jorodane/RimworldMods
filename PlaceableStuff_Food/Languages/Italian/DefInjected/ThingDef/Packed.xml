@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_DrinkCarton.label>latte con tappo</TB_FoodProps_DrinkCarton.label>
+  <TB_FoodProps_DrinkCarton.description>Cartone del latte con tappo a vite sul lato inclinato.</TB_FoodProps_DrinkCarton.description>
+  <TB_FoodProps_DrinkCartonSealed.label>latte sigillato</TB_FoodProps_DrinkCartonSealed.label>
+  <TB_FoodProps_DrinkCartonSealed.description>Cartone blu del latte ancora sigillato in alto.</TB_FoodProps_DrinkCartonSealed.description>
+  <TB_FoodProps_DrinkCartonStraw.label>latte con cannuccia</TB_FoodProps_DrinkCartonStraw.label>
+  <TB_FoodProps_DrinkCartonStraw.description>Una cannuccia a righe inserita nel beccuccio aperto del cartone blu.</TB_FoodProps_DrinkCartonStraw.description>
+  <TB_FoodProps_DrinkCartonOpen.label>latte aperto</TB_FoodProps_DrinkCartonOpen.label>
+  <TB_FoodProps_DrinkCartonOpen.description>Un lembo del cartone blu è tirato verso l'esterno per versare il latte.</TB_FoodProps_DrinkCartonOpen.description>
+  <TB_FoodProps_DriedFruitPouch.label>busta di albicocche secche</TB_FoodProps_DriedFruitPouch.label>
+  <TB_FoodProps_DriedFruitPouch.description>Busta sigillata di frutta essiccata, distesa con il contenuto in vista.</TB_FoodProps_DriedFruitPouch.description>
+  <TB_FoodProps_DriedFruitPouchBerries.label>busta di bacche secche</TB_FoodProps_DriedFruitPouchBerries.label>
+  <TB_FoodProps_DriedFruitPouchBerries.description>Busta sigillata di frutta essiccata, distesa con il contenuto in vista.</TB_FoodProps_DriedFruitPouchBerries.description>
+  <TB_FoodProps_DriedFruitPouchPineapple.label>busta di ananas secco</TB_FoodProps_DriedFruitPouchPineapple.label>
+  <TB_FoodProps_DriedFruitPouchPineapple.description>Busta sigillata di frutta essiccata, distesa con il contenuto in vista.</TB_FoodProps_DriedFruitPouchPineapple.description>
+  <TB_FoodProps_DriedFruitPouchKiwi.label>busta di kiwi secchi</TB_FoodProps_DriedFruitPouchKiwi.label>
+  <TB_FoodProps_DriedFruitPouchKiwi.description>Busta sigillata di frutta essiccata, distesa con il contenuto in vista.</TB_FoodProps_DriedFruitPouchKiwi.description>
+  <TB_FoodProps_ProteinBars.label>due barrette proteiche</TB_FoodProps_ProteinBars.label>
+  <TB_FoodProps_ProteinBars.description>Uno spuntino veloce sul bancone per i turni lunghi.</TB_FoodProps_ProteinBars.description>
+  <TB_FoodProps_ProteinBarsSingle.label>barretta proteica</TB_FoodProps_ProteinBarsSingle.label>
+  <TB_FoodProps_ProteinBarsSingle.description>Uno spuntino veloce sul bancone per i turni lunghi.</TB_FoodProps_ProteinBarsSingle.description>
+  <TB_FoodProps_ProteinBarsStack.label>pila di barrette proteiche</TB_FoodProps_ProteinBarsStack.label>
+  <TB_FoodProps_ProteinBarsStack.description>Uno spuntino veloce sul bancone per i turni lunghi.</TB_FoodProps_ProteinBarsStack.description>
+  <TB_FoodProps_ProteinBarsOpen.label>barretta proteica scartata</TB_FoodProps_ProteinBarsOpen.label>
+  <TB_FoodProps_ProteinBarsOpen.description>Uno spuntino veloce sul bancone per i turni lunghi.</TB_FoodProps_ProteinBarsOpen.description>
+  <TB_FoodProps_SmokedFish.label>due pesci affumicati</TB_FoodProps_SmokedFish.label>
+  <TB_FoodProps_SmokedFish.description>Pesce affumicato su un foglio. Ruota la carta per allinearla al tavolo.</TB_FoodProps_SmokedFish.description>
+  <TB_FoodProps_SmokedFishSingle.label>pesce affumicato</TB_FoodProps_SmokedFishSingle.label>
+  <TB_FoodProps_SmokedFishSingle.description>Pesce affumicato su un foglio. Ruota la carta per allinearla al tavolo.</TB_FoodProps_SmokedFishSingle.description>
+  <TB_FoodProps_SmokedFishThree.label>tre pesci affumicati</TB_FoodProps_SmokedFishThree.label>
+  <TB_FoodProps_SmokedFishThree.description>Pesce affumicato su un foglio. Ruota la carta per allinearla al tavolo.</TB_FoodProps_SmokedFishThree.description>
+  <TB_FoodProps_SmokedFishOpposed.label>pesci affumicati alternati</TB_FoodProps_SmokedFishOpposed.label>
+  <TB_FoodProps_SmokedFishOpposed.description>Pesce affumicato su un foglio. Ruota la carta per allinearla al tavolo.</TB_FoodProps_SmokedFishOpposed.description>
+</LanguageData>

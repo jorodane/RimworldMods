@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CallToArms_DraftContext_Label>紧急召集</CallToArms_DraftContext_Label>
+  <CallToArms_Selected_Label>召集指定人员</CallToArms_Selected_Label>
+  <CallToArms_DrafterCount_Label>已选居民数为{count}</CallToArms_DrafterCount_Label>
+  <CallToArms_Not_Selected_Description>尚未选择要召集的居民。</CallToArms_Not_Selected_Description>
+  <CallToArms_HasNot_Draftable_Description>没有可征召的居民。</CallToArms_HasNot_Draftable_Description>
+  <CallToArms_Selected_Description>征召分配给这座建筑的居民。</CallToArms_Selected_Description>
+  <CallToArms_All_Label>召集全员</CallToArms_All_Label>
+  <CallToArms_All_Description>征召所有居民。</CallToArms_All_Description>
+  <CallToArms_AllowCarryingBaby_Label>允许征召抱着婴儿的居民</CallToArms_AllowCarryingBaby_Label>
+  <CallToArms_AllowCarryingBaby_Description>抱着婴儿的居民会先把婴儿送到安全处，再前往集合点。</CallToArms_AllowCarryingBaby_Description>
+  <CallToArms_AllowDraftChild_Label>允许征召儿童</CallToArms_AllowDraftChild_Label>
+  <CallToArms_AllowDraftChild_Description>允许征召尚未成年的居民。</CallToArms_AllowDraftChild_Description>
+  <CallToArms_AllowDraftWithoutWeapon_Label>允许徒手应召</CallToArms_AllowDraftWithoutWeapon_Label>
+  <CallToArms_AllowDraftWithoutUtility_Label>允许无辅助装备应召</CallToArms_AllowDraftWithoutUtility_Label>
+  <CallToArms_Tab_EquipmentSelecter>装备</CallToArms_Tab_EquipmentSelecter>
+  <CallToArms_Tab_DraftSelecter>征召</CallToArms_Tab_DraftSelecter>
+  <CallToArms_Button_DraftAll>全部征召</CallToArms_Button_DraftAll>
+  <CallToArms_Button_DraftAreaEmpty>未指定区域（就近）</CallToArms_Button_DraftAreaEmpty>
+  <CallToArms_Message_DraftAreaNotEnough>集合区空间不足，有{count}名居民未能应召。</CallToArms_Message_DraftAreaNotEnough>
+  <CallToArms_Message_DraftCancelByCarryingBaby>有{count}名居民正抱着婴儿，未能应召。</CallToArms_Message_DraftCancelByCarryingBaby>
+</LanguageData>

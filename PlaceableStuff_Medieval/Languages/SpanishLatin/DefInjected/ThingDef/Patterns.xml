@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_RushRug.label>estera trenzada lisa</TB_MedievalProps_RushRug.label>
+  <TB_MedievalProps_RushRug.description>Estera ovalada de tiras trenzadas. El dibujo se conserva al girarla.</TB_MedievalProps_RushRug.description>
+  <TB_MedievalProps_RushRugRing.label>estera con aro marrón</TB_MedievalProps_RushRugRing.label>
+  <TB_MedievalProps_RushRugRing.description>Estera ovalada de tiras trenzadas. El dibujo se conserva al girarla.</TB_MedievalProps_RushRugRing.description>
+  <TB_MedievalProps_RushRugDoubleRing.label>estera con aros azules</TB_MedievalProps_RushRugDoubleRing.label>
+  <TB_MedievalProps_RushRugDoubleRing.description>Estera ovalada de tiras trenzadas. El dibujo se conserva al girarla.</TB_MedievalProps_RushRugDoubleRing.description>
+  <TB_MedievalProps_RushRugDiamond.label>estera con rombo</TB_MedievalProps_RushRugDiamond.label>
+  <TB_MedievalProps_RushRugDiamond.description>Estera ovalada de tiras trenzadas. El dibujo se conserva al girarla.</TB_MedievalProps_RushRugDiamond.description>
+  <TB_MedievalProps_RushRugSun.label>estera con sol</TB_MedievalProps_RushRugSun.label>
+  <TB_MedievalProps_RushRugSun.description>Estera ovalada de tiras trenzadas. El dibujo se conserva al girarla.</TB_MedievalProps_RushRugSun.description>
+  <TB_MedievalProps_OpenLedger.label>libro de cuentas en blanco</TB_MedievalProps_OpenLedger.label>
+  <TB_MedievalProps_OpenLedger.description>Un libro de cuentas abierto sobre el escritorio. Gíralo hacia el lector.</TB_MedievalProps_OpenLedger.description>
+  <TB_MedievalProps_OpenLedgerRibbon.label>libro de cuentas con marcador</TB_MedievalProps_OpenLedgerRibbon.label>
+  <TB_MedievalProps_OpenLedgerRibbon.description>Un libro de cuentas abierto sobre el escritorio. Gíralo hacia el lector.</TB_MedievalProps_OpenLedgerRibbon.description>
+  <TB_MedievalProps_OpenLedgerHerb.label>libro con hierba prensada</TB_MedievalProps_OpenLedgerHerb.label>
+  <TB_MedievalProps_OpenLedgerHerb.description>Un libro de cuentas abierto sobre el escritorio. Gíralo hacia el lector.</TB_MedievalProps_OpenLedgerHerb.description>
+  <TB_MedievalProps_OpenLedgerMap.label>libro de cuentas con mapa</TB_MedievalProps_OpenLedgerMap.label>
+  <TB_MedievalProps_OpenLedgerMap.description>Un libro de cuentas abierto sobre el escritorio. Gíralo hacia el lector.</TB_MedievalProps_OpenLedgerMap.description>
+  <TB_MedievalProps_OpenLedgerTally.label>libro con marcas de recuento</TB_MedievalProps_OpenLedgerTally.label>
+  <TB_MedievalProps_OpenLedgerTally.description>Un libro de cuentas abierto sobre el escritorio. Gíralo hacia el lector.</TB_MedievalProps_OpenLedgerTally.description>
+  <TB_MedievalProps_DinnerCloth.label>mantel con ribete de hojas</TB_MedievalProps_DinnerCloth.label>
+  <TB_MedievalProps_DinnerCloth.description>Mantel cuadrado bordado a mano. El bordado gira con la tela.</TB_MedievalProps_DinnerCloth.description>
+  <TB_MedievalProps_DinnerClothLavender.label>mantel de lavanda</TB_MedievalProps_DinnerClothLavender.label>
+  <TB_MedievalProps_DinnerClothLavender.description>Mantel cuadrado bordado a mano. El bordado gira con la tela.</TB_MedievalProps_DinnerClothLavender.description>
+  <TB_MedievalProps_DinnerClothZigzag.label>mantel en zigzag</TB_MedievalProps_DinnerClothZigzag.label>
+  <TB_MedievalProps_DinnerClothZigzag.description>Mantel cuadrado bordado a mano. El bordado gira con la tela.</TB_MedievalProps_DinnerClothZigzag.description>
+  <TB_MedievalProps_DinnerClothSun.label>mantel de sol y margaritas</TB_MedievalProps_DinnerClothSun.label>
+  <TB_MedievalProps_DinnerClothSun.description>Mantel cuadrado bordado a mano. El bordado gira con la tela.</TB_MedievalProps_DinnerClothSun.description>
+  <TB_MedievalProps_DinnerClothStars.label>mantel con ribete de estrellas</TB_MedievalProps_DinnerClothStars.label>
+  <TB_MedievalProps_DinnerClothStars.description>Mantel cuadrado bordado a mano. El bordado gira con la tela.</TB_MedievalProps_DinnerClothStars.description>
+</LanguageData>

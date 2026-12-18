@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_MarketCanvas_DiagonalNW.label>toldo de mercado a rayas (faldón izquierdo)</ClassicRPG_MarketCanvas_DiagonalNW.label>
+  <ClassicRPG_MarketCanvas_DiagonalNW.description>Las franjas anchas se unen en ángulo. Al avanzar a la derecha, sube cada columna una casilla. Coloca sobre un techo existente. Usa otro material en el forro correspondiente para cambiar el color de la franja blanca.</ClassicRPG_MarketCanvas_DiagonalNW.description>
+  <ClassicRPG_MarketCanvas_Flat.label>toldo de mercado a rayas (tramo plano)</ClassicRPG_MarketCanvas_Flat.label>
+  <ClassicRPG_MarketCanvas_Flat.description>Las franjas anchas se unen en ángulo. Une los faldones con una franja plana de cualquier anchura. Coloca sobre un techo existente. Usa otro material en el forro correspondiente para cambiar el color de la franja blanca.</ClassicRPG_MarketCanvas_Flat.description>
+  <ClassicRPG_MarketCanvas_DiagonalNE.label>toldo de mercado a rayas (faldón derecho)</ClassicRPG_MarketCanvas_DiagonalNE.label>
+  <ClassicRPG_MarketCanvas_DiagonalNE.description>Las franjas anchas se unen en ángulo. Al avanzar a la derecha, baja cada columna una casilla. Coloca sobre un techo existente. Usa otro material en el forro correspondiente para cambiar el color de la franja blanca.</ClassicRPG_MarketCanvas_DiagonalNE.description>
+  <ClassicRPG_MarketCanvas_Corner.label>toldo de mercado a rayas (vértice)</ClassicRPG_MarketCanvas_Corner.label>
+  <ClassicRPG_MarketCanvas_Corner.description>Las franjas anchas se unen en ángulo. Una pieza forma el pico y se adapta a las contiguas. Coloca sobre un techo existente. Usa otro material en el forro correspondiente para cambiar el color de la franja blanca.</ClassicRPG_MarketCanvas_Corner.description>
+  <ClassicRPG_FestivalCanvas_DiagonalNW.label>carpa festiva bordada (faldón izquierdo)</ClassicRPG_FestivalCanvas_DiagonalNW.label>
+  <ClassicRPG_FestivalCanvas_DiagonalNW.description>Rombos bordados y borde trenzado. Al avanzar a la derecha, sube cada columna una casilla. Coloca sobre un techo existente. Usa otro material en el forro correspondiente para cambiar el color de la franja blanca.</ClassicRPG_FestivalCanvas_DiagonalNW.description>
+  <ClassicRPG_FestivalCanvas_Flat.label>carpa festiva bordada (tramo plano)</ClassicRPG_FestivalCanvas_Flat.label>
+  <ClassicRPG_FestivalCanvas_Flat.description>Rombos bordados y borde trenzado. Une los faldones con una franja plana de cualquier anchura. Coloca sobre un techo existente. Usa otro material en el forro correspondiente para cambiar el color de la franja blanca.</ClassicRPG_FestivalCanvas_Flat.description>
+  <ClassicRPG_FestivalCanvas_DiagonalNE.label>carpa festiva bordada (faldón derecho)</ClassicRPG_FestivalCanvas_DiagonalNE.label>
+  <ClassicRPG_FestivalCanvas_DiagonalNE.description>Rombos bordados y borde trenzado. Al avanzar a la derecha, baja cada columna una casilla. Coloca sobre un techo existente. Usa otro material en el forro correspondiente para cambiar el color de la franja blanca.</ClassicRPG_FestivalCanvas_DiagonalNE.description>
+  <ClassicRPG_FestivalCanvas_Corner.label>carpa festiva bordada (vértice)</ClassicRPG_FestivalCanvas_Corner.label>
+  <ClassicRPG_FestivalCanvas_Corner.description>Rombos bordados y borde trenzado. Una pieza forma el pico y se adapta a las contiguas. Coloca sobre un techo existente. Usa otro material en el forro correspondiente para cambiar el color de la franja blanca.</ClassicRPG_FestivalCanvas_Corner.description>
+  <ClassicRPG_PavilionCloth.label>frente de lona plisada</ClassicRPG_PavilionCloth.label>
+  <ClassicRPG_PavilionCloth.description>Lona decorativa bajo los faldones delanteros. Coloca una fila sobre los postes y rellena el frontón. Requiere un techo existente.</ClassicRPG_PavilionCloth.description>
+  <ClassicRPG_PavilionPole.label>poste de carpa</ClassicRPG_PavilionPole.label>
+  <ClassicRPG_PavilionPole.description>Coloca dos bajo el alero con una casilla para la guirnalda. Gira para elegir aros de hierro, espiral, talla o dorado. No sostiene el techo.</ClassicRPG_PavilionPole.description>
+  <ClassicRPG_Tieback.label>cortina recogida</ClassicRPG_Tieback.label>
+  <ClassicRPG_Tieback.description>Cuelga la barra bajo el frente. Gira para tela lisa a la izquierda (S) o derecha (O), o con flecos a la izquierda (N) o derecha (E).</ClassicRPG_Tieback.description>
+  <ClassicRPG_Festoon.label>guirnalda de carpa</ClassicRPG_Festoon.label>
+  <ClassicRPG_Festoon.description>Ocupa la casilla entre dos postes alineados. Gira para banderines, faroles, borlas o flores. Los faroles no iluminan.</ClassicRPG_Festoon.description>
+  <ClassicRPG_Finial.label>bandera de remate</ClassicRPG_Finial.label>
+  <ClassicRPG_Finial.description>En el borde trasero. Si el pico cae entre dos casillas, usa S en la derecha u O en la izquierda. En plano elige la bandera solar centrada (N) o cintas (E).</ClassicRPG_Finial.description>
+  <ClassicRPG_Valance.label>cenefa de carpa</ClassicRPG_Valance.label>
+  <ClassicRPG_Valance.description>Alinea las piezas en el frente. Gira para ondas, puntas, borlas o rombos bordados.</ClassicRPG_Valance.description>
+  <ClassicRPG_MarketBand.label>forro de mercado (panel)</ClassicRPG_MarketBand.label>
+  <ClassicRPG_MarketBand.description>Cubre la franja blanca del toldo de mercado con otro material. Gira para plano (S), faldón izquierdo completo (O), pico único (N) o faldón derecho completo (E). Ocupa el espacio de adorno del tejado.</ClassicRPG_MarketBand.description>
+  <ClassicRPG_MarketTip.label>forro de mercado (extremos)</ClassicRPG_MarketTip.label>
+  <ClassicRPG_MarketTip.description>Cubre la franja blanca del toldo de mercado con otro material. Para extremos triangulares. Gira para izquierda atrás (S), izquierda delante (O), derecha atrás (N) o derecha delante (E). Ocupa el espacio de adorno del tejado.</ClassicRPG_MarketTip.description>
+  <ClassicRPG_FestivalBand.label>forro festivo (panel)</ClassicRPG_FestivalBand.label>
+  <ClassicRPG_FestivalBand.description>Cubre la franja blanca de la carpa festiva con otro material. Gira para plano (S), faldón izquierdo completo (O), pico único (N) o faldón derecho completo (E). Ocupa el espacio de adorno del tejado.</ClassicRPG_FestivalBand.description>
+  <ClassicRPG_FestivalTip.label>forro festivo (extremos)</ClassicRPG_FestivalTip.label>
+  <ClassicRPG_FestivalTip.description>Cubre la franja blanca de la carpa festiva con otro material. Para extremos triangulares. Gira para izquierda atrás (S), izquierda delante (O), derecha atrás (N) o derecha delante (E). Ocupa el espacio de adorno del tejado.</ClassicRPG_FestivalTip.description>
+</LanguageData>

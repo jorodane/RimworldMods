@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BamStructure_UseCategoryIntegration>Объединить в категории BamStructure (нужен перезапуск)</BamStructure_UseCategoryIntegration>
+  <BamStructure_Use_Ownership_Color>Цвет владельца</BamStructure_Use_Ownership_Color>
+  <BamStructure_Fan_Level_Desc>Сила обдува — {CurrentLevel}</BamStructure_Fan_Level_Desc>
+  <BamStructure_Fan_Button_Desc>Переключить на «{NextLevel}» (сейчас «{CurrentLevel}»)</BamStructure_Fan_Button_Desc>
+  <BamStructure_Fan_Gentle>Слабый</BamStructure_Fan_Gentle>
+  <BamStructure_Fan_Light>Умеренный</BamStructure_Fan_Light>
+  <BamStructure_Fan_Strong>Сильный</BamStructure_Fan_Strong>
+</LanguageData>

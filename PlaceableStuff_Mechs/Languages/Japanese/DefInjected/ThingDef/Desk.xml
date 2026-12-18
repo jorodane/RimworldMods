@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_MemoPad.label>無地のリングメモ</TB_ColonyProps_MemoPad.label>
+  <TB_ColonyProps_MemoPad.description>針金で綴じたポケットメモ。机のどちら側にも向けられます。</TB_ColonyProps_MemoPad.description>
+  <TB_ColonyProps_MemoPadCheck.label>チェックリスト</TB_ColonyProps_MemoPadCheck.label>
+  <TB_ColonyProps_MemoPadCheck.description>針金で綴じたポケットメモ。机のどちら側にも向けられます。</TB_ColonyProps_MemoPadCheck.description>
+  <TB_ColonyProps_MemoPadPencil.label>スケッチ帳と鉛筆</TB_ColonyProps_MemoPadPencil.label>
+  <TB_ColonyProps_MemoPadPencil.description>針金で綴じたポケットメモ。机のどちら側にも向けられます。</TB_ColonyProps_MemoPadPencil.description>
+  <TB_ColonyProps_MemoPadAlert.label>至急のメモ</TB_ColonyProps_MemoPadAlert.label>
+  <TB_ColonyProps_MemoPadAlert.description>針金で綴じたポケットメモ。机のどちら側にも向けられます。</TB_ColonyProps_MemoPadAlert.description>
+  <TB_ColonyProps_MemoPadGears.label>整備メモ</TB_ColonyProps_MemoPadGears.label>
+  <TB_ColonyProps_MemoPadGears.description>針金で綴じたポケットメモ。机のどちら側にも向けられます。</TB_ColonyProps_MemoPadGears.description>
+  <TB_ColonyProps_MagneticMat.label>空の磁気マット</TB_ColonyProps_MagneticMat.label>
+  <TB_ColonyProps_MagneticMat.description>小さな部品が作業台から転がり落ちるのを防ぐ4区画の磁気マット。</TB_ColonyProps_MagneticMat.description>
+  <TB_ColonyProps_MagneticMatBolts.label>ボルト入り磁気マット</TB_ColonyProps_MagneticMatBolts.label>
+  <TB_ColonyProps_MagneticMatBolts.description>小さな部品が作業台から転がり落ちるのを防ぐ4区画の磁気マット。</TB_ColonyProps_MagneticMatBolts.description>
+  <TB_ColonyProps_MagneticMatWashers.label>ナットと座金の磁気マット</TB_ColonyProps_MagneticMatWashers.label>
+  <TB_ColonyProps_MagneticMatWashers.description>小さな部品が作業台から転がり落ちるのを防ぐ4区画の磁気マット。</TB_ColonyProps_MagneticMatWashers.description>
+  <TB_ColonyProps_MagneticMatScrews.label>ねじ入り磁気マット</TB_ColonyProps_MagneticMatScrews.label>
+  <TB_ColonyProps_MagneticMatScrews.description>小さな部品が作業台から転がり落ちるのを防ぐ4区画の磁気マット。</TB_ColonyProps_MagneticMatScrews.description>
+  <TB_ColonyProps_TechManuals.label>整備マニュアル</TB_ColonyProps_TechManuals.label>
+  <TB_ColonyProps_TechManuals.description>歯車の印がある整備手帳2冊。</TB_ColonyProps_TechManuals.description>
+  <TB_ColonyProps_DataTerminal.label>携帯情報端末</TB_ColonyProps_DataTerminal.label>
+  <TB_ColonyProps_DataTerminal.description>丈夫なケースに小さなキーボードを備えた、開いた端末。</TB_ColonyProps_DataTerminal.description>
+  <TB_ColonyProps_DataCartridge.label>データカートリッジ</TB_ColonyProps_DataCartridge.label>
+  <TB_ColonyProps_DataCartridge.description>琥珀色の端子が付いた小さなデータカートリッジ。</TB_ColonyProps_DataCartridge.description>
+  <TB_ColonyProps_BatteryDock.label>予備電池の充電台</TB_ColonyProps_BatteryDock.label>
+  <TB_ColonyProps_BatteryDock.description>小型の充電台。回転で予備電池の数を変えられます。</TB_ColonyProps_BatteryDock.description>
+</LanguageData>

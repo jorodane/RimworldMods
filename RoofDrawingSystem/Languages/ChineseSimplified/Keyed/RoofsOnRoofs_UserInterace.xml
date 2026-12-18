@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RoofsOnRoofs_TrackPawnMovementForRoofVisibility>随选中角色的移动隐藏屋顶（可能影响性能）</RoofsOnRoofs_TrackPawnMovementForRoofVisibility>
+  <RoofsOnRoofs_TrackThingSelectForRoofVisibility>隐藏选中物体上方的屋顶（可能影响性能）</RoofsOnRoofs_TrackThingSelectForRoofVisibility>
+  <RoofsOnRoofs_TrackMousePositionForRoofVisibility>隐藏鼠标指针下的屋顶（可能影响性能）</RoofsOnRoofs_TrackMousePositionForRoofVisibility>
+  <RoofsOnRoofs_ShowRoofGraphicToggle_Description>显示屋顶外观</RoofsOnRoofs_ShowRoofGraphicToggle_Description>
+  <RoofsOnRoofs_ShowRoofOverlayToggle_Description>显示屋顶覆盖范围</RoofsOnRoofs_ShowRoofOverlayToggle_Description>
+  <RoofsOnRoofs_DeconstructRoof_Label>拆除屋面</RoofsOnRoofs_DeconstructRoof_Label>
+  <RoofsOnRoofs_DeconstructWallSide_Label>拆除墙面</RoofsOnRoofs_DeconstructWallSide_Label>
+  <RoofsOnRoofs_DeconstructPatch_Label>拆除屋顶装饰</RoofsOnRoofs_DeconstructPatch_Label>
+  <RoofsOnRoofs_ChangeBrightnessRoof_Label>涂刷屋面</RoofsOnRoofs_ChangeBrightnessRoof_Label>
+  <RoofsOnRoofs_ChangeBrightnessWallSide_Label>涂刷墙面</RoofsOnRoofs_ChangeBrightnessWallSide_Label>
+  <RoofsOnRoofs_ChangeBrightnessPatch_Label>涂刷屋顶装饰</RoofsOnRoofs_ChangeBrightnessPatch_Label>
+  <RoofsOnRoofs_BrightType0>亮</RoofsOnRoofs_BrightType0>
+  <RoofsOnRoofs_BrightType1>普通</RoofsOnRoofs_BrightType1>
+  <RoofsOnRoofs_BrightType2>暗</RoofsOnRoofs_BrightType2>
+  <RoofsOnRoofs_BrightType3>亮/普通</RoofsOnRoofs_BrightType3>
+  <RoofsOnRoofs_BrightType4>亮/暗</RoofsOnRoofs_BrightType4>
+  <RoofsOnRoofs_BrightType5>普通/亮</RoofsOnRoofs_BrightType5>
+  <RoofsOnRoofs_BrightType6>普通/暗</RoofsOnRoofs_BrightType6>
+  <RoofsOnRoofs_BrightType7>暗/亮</RoofsOnRoofs_BrightType7>
+  <RoofsOnRoofs_BrightType8>暗/普通</RoofsOnRoofs_BrightType8>
+</LanguageData>

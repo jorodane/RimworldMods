@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_BenchToolCase</defName>
+    <label>socket wrench case</label>
+    <description>An open palm-sized case with a ratchet and sockets.</description>
+    <uiOrder>328</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/BenchToolCase</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.419556,0.419556)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.161785</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>125</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.81</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_ColonyProps_HandScanner</defName>
+    <label>handheld scanner</label>
+    <description>A handheld scanner with a green display.</description>
+    <uiOrder>329</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/HandScanner</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.233891,0.233891)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.877834</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>103</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.55</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_CalibrationGauge</defName>
+    <label>calibration gauge</label>
+    <description>A round dial gauge on a sturdy gray stand.</description>
+    <uiOrder>330</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/CalibrationGauge</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.216889,0.216889)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.181841</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>107</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.60</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_ColonyProps_CoiledCable</defName>
+    <label>coiled power cable</label>
+    <description>A length of coiled cable with a dark plug.</description>
+    <uiOrder>331</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/CoiledCable</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.315813,0.315813)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.871917</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Steel>2</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>120</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.75</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyLamp">
+    <defName>TB_ColonyProps_InspectionLamp</defName>
+    <label>inspection lamp</label>
+    <description>An articulated bench lamp with an adjustable diffuser color.</description>
+    <uiOrder>332</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/InspectionLamp</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.402963,0.402963)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.250811</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList Inherit="False" />
+    <statBases>
+      <WorkToBuild>126</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.83</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <comps Inherit="False">
+      <li Class="TinyBuilder.CompProperties_TinyThing">
+        <sortDescending>true</sortDescending>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>4</basePowerConsumption>
+        <powerUpgrades>
+          <li>
+            <researchProject>ColoredLights</researchProject>
+          </li>
+        </powerUpgrades>
+      </li>
+      <li Class="TinyBuilder.CompProperties_GlowerWithNotify">
+        <glowRadius>2.3</glowRadius>
+        <glowColor>(252,230,182,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+        <darklightToggle>true</darklightToggle>
+      </li>
+    </comps>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>4</costStuffCount>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_ColonyProps_ElectronicsTray</defName>
+    <label>electronics parts tray</label>
+    <description>A low tray holding a circuit board and two fasteners.</description>
+    <uiOrder>333</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/ElectronicsTray</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.292741,0.292741)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.09829</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>112</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.66</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_BenchVise</defName>
+    <label>bench vise</label>
+    <description>A compact vise with an exposed screw handle.</description>
+    <uiOrder>334</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/BenchVise</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.379259,0.379259)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.391505</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>127</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.84</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>4</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_CeramicCell</defName>
+    <label>ceramic power cell</label>
+    <description>A small insulated cell with turquoise terminals.</description>
+    <uiOrder>335</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/CeramicCell</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.19437,0.19437)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.666295</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>109</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.63</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_CartridgeRack</defName>
+    <label>cartridge rack</label>
+    <description>A compact rack for storing data cartridges.</description>
+    <uiOrder>336</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/CartridgeRack</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.371083,0.371083)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.444211</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>117</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.72</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_WeatherReceiver</defName>
+    <label>weather receiver</label>
+    <description>A square receiver with an aerial and a compact cloud display.</description>
+    <uiOrder>337</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/WeatherReceiver</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.302545,0.302545)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.99784</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>116</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.70</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_Dynamo</defName>
+    <label>compact dynamo</label>
+    <description>A bench-sized dynamo with exposed windings.</description>
+    <uiOrder>338</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/Dynamo</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.469725,0.469725)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.93097</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>134</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>0.92</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>4</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_Terrarium</defName>
+    <label>desktop terrarium</label>
+    <description>A glass case for plants and fungi. Rotate to choose what grows inside.</description>
+    <uiOrder>339</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/Terrarium</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.429382,0.429382)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.112331</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>127</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.84</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_VialRack</defName>
+    <label>sample vial rack</label>
+    <description>A metal rack for sample vials. Rotate to change the samples.</description>
+    <uiOrder>340</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/VialRack</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.280436,0.280436)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.234187</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>116</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.70</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_ColonyProps_FastenerDish</defName>
+    <label>fastener dish</label>
+    <description>A shallow parts dish with three loose bolts.</description>
+    <uiOrder>341</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/FastenerDish</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.170667,0.170667)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>5.314471</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>99</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.51</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyLamp">
+    <defName>TB_ColonyProps_BunkNightlight</defName>
+    <label>bunk night light</label>
+    <description>A small powered night light with a tintable frosted dome.</description>
+    <uiOrder>342</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/BunkNightlight</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.183855,0.183855)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.933217</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList Inherit="False" />
+    <statBases>
+      <WorkToBuild>101</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.54</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <comps Inherit="False">
+      <li Class="TinyBuilder.CompProperties_TinyThing">
+        <sortDescending>true</sortDescending>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>4</basePowerConsumption>
+        <powerUpgrades>
+          <li>
+            <researchProject>ColoredLights</researchProject>
+          </li>
+        </powerUpgrades>
+      </li>
+      <li Class="TinyBuilder.CompProperties_GlowerWithNotify">
+        <glowRadius>1.7</glowRadius>
+        <glowColor>(255,225,155,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+        <darklightToggle>true</darklightToggle>
+      </li>
+    </comps>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>2</costStuffCount>
+  </ThingDef>
+</Defs>

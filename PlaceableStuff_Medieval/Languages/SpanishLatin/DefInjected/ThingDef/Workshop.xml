@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_SewingBasket.label>cesta de costura</TB_MedievalProps_SewingBasket.label>
+  <TB_MedievalProps_SewingBasket.description>Cesta baja para tener a mano hilo y útiles de costura.</TB_MedievalProps_SewingBasket.description>
+  <TB_MedievalProps_ThreadBobbin.label>carrete de hilo</TB_MedievalProps_ThreadBobbin.label>
+  <TB_MedievalProps_ThreadBobbin.description>Gira el carrete para elegir el color y la cantidad de hilo.</TB_MedievalProps_ThreadBobbin.description>
+  <TB_MedievalProps_TailorShears.label>tijeras de sastre</TB_MedievalProps_TailorShears.label>
+  <TB_MedievalProps_TailorShears.description>Tijeras pesadas de hierro con anillas amplias para usarlas con guantes.</TB_MedievalProps_TailorShears.description>
+  <TB_MedievalProps_ShoeLast.label>horma de zapatero</TB_MedievalProps_ShoeLast.label>
+  <TB_MedievalProps_ShoeLast.description>Molde con forma de pie para fabricar zapatos.</TB_MedievalProps_ShoeLast.description>
+  <TB_MedievalProps_ApprenticeSlate.label>pizarra de recuento</TB_MedievalProps_ApprenticeSlate.label>
+  <TB_MedievalProps_ApprenticeSlate.description>Pizarra con marco fino y dibujo de tiza. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_ApprenticeSlate.description>
+  <TB_MedievalProps_ApprenticeSlateBread.label>pizarra de panadería</TB_MedievalProps_ApprenticeSlateBread.label>
+  <TB_MedievalProps_ApprenticeSlateBread.description>Pizarra con marco fino y dibujo de tiza. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_ApprenticeSlateBread.description>
+  <TB_MedievalProps_ApprenticeSlateFlower.label>pizarra con flor</TB_MedievalProps_ApprenticeSlateFlower.label>
+  <TB_MedievalProps_ApprenticeSlateFlower.description>Pizarra con marco fino y dibujo de tiza. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_ApprenticeSlateFlower.description>
+  <TB_MedievalProps_ApprenticeSlateSun.label>pizarra con amanecer</TB_MedievalProps_ApprenticeSlateSun.label>
+  <TB_MedievalProps_ApprenticeSlateSun.description>Pizarra con marco fino y dibujo de tiza. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_ApprenticeSlateSun.description>
+  <TB_MedievalProps_TiedParchment.label>pergaminos atados</TB_MedievalProps_TiedParchment.label>
+  <TB_MedievalProps_TiedParchment.description>Hojas dobladas y atadas con un cordel.</TB_MedievalProps_TiedParchment.description>
+  <TB_MedievalProps_Inkwell.label>pluma y tintero</TB_MedievalProps_Inkwell.label>
+  <TB_MedievalProps_Inkwell.description>Un tintero con plumas listas para escribir.</TB_MedievalProps_Inkwell.description>
+  <TB_MedievalProps_Mortar.label>mortero y mano</TB_MedievalProps_Mortar.label>
+  <TB_MedievalProps_Mortar.description>Mortero bajo de piedra para moler especias y hierbas.</TB_MedievalProps_Mortar.description>
+  <TB_MedievalProps_SeedJar.label>tarro de semillas</TB_MedievalProps_SeedJar.label>
+  <TB_MedievalProps_SeedJar.description>Tarro vidriado para guardar semillas.</TB_MedievalProps_SeedJar.description>
+  <TB_MedievalProps_CooperMallet.label>mazo de tonelero</TB_MedievalProps_CooperMallet.label>
+  <TB_MedievalProps_CooperMallet.description>Mazo para ajustar las duelas y los aros de los toneles.</TB_MedievalProps_CooperMallet.description>
+  <TB_MedievalProps_ToyBlocks.label>bloques de juguete</TB_MedievalProps_ToyBlocks.label>
+  <TB_MedievalProps_ToyBlocks.description>Bloques para construir torres y puertas en miniatura.</TB_MedievalProps_ToyBlocks.description>
+  <TB_MedievalProps_MerchantScales.label>balanza de mercader</TB_MedievalProps_MerchantScales.label>
+  <TB_MedievalProps_MerchantScales.description>Balanza de mesa. Gira para cambiar la carga de los platillos.</TB_MedievalProps_MerchantScales.description>
+  <TB_MedievalProps_CopperKettle.label>hervidor</TB_MedievalProps_CopperKettle.label>
+  <TB_MedievalProps_CopperKettle.description>Hervidor bajo con asa arqueada.</TB_MedievalProps_CopperKettle.description>
+  <TB_MedievalProps_WorkshopHooks.label>barra con cepillo y tenazas</TB_MedievalProps_WorkshopHooks.label>
+  <TB_MedievalProps_WorkshopHooks.description>Barra de pared para herramientas de taller. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_WorkshopHooks.description>
+  <TB_MedievalProps_WorkshopHooksMallet.label>barra con mazo y tenazas</TB_MedievalProps_WorkshopHooksMallet.label>
+  <TB_MedievalProps_WorkshopHooksMallet.description>Barra de pared para herramientas de taller. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_WorkshopHooksMallet.description>
+  <TB_MedievalProps_WorkshopHooksSaw.label>barra con cepillo y sierra</TB_MedievalProps_WorkshopHooksSaw.label>
+  <TB_MedievalProps_WorkshopHooksSaw.description>Barra de pared para herramientas de taller. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_WorkshopHooksSaw.description>
+  <TB_MedievalProps_WorkshopHooksKeys.label>colgador de llaves</TB_MedievalProps_WorkshopHooksKeys.label>
+  <TB_MedievalProps_WorkshopHooksKeys.description>Barra de pared para herramientas de taller. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_WorkshopHooksKeys.description>
+</LanguageData>

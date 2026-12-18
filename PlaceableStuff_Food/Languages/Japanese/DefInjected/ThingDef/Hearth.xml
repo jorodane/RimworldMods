@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RusticLoaf.label>板に載せたパン</TB_FoodProps_RusticLoaf.label>
+  <TB_FoodProps_RusticLoaf.description>木の板に載せた田舎パン。丸ごととスライスがあります。</TB_FoodProps_RusticLoaf.description>
+  <TB_FoodProps_CheeseWheel.label>切り分けたチーズ</TB_FoodProps_CheeseWheel.label>
+  <TB_FoodProps_CheeseWheel.description>丸いチーズを大小のくし形に切り分けたもの。</TB_FoodProps_CheeseWheel.description>
+  <TB_FoodProps_Porridge.label>おかゆの器</TB_FoodProps_Porridge.label>
+  <TB_FoodProps_Porridge.description>とろりとした穀物のおかゆ。回転で具材や食べかけの状態を選べます。</TB_FoodProps_Porridge.description>
+  <TB_FoodProps_HandPie.label>きつね色のミニパイ</TB_FoodProps_HandPie.label>
+  <TB_FoodProps_HandPie.description>木皿の上のパイ。丸ごとと切り分けたものがあります。</TB_FoodProps_HandPie.description>
+  <TB_FoodProps_HoneyPot.label>蜂蜜の壺</TB_FoodProps_HoneyPot.label>
+  <TB_FoodProps_HoneyPot.description>蜂蜜を入れた小さな黄色い壺。</TB_FoodProps_HoneyPot.description>
+  <TB_FoodProps_ApplePlate.label>リンゴの皿</TB_FoodProps_ApplePlate.label>
+  <TB_FoodProps_ApplePlate.description>丸ごと、または切ったリンゴを盛った皿。</TB_FoodProps_ApplePlate.description>
+  <TB_FoodProps_BerryTart.label>ベリータルト</TB_FoodProps_BerryTart.label>
+  <TB_FoodProps_BerryTart.description>こんがり焼いたタルト。回転でミックスベリー、イチゴ、ブルーベリー、ひと切れ取った状態を選べます。</TB_FoodProps_BerryTart.description>
+  <TB_FoodProps_ButterDish.label>バター皿</TB_FoodProps_ButterDish.label>
+  <TB_FoodProps_ButterDish.description>バター用の小皿。</TB_FoodProps_ButterDish.description>
+  <TB_FoodProps_RoastVegetables.label>焼き野菜の皿</TB_FoodProps_RoastVegetables.label>
+  <TB_FoodProps_RoastVegetables.description>淡い色の陶器の皿に盛ったニンジンなどの焼き根菜。</TB_FoodProps_RoastVegetables.description>
+  <TB_FoodProps_GarlicBraid.label>ニンニクの束</TB_FoodProps_GarlicBraid.label>
+  <TB_FoodProps_GarlicBraid.description>台所のフックで干しているニンニク。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_FoodProps_GarlicBraid.description>
+  <TB_FoodProps_GarlicBraidPair.label>ニンニク2玉</TB_FoodProps_GarlicBraidPair.label>
+  <TB_FoodProps_GarlicBraidPair.description>台所のフックで干しているニンニク。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_FoodProps_GarlicBraidPair.description>
+  <TB_FoodProps_GarlicBraidFour.label>大きなニンニクの束</TB_FoodProps_GarlicBraidFour.label>
+  <TB_FoodProps_GarlicBraidFour.description>台所のフックで干しているニンニク。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_FoodProps_GarlicBraidFour.description>
+  <TB_FoodProps_GarlicBraidLeaves.label>葉付きニンニクの束</TB_FoodProps_GarlicBraidLeaves.label>
+  <TB_FoodProps_GarlicBraidLeaves.description>台所のフックで干しているニンニク。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_FoodProps_GarlicBraidLeaves.description>
+  <TB_FoodProps_CuredSausages.label>輪のソーセージ2本</TB_FoodProps_CuredSausages.label>
+  <TB_FoodProps_CuredSausages.description>台所の木の棒に掛けた保存用のソーセージ。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_FoodProps_CuredSausages.description>
+  <TB_FoodProps_CuredSausagesSingle.label>輪のソーセージ1本</TB_FoodProps_CuredSausagesSingle.label>
+  <TB_FoodProps_CuredSausagesSingle.description>台所の木の棒に掛けた保存用のソーセージ。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_FoodProps_CuredSausagesSingle.description>
+  <TB_FoodProps_CuredSausagesThree.label>輪のソーセージ3本</TB_FoodProps_CuredSausagesThree.label>
+  <TB_FoodProps_CuredSausagesThree.description>台所の木の棒に掛けた保存用のソーセージ。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_FoodProps_CuredSausagesThree.description>
+  <TB_FoodProps_CuredSausagesMixed.label>ソーセージ各種</TB_FoodProps_CuredSausagesMixed.label>
+  <TB_FoodProps_CuredSausagesMixed.description>台所の木の棒に掛けた保存用のソーセージ。室内を向くように回転し、取り付け具を壁の縁に合わせます。</TB_FoodProps_CuredSausagesMixed.description>
+  <TB_FoodProps_VegetableBasket.label>ラディッシュのかご</TB_FoodProps_VegetableBasket.label>
+  <TB_FoodProps_VegetableBasket.description>台所の棚に収まる浅いかごにラディッシュを詰めました。</TB_FoodProps_VegetableBasket.description>
+  <TB_FoodProps_OliveDish.label>オリーブの小皿</TB_FoodProps_OliveDish.label>
+  <TB_FoodProps_OliveDish.description>黒または緑のオリーブを載せた小皿。</TB_FoodProps_OliveDish.description>
+</LanguageData>

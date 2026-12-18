@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_Chimney.label>comignolo in mattoni</ClassicRPG_Chimney.label>
+  <ClassicRPG_Chimney.description>Comignolo con scossalina di metallo alla base. Ruota per adattare la base al piano (S), alla falda sinistra (O), al colmo (N) o alla falda destra (E).</ClassicRPG_Chimney.description>
+  <ClassicRPG_Dormer.label>abbaino a capanna</ClassicRPG_Dormer.label>
+  <ClassicRPG_Dormer.description>Un piccolo timpano con vetri ambrati e apertura trasparente. Sul colmo va all'estremità anteriore. Ruota per adattare la base al piano (S), alla falda sinistra (O), al colmo (N) o alla falda destra (E).</ClassicRPG_Dormer.description>
+  <ClassicRPG_Vane.label>segnavento</ClassicRPG_Vane.label>
+  <ClassicRPG_Vane.description>Segnavento imbullonato. Ruota per scegliere il supporto. Gallo per il piano, nave per la falda sinistra, rondine per il colmo e luna per la destra.</ClassicRPG_Vane.description>
+  <ClassicRPG_Belfry.label>campanile da tetto</ClassicRPG_Belfry.label>
+  <ClassicRPG_Belfry.description>Campana di ottone su pali di legno. Su tetti piani e colmi allinea la base al bordo superiore. Ruota per adattare la base al piano (S), alla falda sinistra (O), al colmo (N) o alla falda destra (E).</ClassicRPG_Belfry.description>
+  <ClassicRPG_Shutters.label>finestra con persiane</ClassicRPG_Shutters.label>
+  <ClassicRPG_Shutters.description>Sostituisce una sezione della facciata. Tra i riflessi del vetro si vede lo sfondo. Ruota per scegliere il motivo.</ClassicRPG_Shutters.description>
+  <ClassicRPG_RoseWindow.label>vetrata circolare</ClassicRPG_RoseWindow.label>
+  <ClassicRPG_RoseWindow.description>Sostituisce una sezione della facciata con una cornice in pietra. Lo sfondo è visibile tra i vetri colorati. Ruota per scegliere il motivo.</ClassicRPG_RoseWindow.description>
+  <ClassicRPG_TownClock.label>quadrante da torre</ClassicRPG_TownClock.label>
+  <ClassicRPG_TownClock.description>Orologio sorretto da due staffe laterali e una mensola. Le lancette sono fisse. Ruota per scegliere il motivo.</ClassicRPG_TownClock.description>
+  <ClassicRPG_Awning.label>tenda da sole a righe</ClassicRPG_Awning.label>
+  <ClassicRPG_Awning.description>Fissa la barra alla parete una casella sopra l'ingresso. La tenda sporge in avanti. Ruota per scegliere il motivo.</ClassicRPG_Awning.description>
+  <ClassicRPG_TradeSign.label>insegna sospesa</ClassicRPG_TradeSign.label>
+  <ClassicRPG_TradeSign.description>Insegna appesa a una barra con due cinghie. A scelta boccale, pane, luna o pesce. Ruota per scegliere il motivo.</ClassicRPG_TradeSign.description>
+  <ClassicRPG_Sconce.label>lanterna ornamentale</ClassicRPG_Sconce.label>
+  <ClassicRPG_Sconce.description>Lanterna frontale su una piastra metallica a parete. Non emette luce. Ruota per scegliere il motivo.</ClassicRPG_Sconce.description>
+  <ClassicRPG_WindowBox.label>fioriera da finestra</ClassicRPG_WindowBox.label>
+  <ClassicRPG_WindowBox.description>Fissala una casella sotto la finestra. Fiori rossi, bianchi, blu o rosa. Ruota per scegliere il motivo.</ClassicRPG_WindowBox.description>
+  <ClassicRPG_Pennant.label>stendardo araldico</ClassicRPG_Pennant.label>
+  <ClassicRPG_Pennant.description>Asta fissata alla parete alle due estremità. A scelta corona, sole, albero o stella. Ruota per scegliere il motivo.</ClassicRPG_Pennant.description>
+</LanguageData>

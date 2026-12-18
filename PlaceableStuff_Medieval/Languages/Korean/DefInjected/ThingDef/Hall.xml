@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_Portrait.label>두건 쓴 여인 초상화</TB_MedievalProps_Portrait.label>
+  <TB_MedievalProps_Portrait.description>테가 두꺼운 타원형 벽걸이 초상화. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_Portrait.description>
+  <TB_MedievalProps_PortraitFarmer.label>밀짚모자 농부 초상화</TB_MedievalProps_PortraitFarmer.label>
+  <TB_MedievalProps_PortraitFarmer.description>테가 두꺼운 타원형 벽걸이 초상화. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_PortraitFarmer.description>
+  <TB_MedievalProps_PortraitElder.label>노인 초상화</TB_MedievalProps_PortraitElder.label>
+  <TB_MedievalProps_PortraitElder.description>테가 두꺼운 타원형 벽걸이 초상화. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_PortraitElder.description>
+  <TB_MedievalProps_PortraitBeard.label>수염 난 남자 초상화</TB_MedievalProps_PortraitBeard.label>
+  <TB_MedievalProps_PortraitBeard.description>테가 두꺼운 타원형 벽걸이 초상화. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_PortraitBeard.description>
+  <TB_MedievalProps_WovenBanner.label>마름모 벽걸이</TB_MedievalProps_WovenBanner.label>
+  <TB_MedievalProps_WovenBanner.description>나무 봉에 걸어 둔 자수 벽걸이. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_WovenBanner.description>
+  <TB_MedievalProps_WovenBannerSun.label>해무늬 벽걸이</TB_MedievalProps_WovenBannerSun.label>
+  <TB_MedievalProps_WovenBannerSun.description>나무 봉에 걸어 둔 자수 벽걸이. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_WovenBannerSun.description>
+  <TB_MedievalProps_WovenBannerOak.label>떡갈잎 벽걸이</TB_MedievalProps_WovenBannerOak.label>
+  <TB_MedievalProps_WovenBannerOak.description>나무 봉에 걸어 둔 자수 벽걸이. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_WovenBannerOak.description>
+  <TB_MedievalProps_WovenBannerLion.label>사자 벽걸이</TB_MedievalProps_WovenBannerLion.label>
+  <TB_MedievalProps_WovenBannerLion.description>나무 봉에 걸어 둔 자수 벽걸이. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_WovenBannerLion.description>
+  <TB_MedievalProps_CandleSconce.label>벽 촛대</TB_MedievalProps_CandleSconce.label>
+  <TB_MedievalProps_CandleSconce.description>금속 받침에 양초를 꽂은 벽 촛대. 목재가 떨어지면 불이 꺼진다. 주변을 비추는 빛의 색을 조절할 수 있다. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_CandleSconce.description>
+  <TB_MedievalProps_FoldedBlanket.label>접은 담요</TB_MedievalProps_FoldedBlanket.label>
+  <TB_MedievalProps_FoldedBlanket.description>금빛 테두리를 덧댄 담요. 회전하면 담요를 접어 둔 모양이 바뀐다.</TB_MedievalProps_FoldedBlanket.description>
+  <TB_MedievalProps_SpoonBowl.label>그릇과 숟가락</TB_MedievalProps_SpoonBowl.label>
+  <TB_MedievalProps_SpoonBowl.description>둥근 그릇에 작은 나무 숟가락을 얹어 두었다.</TB_MedievalProps_SpoonBowl.description>
+  <TB_MedievalProps_TerracottaJug.label>유약을 입힌 물병</TB_MedievalProps_TerracottaJug.label>
+  <TB_MedievalProps_TerracottaJug.description>식탁에 놓기 좋은 유약 입힌 물병.</TB_MedievalProps_TerracottaJug.description>
+  <TB_MedievalProps_ClaspBooks.label>잠금쇠 책 더미</TB_MedievalProps_ClaspBooks.label>
+  <TB_MedievalProps_ClaspBooks.description>황동 잠금쇠를 달아 가죽으로 제본한 책 두 권.</TB_MedievalProps_ClaspBooks.description>
+  <TB_MedievalProps_ToyKnight.label>기사 장난감</TB_MedievalProps_ToyKnight.label>
+  <TB_MedievalProps_ToyKnight.description>말 위에 기사를 태운 장난감.</TB_MedievalProps_ToyKnight.description>
+  <TB_MedievalProps_CandleSnuffer.label>촛불 끄개</TB_MedievalProps_CandleSnuffer.label>
+  <TB_MedievalProps_CandleSnuffer.description>가느다란 손잡이에 종 모양 덮개를 단 촛불 끄개.</TB_MedievalProps_CandleSnuffer.description>
+  <TB_MedievalProps_SealKit.label>밀랍 봉인 도구</TB_MedievalProps_SealKit.label>
+  <TB_MedievalProps_SealKit.description>접은 천 위에 봉인 도장과 밀랍 두 조각을 올려 두었다.</TB_MedievalProps_SealKit.description>
+  <TB_MedievalProps_HandMirror.label>손거울</TB_MedievalProps_HandMirror.label>
+  <TB_MedievalProps_HandMirror.description>황동 테두리를 두르고 짧은 손잡이를 단 작은 거울.</TB_MedievalProps_HandMirror.description>
+  <TB_MedievalProps_BrassOilLamp.label>기름 등잔</TB_MedievalProps_BrassOilLamp.label>
+  <TB_MedievalProps_BrassOilLamp.description>유리 덮개가 달린 등잔. 목재가 떨어지면 불이 꺼진다. 주변을 비추는 빛의 색을 조절할 수 있다.</TB_MedievalProps_BrassOilLamp.description>
+  <TB_MedievalProps_Bookrest.label>탁상용 독서대</TB_MedievalProps_Bookrest.label>
+  <TB_MedievalProps_Bookrest.description>가죽 표지 책을 받친 작은 탁상용 독서대.</TB_MedievalProps_Bookrest.description>
+</LanguageData>

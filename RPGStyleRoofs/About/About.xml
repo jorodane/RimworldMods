@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RPG Style Roofs</name>
+  <author>BamMalTing</author>
+  <packageId>bammalting.rpgstyleroofs</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>bammalting.roofdrawingsystem</packageId>
+      <displayName>Roof Drawing System</displayName>
+	  <steamWorkshopUrl>steam://url/CommunityFilePage/3858098307</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>bammalting.roofdrawingsystem</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>bammalting.bamstructure</li>
+  </incompatibleWith>
+  <description>Build a little RPG market town with scalloped tile, overlapping boards, diamond slate, five facade styles and twelve ornaments. Add striped market tents or embroidered festival tents with pleated fronts, poles, tied curtains, garlands, flags and valances.
+
+Use the Roofs tab on cells with an existing roof. Materials tint the fabric. To add a second color, lay matching tent linings over the white bands. Rotate the lining to match each panel or triangular end. A lining takes the roof decoration slot on that cell.
+
+Leave doorways open for real doors. Fit window panels in openings to see through the glass. Lanterns, posts and clocks are decorative. Requires Roof Drawing System.</description>
+</ModMetaData>

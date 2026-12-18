@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_SewingBasket.label>바느질 바구니</TB_MedievalProps_SewingBasket.label>
+  <TB_MedievalProps_SewingBasket.description>실이나 바느질 도구를 담아 손 닿는 곳에 두는 낮은 바구니.</TB_MedievalProps_SewingBasket.description>
+  <TB_MedievalProps_ThreadBobbin.label>재봉용 실패</TB_MedievalProps_ThreadBobbin.label>
+  <TB_MedievalProps_ThreadBobbin.description>바느질할 실을 감은 실패. 회전하면 실의 빛깔과 남은 양이 바뀐다.</TB_MedievalProps_ThreadBobbin.description>
+  <TB_MedievalProps_TailorShears.label>재단 가위</TB_MedievalProps_TailorShears.label>
+  <TB_MedievalProps_TailorShears.description>장갑 낀 손도 들어갈 만큼 손잡이가 넓은 재단 가위.</TB_MedievalProps_TailorShears.description>
+  <TB_MedievalProps_ShoeLast.label>구두골</TB_MedievalProps_ShoeLast.label>
+  <TB_MedievalProps_ShoeLast.description>신발을 만들 때 쓰는 발 모양의 틀.</TB_MedievalProps_ShoeLast.description>
+  <TB_MedievalProps_ApprenticeSlate.label>빗금 칠판</TB_MedievalProps_ApprenticeSlate.label>
+  <TB_MedievalProps_ApprenticeSlate.description>분필로 그림을 그린 얇은 벽걸이 칠판. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_ApprenticeSlate.description>
+  <TB_MedievalProps_ApprenticeSlateBread.label>빵집 칠판</TB_MedievalProps_ApprenticeSlateBread.label>
+  <TB_MedievalProps_ApprenticeSlateBread.description>분필로 그림을 그린 얇은 벽걸이 칠판. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_ApprenticeSlateBread.description>
+  <TB_MedievalProps_ApprenticeSlateFlower.label>꽃 그림 칠판</TB_MedievalProps_ApprenticeSlateFlower.label>
+  <TB_MedievalProps_ApprenticeSlateFlower.description>분필로 그림을 그린 얇은 벽걸이 칠판. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_ApprenticeSlateFlower.description>
+  <TB_MedievalProps_ApprenticeSlateSun.label>해돋이 칠판</TB_MedievalProps_ApprenticeSlateSun.label>
+  <TB_MedievalProps_ApprenticeSlateSun.description>분필로 그림을 그린 얇은 벽걸이 칠판. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_ApprenticeSlateSun.description>
+  <TB_MedievalProps_TiedParchment.label>묶어 둔 양피지</TB_MedievalProps_TiedParchment.label>
+  <TB_MedievalProps_TiedParchment.description>접은 종이 여러 장을 끈으로 묶은 문서 꾸러미.</TB_MedievalProps_TiedParchment.description>
+  <TB_MedievalProps_Inkwell.label>깃펜과 잉크병</TB_MedievalProps_Inkwell.label>
+  <TB_MedievalProps_Inkwell.description>바로 글을 쓸 수 있도록 깃펜을 꽂아 둔 잉크병.</TB_MedievalProps_Inkwell.description>
+  <TB_MedievalProps_Mortar.label>돌절구와 공이</TB_MedievalProps_Mortar.label>
+  <TB_MedievalProps_Mortar.description>향신료나 약초를 빻는 데 쓰는 낮은 돌절구.</TB_MedievalProps_Mortar.description>
+  <TB_MedievalProps_SeedJar.label>씨앗 단지</TB_MedievalProps_SeedJar.label>
+  <TB_MedievalProps_SeedJar.description>씨앗을 보관하는 유약 입힌 작은 단지.</TB_MedievalProps_SeedJar.description>
+  <TB_MedievalProps_CooperMallet.label>통 제작용 망치</TB_MedievalProps_CooperMallet.label>
+  <TB_MedievalProps_CooperMallet.description>나무통의 널과 테를 끼울 때 쓰는 망치.</TB_MedievalProps_CooperMallet.description>
+  <TB_MedievalProps_ToyBlocks.label>쌓기 장난감</TB_MedievalProps_ToyBlocks.label>
+  <TB_MedievalProps_ToyBlocks.description>작은 탑이나 문을 쌓을 수 있는 장난감 블록.</TB_MedievalProps_ToyBlocks.description>
+  <TB_MedievalProps_MerchantScales.label>양팔저울</TB_MedievalProps_MerchantScales.label>
+  <TB_MedievalProps_MerchantScales.description>탁상용 양팔저울. 회전하면 접시에 올려 둔 물건이 바뀐다.</TB_MedievalProps_MerchantScales.description>
+  <TB_MedievalProps_CopperKettle.label>주전자</TB_MedievalProps_CopperKettle.label>
+  <TB_MedievalProps_CopperKettle.description>둥그스름한 몸체에 고리형 손잡이를 단 주전자.</TB_MedievalProps_CopperKettle.description>
+  <TB_MedievalProps_WorkshopHooks.label>솔과 집게 걸이</TB_MedievalProps_WorkshopHooks.label>
+  <TB_MedievalProps_WorkshopHooks.description>작업 도구를 정리하는 벽걸이. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_WorkshopHooks.description>
+  <TB_MedievalProps_WorkshopHooksMallet.label>망치와 집게 걸이</TB_MedievalProps_WorkshopHooksMallet.label>
+  <TB_MedievalProps_WorkshopHooksMallet.description>작업 도구를 정리하는 벽걸이. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_WorkshopHooksMallet.description>
+  <TB_MedievalProps_WorkshopHooksSaw.label>솔과 톱 걸이</TB_MedievalProps_WorkshopHooksSaw.label>
+  <TB_MedievalProps_WorkshopHooksSaw.description>작업 도구를 정리하는 벽걸이. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_WorkshopHooksSaw.description>
+  <TB_MedievalProps_WorkshopHooksKeys.label>열쇠 걸이</TB_MedievalProps_WorkshopHooksKeys.label>
+  <TB_MedievalProps_WorkshopHooksKeys.description>작업 도구를 정리하는 벽걸이. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_MedievalProps_WorkshopHooksKeys.description>
+</LanguageData>

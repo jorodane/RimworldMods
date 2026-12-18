@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FanBreeze.label>brisa del ventilador</FanBreeze.label>
+  <FanBreeze.description>La brisa del ventilador alivia el calor y permite soportar temperaturas más altas sin molestias.</FanBreeze.description>
+  <FanBreeze.stages.0.label>suave</FanBreeze.stages.0.label>
+  <FanBreeze.stages.1.label>moderado</FanBreeze.stages.1.label>
+  <FanBreeze.stages.2.label>fuerte</FanBreeze.stages.2.label>
+</LanguageData>

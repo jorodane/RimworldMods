@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CallToArms_DraftContext_Label>緊急招集</CallToArms_DraftContext_Label>
+  <CallToArms_Selected_Label>指定者を招集</CallToArms_Selected_Label>
+  <CallToArms_DrafterCount_Label>選択中の入植者 {count}人</CallToArms_DrafterCount_Label>
+  <CallToArms_Not_Selected_Description>招集する入植者が選ばれていません。</CallToArms_Not_Selected_Description>
+  <CallToArms_HasNot_Draftable_Description>徴兵できる入植者がいません。</CallToArms_HasNot_Draftable_Description>
+  <CallToArms_Selected_Description>この建物に割り当てた入植者を徴兵します。</CallToArms_Selected_Description>
+  <CallToArms_All_Label>全員を招集</CallToArms_All_Label>
+  <CallToArms_All_Description>入植者全員を徴兵します。</CallToArms_All_Description>
+  <CallToArms_AllowCarryingBaby_Label>赤ん坊を抱いた入植者も徴兵</CallToArms_AllowCarryingBaby_Label>
+  <CallToArms_AllowCarryingBaby_Description>赤ん坊を抱いている入植者も徴兵します。赤ん坊を安全な場所に預けてから集合地点へ向かいます。</CallToArms_AllowCarryingBaby_Description>
+  <CallToArms_AllowDraftChild_Label>子供も徴兵</CallToArms_AllowDraftChild_Label>
+  <CallToArms_AllowDraftChild_Description>まだ大人になっていない入植者も招集します。</CallToArms_AllowDraftChild_Description>
+  <CallToArms_AllowDraftWithoutWeapon_Label>武器なしでも徴兵</CallToArms_AllowDraftWithoutWeapon_Label>
+  <CallToArms_AllowDraftWithoutUtility_Label>補助装備なしでも徴兵</CallToArms_AllowDraftWithoutUtility_Label>
+  <CallToArms_Tab_EquipmentSelecter>装備</CallToArms_Tab_EquipmentSelecter>
+  <CallToArms_Tab_DraftSelecter>徴兵</CallToArms_Tab_DraftSelecter>
+  <CallToArms_Button_DraftAll>全員を徴兵</CallToArms_Button_DraftAll>
+  <CallToArms_Button_DraftAreaEmpty>区域未指定（周辺）</CallToArms_Button_DraftAreaEmpty>
+  <CallToArms_Message_DraftAreaNotEnough>集合場所が狭いため、{count}人を徴兵できませんでした。</CallToArms_Message_DraftAreaNotEnough>
+  <CallToArms_Message_DraftCancelByCarryingBaby>赤ん坊を抱いているため、{count}人を徴兵できませんでした。</CallToArms_Message_DraftCancelByCarryingBaby>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FilledDoor.label>實心門</FilledDoor.label>
+	<FilledAutodoor.label>實心自動門</FilledAutodoor.label>
+	<RevolvingDoor.label>旋轉門</RevolvingDoor.label>
+</LanguageData>

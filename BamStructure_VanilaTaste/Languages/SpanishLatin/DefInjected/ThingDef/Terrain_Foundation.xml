@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CurbStoneStraight.label>bordillo recto</CurbStoneStraight.label>
+  <CurbStoneStraight.description>Piedra que delimita el camino.</CurbStoneStraight.description>
+  <CurbStoneCorner.label>bordillo en esquina</CurbStoneCorner.label>
+  <CurbStoneCorner.description>Piedra que delimita el camino.</CurbStoneCorner.description>
+  <CurbStoneEdge.label>bordillo en ángulo</CurbStoneEdge.label>
+  <CurbStoneEdge.description>Piedra que delimita el camino.</CurbStoneEdge.description>
+  <CurbStoneDoubleEdge.label>bordillo de dos ángulos</CurbStoneDoubleEdge.label>
+  <CurbStoneDoubleEdge.description>Piedra que delimita el camino.</CurbStoneDoubleEdge.description>
+  <CurbStoneDoubleEdgeEnd.label>bordillo recto de dos ángulos</CurbStoneDoubleEdgeEnd.label>
+  <CurbStoneDoubleEdgeEnd.description>Piedra que delimita el camino.</CurbStoneDoubleEdgeEnd.description>
+  <CurbStoneLeftEdgeEnd.label>bordillo con ángulo izquierdo</CurbStoneLeftEdgeEnd.label>
+  <CurbStoneLeftEdgeEnd.description>Piedra que delimita el camino.</CurbStoneLeftEdgeEnd.description>
+  <CurbStoneRightEdgeEnd.label>bordillo con ángulo derecho</CurbStoneRightEdgeEnd.label>
+  <CurbStoneRightEdgeEnd.description>Piedra que delimita el camino.</CurbStoneRightEdgeEnd.description>
+  <CurbStoneTripleEdge.label>bordillo de tres ángulos</CurbStoneTripleEdge.label>
+  <CurbStoneTripleEdge.description>Piedra que delimita el camino.</CurbStoneTripleEdge.description>
+  <CurbStoneEveryEdge.label>bordillo de cuatro ángulos</CurbStoneEveryEdge.label>
+  <CurbStoneEveryEdge.description>Piedra que delimita el camino.</CurbStoneEveryEdge.description>
+  <CurbStoneSquare.label>bordillo cuadrado</CurbStoneSquare.label>
+  <CurbStoneSquare.description>Piedra que delimita el camino.</CurbStoneSquare.description>
+  <CurbStoneDoubleStraight.label>bordillo recto doble</CurbStoneDoubleStraight.label>
+  <CurbStoneDoubleStraight.description>Piedra que delimita el camino.</CurbStoneDoubleStraight.description>
+  <CurbStoneDoubleCorner.label>bordillo de doble esquina</CurbStoneDoubleCorner.label>
+  <CurbStoneDoubleCorner.description>Piedra que delimita el camino.</CurbStoneDoubleCorner.description>
+  <CurbStoneDoubleEnd.label>bordillo de doble extremo</CurbStoneDoubleEnd.label>
+  <CurbStoneDoubleEnd.description>Piedra que delimita el camino.</CurbStoneDoubleEnd.description>
+</LanguageData>

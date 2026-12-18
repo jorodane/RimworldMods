@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_LinkedRoof_DiagonalNW.label>비늘기와 지붕 (왼쪽 경사)</ClassicRPG_LinkedRoof_DiagonalNW.label>
+  <ClassicRPG_LinkedRoof_DiagonalNW.description>둥근 기왓장이 물고기 비늘처럼 겹쳐집니다. 오른쪽으로 한 열씩 옮길 때마다 한 칸 위로 올려 지으세요. 이미 지붕이 있는 칸에 놓습니다.</ClassicRPG_LinkedRoof_DiagonalNW.description>
+  <ClassicRPG_LinkedRoof_Flat.label>비늘기와 지붕 (평면)</ClassicRPG_LinkedRoof_Flat.label>
+  <ClassicRPG_LinkedRoof_Flat.description>둥근 기왓장이 물고기 비늘처럼 겹쳐집니다. 두 경사면 사이를 채우거나 넓은 지붕을 만들 때 씁니다. 이미 지붕이 있는 칸에 놓습니다.</ClassicRPG_LinkedRoof_Flat.description>
+  <ClassicRPG_LinkedRoof_DiagonalNE.label>비늘기와 지붕 (오른쪽 경사)</ClassicRPG_LinkedRoof_DiagonalNE.label>
+  <ClassicRPG_LinkedRoof_DiagonalNE.description>둥근 기왓장이 물고기 비늘처럼 겹쳐집니다. 오른쪽으로 한 열씩 옮길 때마다 한 칸 아래로 내려 지으세요. 이미 지붕이 있는 칸에 놓습니다.</ClassicRPG_LinkedRoof_DiagonalNE.description>
+  <ClassicRPG_LinkedRoof_Corner.label>비늘기와 지붕 (뾰족 모서리)</ClassicRPG_LinkedRoof_Corner.label>
+  <ClassicRPG_LinkedRoof_Corner.description>둥근 기왓장이 물고기 비늘처럼 겹쳐집니다. 맞닿은 지붕에 따라 뾰족한 꼭짓점과 안쪽 모서리가 생깁니다. 이미 지붕이 있는 칸에 놓습니다.</ClassicRPG_LinkedRoof_Corner.description>
+  <ClassicRPG_Lapboard_DiagonalNW.label>겹널 지붕 (왼쪽 경사)</ClassicRPG_Lapboard_DiagonalNW.label>
+  <ClassicRPG_Lapboard_DiagonalNW.description>폭이 넓은 널빤지를 길게 겹쳐 이었습니다. 오른쪽으로 한 열씩 옮길 때마다 한 칸 위로 올려 지으세요. 이미 지붕이 있는 칸에 놓습니다.</ClassicRPG_Lapboard_DiagonalNW.description>
+  <ClassicRPG_Lapboard_Flat.label>겹널 지붕 (평면)</ClassicRPG_Lapboard_Flat.label>
+  <ClassicRPG_Lapboard_Flat.description>폭이 넓은 널빤지를 길게 겹쳐 이었습니다. 두 경사면 사이를 채우거나 넓은 지붕을 만들 때 씁니다. 이미 지붕이 있는 칸에 놓습니다.</ClassicRPG_Lapboard_Flat.description>
+  <ClassicRPG_Lapboard_DiagonalNE.label>겹널 지붕 (오른쪽 경사)</ClassicRPG_Lapboard_DiagonalNE.label>
+  <ClassicRPG_Lapboard_DiagonalNE.description>폭이 넓은 널빤지를 길게 겹쳐 이었습니다. 오른쪽으로 한 열씩 옮길 때마다 한 칸 아래로 내려 지으세요. 이미 지붕이 있는 칸에 놓습니다.</ClassicRPG_Lapboard_DiagonalNE.description>
+  <ClassicRPG_Lapboard_Corner.label>겹널 지붕 (뾰족 모서리)</ClassicRPG_Lapboard_Corner.label>
+  <ClassicRPG_Lapboard_Corner.description>폭이 넓은 널빤지를 길게 겹쳐 이었습니다. 맞닿은 지붕에 따라 뾰족한 꼭짓점과 안쪽 모서리가 생깁니다. 이미 지붕이 있는 칸에 놓습니다.</ClassicRPG_Lapboard_Corner.description>
+  <ClassicRPG_Diamond_DiagonalNW.label>마름모 돌기와 지붕 (왼쪽 경사)</ClassicRPG_Diamond_DiagonalNW.label>
+  <ClassicRPG_Diamond_DiagonalNW.description>모서리를 깎은 돌기와가 마름모꼴로 맞물립니다. 오른쪽으로 한 열씩 옮길 때마다 한 칸 위로 올려 지으세요. 이미 지붕이 있는 칸에 놓습니다.</ClassicRPG_Diamond_DiagonalNW.description>
+  <ClassicRPG_Diamond_Flat.label>마름모 돌기와 지붕 (평면)</ClassicRPG_Diamond_Flat.label>
+  <ClassicRPG_Diamond_Flat.description>모서리를 깎은 돌기와가 마름모꼴로 맞물립니다. 두 경사면 사이를 채우거나 넓은 지붕을 만들 때 씁니다. 이미 지붕이 있는 칸에 놓습니다.</ClassicRPG_Diamond_Flat.description>
+  <ClassicRPG_Diamond_DiagonalNE.label>마름모 돌기와 지붕 (오른쪽 경사)</ClassicRPG_Diamond_DiagonalNE.label>
+  <ClassicRPG_Diamond_DiagonalNE.description>모서리를 깎은 돌기와가 마름모꼴로 맞물립니다. 오른쪽으로 한 열씩 옮길 때마다 한 칸 아래로 내려 지으세요. 이미 지붕이 있는 칸에 놓습니다.</ClassicRPG_Diamond_DiagonalNE.description>
+  <ClassicRPG_Diamond_Corner.label>마름모 돌기와 지붕 (뾰족 모서리)</ClassicRPG_Diamond_Corner.label>
+  <ClassicRPG_Diamond_Corner.description>모서리를 깎은 돌기와가 마름모꼴로 맞물립니다. 맞닿은 지붕에 따라 뾰족한 꼭짓점과 안쪽 모서리가 생깁니다. 이미 지붕이 있는 칸에 놓습니다.</ClassicRPG_Diamond_Corner.description>
+  <ClassicRPG_Ridge.label>띠장 용마루</ClassicRPG_Ridge.label>
+  <ClassicRPG_Ridge.description>이미 지붕이 있는 칸에 놓습니다. 양쪽 경사면 사이에 세로로 이어 지어 꼭대기를 마감합니다.</ClassicRPG_Ridge.description>
+</LanguageData>

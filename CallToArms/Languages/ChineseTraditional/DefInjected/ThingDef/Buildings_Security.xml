@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EmergencyAlarm.label>緊急警報器</EmergencyAlarm.label>
+  <EmergencyAlarm.description>牆掛式警報器，可將居民召集到半徑8格內的指定地點。</EmergencyAlarm.description>
+  <Mini_Town_Bell.label>小型警鐘</Mini_Town_Bell.label>
+  <Mini_Town_Bell.description>可將居民召集到半徑12格內的小鐘。</Mini_Town_Bell.description>
+  <Medium_Town_Bell.label>中型警鐘</Medium_Town_Bell.label>
+  <Medium_Town_Bell.description>可將居民召集到半徑25格內的中型鐘。</Medium_Town_Bell.description>
+</LanguageData>

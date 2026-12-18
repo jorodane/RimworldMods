@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RusticLoaf.label>木板面包</TB_FoodProps_RusticLoaf.label>
+  <TB_FoodProps_RusticLoaf.description>木板上的乡村面包，可整条或切片。</TB_FoodProps_RusticLoaf.description>
+  <TB_FoodProps_CheeseWheel.label>切块奶酪</TB_FoodProps_CheeseWheel.label>
+  <TB_FoodProps_CheeseWheel.description>切成大小不一扇形块的圆奶酪。</TB_FoodProps_CheeseWheel.description>
+  <TB_FoodProps_Porridge.label>一碗粥</TB_FoodProps_Porridge.label>
+  <TB_FoodProps_Porridge.description>一碗浓稠的谷物粥。旋转选择配料或快吃完的样子。</TB_FoodProps_Porridge.description>
+  <TB_FoodProps_HandPie.label>金黄小馅饼</TB_FoodProps_HandPie.label>
+  <TB_FoodProps_HandPie.description>木盘上的金黄馅饼，可整个或切开。</TB_FoodProps_HandPie.description>
+  <TB_FoodProps_HoneyPot.label>蜂蜜罐</TB_FoodProps_HoneyPot.label>
+  <TB_FoodProps_HoneyPot.description>黄色的小蜂蜜罐。</TB_FoodProps_HoneyPot.description>
+  <TB_FoodProps_ApplePlate.label>苹果盘</TB_FoodProps_ApplePlate.label>
+  <TB_FoodProps_ApplePlate.description>一盘完整或切片的苹果。</TB_FoodProps_ApplePlate.description>
+  <TB_FoodProps_BerryTart.label>浆果挞</TB_FoodProps_BerryTart.label>
+  <TB_FoodProps_BerryTart.description>金黄的果挞。旋转可选混合浆果、草莓、蓝莓或少一块的果挞。</TB_FoodProps_BerryTart.description>
+  <TB_FoodProps_ButterDish.label>黄油碟</TB_FoodProps_ButterDish.label>
+  <TB_FoodProps_ButterDish.description>盛放黄油的小碟子。</TB_FoodProps_ButterDish.description>
+  <TB_FoodProps_RoastVegetables.label>烤蔬菜拼盘</TB_FoodProps_RoastVegetables.label>
+  <TB_FoodProps_RoastVegetables.description>浅色陶盘上盛着烤胡萝卜和其他根菜。</TB_FoodProps_RoastVegetables.description>
+  <TB_FoodProps_GarlicBraid.label>蒜辫</TB_FoodProps_GarlicBraid.label>
+  <TB_FoodProps_GarlicBraid.description>厨房挂钩上晾晒的大蒜。旋转使正面朝向室内，将固定件对齐墙边。</TB_FoodProps_GarlicBraid.description>
+  <TB_FoodProps_GarlicBraidPair.label>两头蒜</TB_FoodProps_GarlicBraidPair.label>
+  <TB_FoodProps_GarlicBraidPair.description>厨房挂钩上晾晒的大蒜。旋转使正面朝向室内，将固定件对齐墙边。</TB_FoodProps_GarlicBraidPair.description>
+  <TB_FoodProps_GarlicBraidFour.label>大蒜辫</TB_FoodProps_GarlicBraidFour.label>
+  <TB_FoodProps_GarlicBraidFour.description>厨房挂钩上晾晒的大蒜。旋转使正面朝向室内，将固定件对齐墙边。</TB_FoodProps_GarlicBraidFour.description>
+  <TB_FoodProps_GarlicBraidLeaves.label>带叶蒜辫</TB_FoodProps_GarlicBraidLeaves.label>
+  <TB_FoodProps_GarlicBraidLeaves.description>厨房挂钩上晾晒的大蒜。旋转使正面朝向室内，将固定件对齐墙边。</TB_FoodProps_GarlicBraidLeaves.description>
+  <TB_FoodProps_CuredSausages.label>两圈香肠</TB_FoodProps_CuredSausages.label>
+  <TB_FoodProps_CuredSausages.description>挂在厨房木杆上的腌制香肠。旋转使正面朝向室内，将固定件对齐墙边。</TB_FoodProps_CuredSausages.description>
+  <TB_FoodProps_CuredSausagesSingle.label>一圈香肠</TB_FoodProps_CuredSausagesSingle.label>
+  <TB_FoodProps_CuredSausagesSingle.description>挂在厨房木杆上的腌制香肠。旋转使正面朝向室内，将固定件对齐墙边。</TB_FoodProps_CuredSausagesSingle.description>
+  <TB_FoodProps_CuredSausagesThree.label>三圈香肠</TB_FoodProps_CuredSausagesThree.label>
+  <TB_FoodProps_CuredSausagesThree.description>挂在厨房木杆上的腌制香肠。旋转使正面朝向室内，将固定件对齐墙边。</TB_FoodProps_CuredSausagesThree.description>
+  <TB_FoodProps_CuredSausagesMixed.label>什锦香肠</TB_FoodProps_CuredSausagesMixed.label>
+  <TB_FoodProps_CuredSausagesMixed.description>挂在厨房木杆上的腌制香肠。旋转使正面朝向室内，将固定件对齐墙边。</TB_FoodProps_CuredSausagesMixed.description>
+  <TB_FoodProps_VegetableBasket.label>萝卜篮</TB_FoodProps_VegetableBasket.label>
+  <TB_FoodProps_VegetableBasket.description>装着萝卜的浅藤篮，大小适合放在厨房架子上。</TB_FoodProps_VegetableBasket.description>
+  <TB_FoodProps_OliveDish.label>橄榄碟</TB_FoodProps_OliveDish.label>
+  <TB_FoodProps_OliveDish.description>盛着黑橄榄或青橄榄的小碟。</TB_FoodProps_OliveDish.description>
+</LanguageData>

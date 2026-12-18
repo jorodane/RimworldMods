@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="TinyBase_Desc" Name="TB_FoodProps_DrinkCartonBase" Abstract="true">
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.289032,0.289032)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.138054</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Milk>2</Milk>
+    </costList>
+    <statBases>
+      <WorkToBuild>99</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.51</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_DrinkCartonBase">
+    <defName>TB_FoodProps_DrinkCarton</defName>
+    <label>milk carton with cap</label>
+    <description>A milk carton with a screw cap fitted to the sloping panel.</description>
+    <uiOrder>432</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/DrinkCarton</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_DrinkCartonBase">
+    <defName>TB_FoodProps_DrinkCartonSealed</defName>
+    <label>sealed milk carton</label>
+    <description>A blue milk carton with the top seam still sealed.</description>
+    <uiOrder>433</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/DrinkCartonSealed</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_DrinkCartonBase">
+    <defName>TB_FoodProps_DrinkCartonStraw</defName>
+    <label>milk carton with straw</label>
+    <description>A blue milk carton with a striped straw tucked into its open spout.</description>
+    <uiOrder>434</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/DrinkCartonStraw</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_DrinkCartonBase">
+    <defName>TB_FoodProps_DrinkCartonOpen</defName>
+    <label>open milk carton</label>
+    <description>A blue milk carton with one folded end pulled out for pouring.</description>
+    <uiOrder>435</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/DrinkCartonOpen</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc" Name="TB_FoodProps_DriedFruitPouchBase" Abstract="true">
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.208291,0.208291)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.354526</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawBerries>2</RawBerries>
+      <Cloth>1</Cloth>
+    </costList>
+    <statBases>
+      <WorkToBuild>101</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.54</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_DriedFruitPouchBase">
+    <defName>TB_FoodProps_DriedFruitPouch</defName>
+    <label>dried apricot pouch</label>
+    <description>A sealed pouch of dried fruit, laid flat with the contents visible.</description>
+    <uiOrder>436</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/DriedFruitPouch</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_DriedFruitPouchBase">
+    <defName>TB_FoodProps_DriedFruitPouchBerries</defName>
+    <label>dried berry pouch</label>
+    <description>A sealed pouch of dried fruit, laid flat with the contents visible.</description>
+    <uiOrder>437</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/DriedFruitPouchBerries</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_DriedFruitPouchBase">
+    <defName>TB_FoodProps_DriedFruitPouchPineapple</defName>
+    <label>dried pineapple pouch</label>
+    <description>A sealed pouch of dried fruit, laid flat with the contents visible.</description>
+    <uiOrder>438</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/DriedFruitPouchPineapple</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_DriedFruitPouchBase">
+    <defName>TB_FoodProps_DriedFruitPouchKiwi</defName>
+    <label>dried kiwi pouch</label>
+    <description>A sealed pouch of dried fruit, laid flat with the contents visible.</description>
+    <uiOrder>439</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/DriedFruitPouchKiwi</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc" Name="TB_FoodProps_ProteinBarsBase" Abstract="true">
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.177321,0.177321)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>5.115013</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <RawRice>2</RawRice>
+    </costList>
+    <statBases>
+      <WorkToBuild>103</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.55</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_ProteinBarsBase">
+    <defName>TB_FoodProps_ProteinBars</defName>
+    <label>pair of protein bars</label>
+    <description>A quick snack for a long shift, laid out on the counter.</description>
+    <uiOrder>440</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/ProteinBars</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_ProteinBarsBase">
+    <defName>TB_FoodProps_ProteinBarsSingle</defName>
+    <label>single protein bar</label>
+    <description>A quick snack for a long shift, laid out on the counter.</description>
+    <uiOrder>441</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/ProteinBarsSingle</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_ProteinBarsBase">
+    <defName>TB_FoodProps_ProteinBarsStack</defName>
+    <label>stack of protein bars</label>
+    <description>A quick snack for a long shift, laid out on the counter.</description>
+    <uiOrder>442</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/ProteinBarsStack</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_ProteinBarsBase">
+    <defName>TB_FoodProps_ProteinBarsOpen</defName>
+    <label>unwrapped protein bar</label>
+    <description>A quick snack for a long shift, laid out on the counter.</description>
+    <uiOrder>443</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Colony/ProteinBarsOpen</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc" Name="TB_FoodProps_SmokedFishBase" Abstract="true">
+    <designationCategory>TB_FoodDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.359339,0.359339)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.524106</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <MealSimple>1</MealSimple>
+      <WoodLog>1</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>120</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.75</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_SmokedFishBase">
+    <defName>TB_FoodProps_SmokedFish</defName>
+    <label>pair of smoked fish</label>
+    <description>Smoked fish laid out on a sheet of paper. Rotate the paper to align it with the table.</description>
+    <uiOrder>444</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/SmokedFish</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_SmokedFishBase">
+    <defName>TB_FoodProps_SmokedFishSingle</defName>
+    <label>single smoked fish</label>
+    <description>Smoked fish laid out on a sheet of paper. Rotate the paper to align it with the table.</description>
+    <uiOrder>445</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/SmokedFishSingle</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_SmokedFishBase">
+    <defName>TB_FoodProps_SmokedFishThree</defName>
+    <label>three smoked fish</label>
+    <description>Smoked fish laid out on a sheet of paper. Rotate the paper to align it with the table.</description>
+    <uiOrder>446</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/SmokedFishThree</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_FoodProps_SmokedFishBase">
+    <defName>TB_FoodProps_SmokedFishOpposed</defName>
+    <label>head-to-tail smoked fish</label>
+    <description>Smoked fish laid out on a sheet of paper. Rotate the paper to align it with the table.</description>
+    <uiOrder>447</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_FoodProps/Hearth/SmokedFishOpposed</texPath>
+    </graphicData>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FilledDoor.label>глухая дверь</FilledDoor.label>
+	<FilledAutodoor.label>глухая автодверь</FilledAutodoor.label>
+	<RevolvingDoor.label>вращающаяся дверь</RevolvingDoor.label>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HalfHeightWall.label>низкая стена</HalfHeightWall.label>
+  <HalfHeightWall.description>Преграждает путь и держит крышу. Сверху помещается один предмет.</HalfHeightWall.description>
+  <HalfWoodWall.label>стена с отделкой из дерева</HalfWoodWall.label>
+  <HalfWoodWall.description>Стена с деревянной отделкой. Преграждает путь и держит крышу.</HalfWoodWall.description>
+  <GlassWall.label>стеклянная стена</GlassWall.label>
+  <GlassWall.description>Стена с полосой стекла посередине. Преграждает путь и держит крышу.</GlassWall.description>
+  <GlassWallOutside.label>наружная стеклянная стена</GlassWallOutside.label>
+  <GlassWallOutside.description>Для внешнего края широких стеклянных стен.</GlassWallOutside.description>
+  <FenceLight.label>забор с подсветкой</FenceLight.label>
+  <FenceLight.description>Освещённая ограда загона. Некоторые животные могут её пересечь. Хищники не охотятся через забор, но могут забрести внутрь.</FenceLight.description>
+  <FenceAutoLightGate.label>автокалитка с подсветкой</FenceAutoLightGate.label>
+  <FenceAutoLightGate.description>Сдерживает часть животных, а дрессировщики могут проводить их через калитку. С питанием светит и не замедляет людей.</FenceAutoLightGate.description>
+  <GlassDoor.label>стеклянная дверь</GlassDoor.label>
+  <GlassDoor.description>Разделяет комнаты. Открывается вручную и замедляет движение в зависимости от материала.</GlassDoor.description>
+  <GlassAutodoor.label>стеклянная автодверь</GlassAutodoor.label>
+  <GlassAutodoor.description>Разделяет комнаты. При наличии питания открывается автоматически и не замедляет движение.</GlassAutodoor.description>
+</LanguageData>

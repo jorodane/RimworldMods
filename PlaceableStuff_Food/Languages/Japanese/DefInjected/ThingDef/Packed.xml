@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_DrinkCarton.label>キャップ付き牛乳パック</TB_FoodProps_DrinkCarton.label>
+  <TB_FoodProps_DrinkCarton.description>斜面にねじ込み式キャップが付いた牛乳パック。</TB_FoodProps_DrinkCarton.description>
+  <TB_FoodProps_DrinkCartonSealed.label>未開封の牛乳パック</TB_FoodProps_DrinkCartonSealed.label>
+  <TB_FoodProps_DrinkCartonSealed.description>上部の継ぎ目が閉じたままの青い牛乳パック。</TB_FoodProps_DrinkCartonSealed.description>
+  <TB_FoodProps_DrinkCartonStraw.label>ストロー付き牛乳パック</TB_FoodProps_DrinkCartonStraw.label>
+  <TB_FoodProps_DrinkCartonStraw.description>青い牛乳パックの開いた注ぎ口に縞模様のストローを差しました。</TB_FoodProps_DrinkCartonStraw.description>
+  <TB_FoodProps_DrinkCartonOpen.label>開封した牛乳パック</TB_FoodProps_DrinkCartonOpen.label>
+  <TB_FoodProps_DrinkCartonOpen.description>青い牛乳パックの片側の折り目を外に引き出し、注ぎ口を開いたもの。</TB_FoodProps_DrinkCartonOpen.description>
+  <TB_FoodProps_DriedFruitPouch.label>干しアンズの袋</TB_FoodProps_DriedFruitPouch.label>
+  <TB_FoodProps_DriedFruitPouch.description>平らに置いた、中身の見える密封ドライフルーツ袋。</TB_FoodProps_DriedFruitPouch.description>
+  <TB_FoodProps_DriedFruitPouchBerries.label>干しベリーの袋</TB_FoodProps_DriedFruitPouchBerries.label>
+  <TB_FoodProps_DriedFruitPouchBerries.description>平らに置いた、中身の見える密封ドライフルーツ袋。</TB_FoodProps_DriedFruitPouchBerries.description>
+  <TB_FoodProps_DriedFruitPouchPineapple.label>干しパインの袋</TB_FoodProps_DriedFruitPouchPineapple.label>
+  <TB_FoodProps_DriedFruitPouchPineapple.description>平らに置いた、中身の見える密封ドライフルーツ袋。</TB_FoodProps_DriedFruitPouchPineapple.description>
+  <TB_FoodProps_DriedFruitPouchKiwi.label>干しキウイの袋</TB_FoodProps_DriedFruitPouchKiwi.label>
+  <TB_FoodProps_DriedFruitPouchKiwi.description>平らに置いた、中身の見える密封ドライフルーツ袋。</TB_FoodProps_DriedFruitPouchKiwi.description>
+  <TB_FoodProps_ProteinBars.label>プロテインバー2本</TB_FoodProps_ProteinBars.label>
+  <TB_FoodProps_ProteinBars.description>長い勤務の合間に手軽に食べられる、カウンターの上のおやつ。</TB_FoodProps_ProteinBars.description>
+  <TB_FoodProps_ProteinBarsSingle.label>プロテインバー1本</TB_FoodProps_ProteinBarsSingle.label>
+  <TB_FoodProps_ProteinBarsSingle.description>長い勤務の合間に手軽に食べられる、カウンターの上のおやつ。</TB_FoodProps_ProteinBarsSingle.description>
+  <TB_FoodProps_ProteinBarsStack.label>積んだプロテインバー</TB_FoodProps_ProteinBarsStack.label>
+  <TB_FoodProps_ProteinBarsStack.description>長い勤務の合間に手軽に食べられる、カウンターの上のおやつ。</TB_FoodProps_ProteinBarsStack.description>
+  <TB_FoodProps_ProteinBarsOpen.label>開封したプロテインバー</TB_FoodProps_ProteinBarsOpen.label>
+  <TB_FoodProps_ProteinBarsOpen.description>長い勤務の合間に手軽に食べられる、カウンターの上のおやつ。</TB_FoodProps_ProteinBarsOpen.description>
+  <TB_FoodProps_SmokedFish.label>燻製魚2尾</TB_FoodProps_SmokedFish.label>
+  <TB_FoodProps_SmokedFish.description>紙の上に並べた魚の燻製。回転で紙をテーブルに合わせます。</TB_FoodProps_SmokedFish.description>
+  <TB_FoodProps_SmokedFishSingle.label>燻製魚1尾</TB_FoodProps_SmokedFishSingle.label>
+  <TB_FoodProps_SmokedFishSingle.description>紙の上に並べた魚の燻製。回転で紙をテーブルに合わせます。</TB_FoodProps_SmokedFishSingle.description>
+  <TB_FoodProps_SmokedFishThree.label>燻製魚3尾</TB_FoodProps_SmokedFishThree.label>
+  <TB_FoodProps_SmokedFishThree.description>紙の上に並べた魚の燻製。回転で紙をテーブルに合わせます。</TB_FoodProps_SmokedFishThree.description>
+  <TB_FoodProps_SmokedFishOpposed.label>互い違いの燻製魚</TB_FoodProps_SmokedFishOpposed.label>
+  <TB_FoodProps_SmokedFishOpposed.description>紙の上に並べた魚の燻製。回転で紙をテーブルに合わせます。</TB_FoodProps_SmokedFishOpposed.description>
+</LanguageData>

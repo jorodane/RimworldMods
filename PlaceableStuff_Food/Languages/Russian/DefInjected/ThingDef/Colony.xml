@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RationTin.label>банка пайка</TB_FoodProps_RationTin.label>
+  <TB_FoodProps_RationTin.description>Запасной паёк в банке. Поверните, чтобы открыть.</TB_FoodProps_RationTin.description>
+  <TB_FoodProps_NoodleBowl.label>миска лапши</TB_FoodProps_NoodleBowl.label>
+  <TB_FoodProps_NoodleBowl.description>Лапша с добавками на выбор.</TB_FoodProps_NoodleBowl.description>
+  <TB_FoodProps_OpenSoupCan.label>открытая банка супа</TB_FoodProps_OpenSoupCan.label>
+  <TB_FoodProps_OpenSoupCan.description>Открытая банка томатного супа.</TB_FoodProps_OpenSoupCan.description>
+  <TB_FoodProps_SaladTray.label>лоток с салатом</TB_FoodProps_SaladTray.label>
+  <TB_FoodProps_SaladTray.description>Зелень с гидропонной фермы колонии в прозрачном лотке.</TB_FoodProps_SaladTray.description>
+  <TB_FoodProps_MealBox.label>открытый ланч-бокс</TB_FoodProps_MealBox.label>
+  <TB_FoodProps_MealBox.description>Коробка с несколькими гарнирами в отдельных секциях.</TB_FoodProps_MealBox.description>
+  <TB_FoodProps_JuiceBottle.label>бутылка сока</TB_FoodProps_JuiceBottle.label>
+  <TB_FoodProps_JuiceBottle.description>Круглая бутылка сока. Поворот меняет вкус или остаток.</TB_FoodProps_JuiceBottle.description>
+  <TB_FoodProps_PartyCupcake.label>праздничный кекс</TB_FoodProps_PartyCupcake.label>
+  <TB_FoodProps_PartyCupcake.description>Кекс с завитком глазури в тёмной бумажной форме.</TB_FoodProps_PartyCupcake.description>
+  <TB_FoodProps_TableWaterCarafe.label>графин для воды</TB_FoodProps_TableWaterCarafe.label>
+  <TB_FoodProps_TableWaterCarafe.description>Небольшой графин питьевой воды с синей пробкой.</TB_FoodProps_TableWaterCarafe.description>
+  <TB_FoodProps_PotatoSack.label>мешок картофеля</TB_FoodProps_PotatoSack.label>
+  <TB_FoodProps_PotatoSack.description>Мешочек картофеля для кладовой.</TB_FoodProps_PotatoSack.description>
+  <TB_FoodProps_PickledBerries.label>маринованные ягоды</TB_FoodProps_PickledBerries.label>
+  <TB_FoodProps_PickledBerries.description>Банка консервированных ягод с металлической крышкой.</TB_FoodProps_PickledBerries.description>
+  <TB_FoodProps_PopcornBowl.label>миска попкорна</TB_FoodProps_PopcornBowl.label>
+  <TB_FoodProps_PopcornBowl.description>Попкорн для киносеанса. Поворот меняет порцию.</TB_FoodProps_PopcornBowl.description>
+  <TB_FoodProps_ToastBites.label>поднос с гренками</TB_FoodProps_ToastBites.label>
+  <TB_FoodProps_ToastBites.description>Кусочки тоста на подносе. Поворот меняет порцию.</TB_FoodProps_ToastBites.description>
+  <TB_FoodProps_HerbalTea.label>чашка травяного чая</TB_FoodProps_HerbalTea.label>
+  <TB_FoodProps_HerbalTea.description>Чашка с блюдцем. Поверните, чтобы выбрать украшение или пустую чашку.</TB_FoodProps_HerbalTea.description>
+</LanguageData>

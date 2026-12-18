@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EmergencyAlarm.label>非常警報器</EmergencyAlarm.label>
+  <EmergencyAlarm.description>壁掛け式の警報器。半径8マス以内の指定地点に入植者を招集できます。</EmergencyAlarm.description>
+  <Mini_Town_Bell.label>小さな警鐘</Mini_Town_Bell.label>
+  <Mini_Town_Bell.description>半径12マス以内の地点に入植者を招集する小さな鐘。</Mini_Town_Bell.description>
+  <Medium_Town_Bell.label>中型の警鐘</Medium_Town_Bell.label>
+  <Medium_Town_Bell.description>半径25マス以内の地点に入植者を招集する中型の鐘。</Medium_Town_Bell.description>
+</LanguageData>

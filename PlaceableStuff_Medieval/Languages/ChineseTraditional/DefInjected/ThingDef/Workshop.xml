@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_SewingBasket.label>針線籃</TB_MedievalProps_SewingBasket.label>
+  <TB_MedievalProps_SewingBasket.description>存放線和針織用品的淺籃，方便隨手取用。</TB_MedievalProps_SewingBasket.description>
+  <TB_MedievalProps_ThreadBobbin.label>線軸</TB_MedievalProps_ThreadBobbin.label>
+  <TB_MedievalProps_ThreadBobbin.description>縫紉線軸。旋轉選擇線的顏色和餘量。</TB_MedievalProps_ThreadBobbin.description>
+  <TB_MedievalProps_TailorShears.label>裁縫剪</TB_MedievalProps_TailorShears.label>
+  <TB_MedievalProps_TailorShears.description>厚重的鐵剪刀，指環寬大，戴手套也能握住。</TB_MedievalProps_TailorShears.description>
+  <TB_MedievalProps_ShoeLast.label>鞋楦</TB_MedievalProps_ShoeLast.label>
+  <TB_MedievalProps_ShoeLast.description>製鞋用的腳形模具。</TB_MedievalProps_ShoeLast.description>
+  <TB_MedievalProps_ApprenticeSlate.label>計數石板</TB_MedievalProps_ApprenticeSlate.label>
+  <TB_MedievalProps_ApprenticeSlate.description>帶淺框和粉筆畫的小石板。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_MedievalProps_ApprenticeSlate.description>
+  <TB_MedievalProps_ApprenticeSlateBread.label>麵包店石板</TB_MedievalProps_ApprenticeSlateBread.label>
+  <TB_MedievalProps_ApprenticeSlateBread.description>帶淺框和粉筆畫的小石板。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_MedievalProps_ApprenticeSlateBread.description>
+  <TB_MedievalProps_ApprenticeSlateFlower.label>花卉石板</TB_MedievalProps_ApprenticeSlateFlower.label>
+  <TB_MedievalProps_ApprenticeSlateFlower.description>帶淺框和粉筆畫的小石板。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_MedievalProps_ApprenticeSlateFlower.description>
+  <TB_MedievalProps_ApprenticeSlateSun.label>日出石板</TB_MedievalProps_ApprenticeSlateSun.label>
+  <TB_MedievalProps_ApprenticeSlateSun.description>帶淺框和粉筆畫的小石板。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_MedievalProps_ApprenticeSlateSun.description>
+  <TB_MedievalProps_TiedParchment.label>成捆羊皮紙</TB_MedievalProps_TiedParchment.label>
+  <TB_MedievalProps_TiedParchment.description>用細繩扎好的一疊折頁。</TB_MedievalProps_TiedParchment.description>
+  <TB_MedievalProps_Inkwell.label>羽毛筆和墨水瓶</TB_MedievalProps_Inkwell.label>
+  <TB_MedievalProps_Inkwell.description>墨水瓶裡插著隨時可書寫的羽毛筆。</TB_MedievalProps_Inkwell.description>
+  <TB_MedievalProps_Mortar.label>石臼和杵</TB_MedievalProps_Mortar.label>
+  <TB_MedievalProps_Mortar.description>研磨香料和草藥的淺石臼。</TB_MedievalProps_Mortar.description>
+  <TB_MedievalProps_SeedJar.label>種子罐</TB_MedievalProps_SeedJar.label>
+  <TB_MedievalProps_SeedJar.description>儲存種子的釉陶罐。</TB_MedievalProps_SeedJar.description>
+  <TB_MedievalProps_CooperMallet.label>箍桶木槌</TB_MedievalProps_CooperMallet.label>
+  <TB_MedievalProps_CooperMallet.description>用來敲緊桶板和桶箍的木槌。</TB_MedievalProps_CooperMallet.description>
+  <TB_MedievalProps_ToyBlocks.label>積木</TB_MedievalProps_ToyBlocks.label>
+  <TB_MedievalProps_ToyBlocks.description>可拼出小塔和門樓的一套積木。</TB_MedievalProps_ToyBlocks.description>
+  <TB_MedievalProps_MerchantScales.label>商人天平</TB_MedievalProps_MerchantScales.label>
+  <TB_MedievalProps_MerchantScales.description>桌上天平。旋轉改變秤盤上的物品。</TB_MedievalProps_MerchantScales.description>
+  <TB_MedievalProps_CopperKettle.label>水壺</TB_MedievalProps_CopperKettle.label>
+  <TB_MedievalProps_CopperKettle.description>帶弧形提手的矮水壺。</TB_MedievalProps_CopperKettle.description>
+  <TB_MedievalProps_WorkshopHooks.label>刷子和鉗子掛架</TB_MedievalProps_WorkshopHooks.label>
+  <TB_MedievalProps_WorkshopHooks.description>掛放工坊工具的壁架。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_MedievalProps_WorkshopHooks.description>
+  <TB_MedievalProps_WorkshopHooksMallet.label>木槌和鉗子掛架</TB_MedievalProps_WorkshopHooksMallet.label>
+  <TB_MedievalProps_WorkshopHooksMallet.description>掛放工坊工具的壁架。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_MedievalProps_WorkshopHooksMallet.description>
+  <TB_MedievalProps_WorkshopHooksSaw.label>刷子和鋸子掛架</TB_MedievalProps_WorkshopHooksSaw.label>
+  <TB_MedievalProps_WorkshopHooksSaw.description>掛放工坊工具的壁架。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_MedievalProps_WorkshopHooksSaw.description>
+  <TB_MedievalProps_WorkshopHooksKeys.label>鑰匙掛架</TB_MedievalProps_WorkshopHooksKeys.label>
+  <TB_MedievalProps_WorkshopHooksKeys.description>掛放工坊工具的壁架。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_MedievalProps_WorkshopHooksKeys.description>
+</LanguageData>

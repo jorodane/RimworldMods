@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignationCategoryDef>
+    <defName>TB_FoodDecor</defName>
+    <label>food decor</label>
+    <order>553</order>
+    <specialDesignatorClasses>
+      <li>TinyBuilder.Designator_DeconstructNearestTiny</li>
+      <li>TinyBuilder.Designator_SelectNearestTiny</li>
+    </specialDesignatorClasses>
+  </DesignationCategoryDef>
+</Defs>

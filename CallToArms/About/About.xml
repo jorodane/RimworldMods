@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>CallToArms</name>
+  <author>BamMalTing</author>
+  <packageId>bammalting.calltoarms</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <incompatibleWith>
+    <li>bammalting.bamstructure</li>
+  </incompatibleWith>
+  <description>Draft colonists through emergency alarms and town bells.</description>
+</ModMetaData>

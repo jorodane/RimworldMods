@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="TinyBase_Asc" Abstract="true" Name="TB_ColonyProps_NoticeFrameWallBase">
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <altitudeLayer>ItemImportant</altitudeLayer>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <costList>
+      <WoodLog>1</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>138</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>0.96</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_NoticeFrameWallBase">
+    <defName>TB_ColonyProps_NoticeFrame</defName>
+    <label>pinned notes board</label>
+    <description>A metal notice board with safety markings. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>313</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/NoticeFrame</texPath>
+      <drawSize>(0.6249,0.6249)</drawSize>
+    </graphicData>
+    <uiIconScale>1.4525</uiIconScale>
+    <uiIconOffset>(0,-0.1604)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_NoticeFrameWallBase">
+    <defName>TB_ColonyProps_NoticeFrameMedical</defName>
+    <label>infirmary board</label>
+    <description>A metal notice board with safety markings. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>314</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/NoticeFrameMedical</texPath>
+      <drawSize>(0.6249,0.6249)</drawSize>
+    </graphicData>
+    <uiIconScale>1.4525</uiIconScale>
+    <uiIconOffset>(0,-0.1604)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_NoticeFrameWallBase">
+    <defName>TB_ColonyProps_NoticeFrameMemos</defName>
+    <label>sticky notes board</label>
+    <description>A metal notice board with safety markings. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>315</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/NoticeFrameMemos</texPath>
+      <drawSize>(0.6249,0.6249)</drawSize>
+    </graphicData>
+    <uiIconScale>1.4525</uiIconScale>
+    <uiIconOffset>(0,-0.1604)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_NoticeFrameWallBase">
+    <defName>TB_ColonyProps_NoticeFrameMap</defName>
+    <label>colony map board</label>
+    <description>A metal notice board with safety markings. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>316</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/NoticeFrameMap</texPath>
+      <drawSize>(0.6249,0.6249)</drawSize>
+    </graphicData>
+    <uiIconScale>1.4525</uiIconScale>
+    <uiIconOffset>(0,-0.1604)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc" Abstract="true" Name="TB_ColonyProps_ColonyPennantWallBase">
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <altitudeLayer>ItemImportant</altitudeLayer>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <statBases>
+      <WorkToBuild>148</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>1.08</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_ColonyPennantWallBase">
+    <defName>TB_ColonyProps_ColonyPennant</defName>
+    <label>two-tone pennant</label>
+    <description>A short cloth pennant clipped to a rail. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>317</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/ColonyPennant</texPath>
+      <drawSize>(0.6016,0.6016)</drawSize>
+    </graphicData>
+    <uiIconScale>1.5087</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_ColonyPennantWallBase">
+    <defName>TB_ColonyProps_ColonyPennantChevrons</defName>
+    <label>chevron pennant</label>
+    <description>A short cloth pennant clipped to a rail. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>318</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/ColonyPennantChevrons</texPath>
+      <drawSize>(0.6016,0.6016)</drawSize>
+    </graphicData>
+    <uiIconScale>1.5087</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_ColonyPennantWallBase">
+    <defName>TB_ColonyProps_ColonyPennantStar</defName>
+    <label>star pennant</label>
+    <description>A short cloth pennant clipped to a rail. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>319</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/ColonyPennantStar</texPath>
+      <drawSize>(0.6016,0.6016)</drawSize>
+    </graphicData>
+    <uiIconScale>1.5087</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_ColonyProps_ColonyPennantWallBase">
+    <defName>TB_ColonyProps_ColonyPennantBolt</defName>
+    <label>lightning pennant</label>
+    <description>A short cloth pennant clipped to a rail. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>320</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/ColonyPennantBolt</texPath>
+      <drawSize>(0.6016,0.6016)</drawSize>
+    </graphicData>
+    <uiIconScale>1.5087</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TinyLamp">
+    <defName>TB_ColonyProps_UtilitySconce</defName>
+    <label>utility wall light</label>
+    <description>A powered wall light with an adjustable diffuser color. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>321</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <altitudeLayer>ItemImportant</altitudeLayer>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/UtilitySconce</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.5004,0.5004)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.8138</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+    <costList Inherit="False" />
+    <statBases>
+      <WorkToBuild>126</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.83</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <comps Inherit="False">
+      <li Class="TinyBuilder.CompProperties_TinyThing">
+        <sortDescending>true</sortDescending>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>4</basePowerConsumption>
+        <powerUpgrades>
+          <li>
+            <researchProject>ColoredLights</researchProject>
+          </li>
+        </powerUpgrades>
+      </li>
+      <li Class="TinyBuilder.CompProperties_GlowerWithNotify">
+        <glowRadius>2.8</glowRadius>
+        <glowColor>(248,226,174,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+        <darklightToggle>true</darklightToggle>
+      </li>
+    </comps>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>4</costStuffCount>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_ColonyProps_BunkBlanket</defName>
+    <label>folded bunk blanket</label>
+    <description>A bunk blanket with blue trim. Rotate to change the fold or pattern.</description>
+    <uiOrder>322</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/BunkBlanket</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.663704,0.663704)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.366542</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>139</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>0.98</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>4</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_ColonyProps_RubberRunner</defName>
+    <label>small ribbed mat</label>
+    <description>A small ribbed mat with a painted corner stripe.</description>
+    <uiOrder>323</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <altitudeLayer>FloorCoverings</altitudeLayer>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/RubberRunner</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.905309,0.905309)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.00186</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Steel>1</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>156</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>1.17</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_ColonyProps_CupTray</defName>
+    <label>tray and enamel cup</label>
+    <description>A green cup left on a small meal tray.</description>
+    <uiOrder>324</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/CupTray</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.338542,0.338542)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.679087</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>109</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.63</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_ColonyProps_WorkGloves</defName>
+    <label>work gloves</label>
+    <description>A pair of protective gloves laid flat beside the tools.</description>
+    <uiOrder>325</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/WorkGloves</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.288323,0.288323)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.145803</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>110</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.65</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_ToyRover</defName>
+    <label>wind-up toy rover</label>
+    <description>A wind-up rover that runs on toy tracks.</description>
+    <uiOrder>326</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/ToyRover</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.192,0.192)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.724018</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>105</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.58</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_ColonyRadio</defName>
+    <label>tabletop radio</label>
+    <description>A squat receiver with an amber dial and an aerial.</description>
+    <uiOrder>327</uiOrder>
+    <designationCategory>TB_ColonyDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/ColonyRadio</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.302972,0.302972)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.993722</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>121</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.77</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+</Defs>

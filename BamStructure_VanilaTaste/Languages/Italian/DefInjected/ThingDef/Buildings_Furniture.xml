@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BamHammock.label>amaca</BamHammock.label>
+  <BamHammock.description>Un comodo telo sospeso su un telaio di legno per riposare.</BamHammock.description>
+  <WoodBed.label>letto di legno</WoodBed.label>
+  <WoodBed.description>Un telaio di legno con materasso e lenzuola confortevoli.</WoodBed.description>
+  <WoodDoubleBed.label>letto matrimoniale</WoodDoubleBed.label>
+  <WoodDoubleBed.description>Un semplice letto di legno per due persone.</WoodDoubleBed.description>
+  <GoldRoyalBed.label>letto regale</GoldRoyalBed.label>
+  <GoldRoyalBed.description>Un sontuoso letto a due posti con intarsi d'oro. Un'opera d'arte comoda e bella, degna della nobiltà.</GoldRoyalBed.description>
+  <BamSleepingBag.label>sacco a pelo</BamSleepingBag.label>
+  <BamSleepingBag.description>Un giaciglio di stoffa o pelle, spesso foderato di pelliccia. È meno comodo di un letto, ma leggero e arrotolabile. Migliora il sonno in carovana.</BamSleepingBag.description>
+  <SchoolChair.label>sedia scolastica</SchoolChair.label>
+  <SchoolChair.description>Una sedia gradevole ma scomoda, adatta a tavoli e banchi da lavoro.</SchoolChair.description>
+  <RoundStool.label>sgabello rotondo</RoundStool.label>
+  <RoundStool.description>Un semplice sedile rotondo per tavoli e banchi da lavoro. Poco comodo.</RoundStool.description>
+  <LinkedTable.label>tavolo modulare</LinkedTable.label>
+  <LinkedTable.description>Si unisce ai tavoli adiacenti. Con delle sedie, i coloni possono mangiare qui.</LinkedTable.description>
+  <LinkedCoveredTable.label>tavolo modulare con tovaglia</LinkedCoveredTable.label>
+  <LinkedCoveredTable.description>Si unisce ai tavoli adiacenti. Con delle sedie, i coloni possono mangiare qui.</LinkedCoveredTable.description>
+  <LinkedPlantPotRound.label>fioriera modulare tonda</LinkedPlantPotRound.label>
+  <LinkedPlantPotRound.description>Si unisce alle fioriere vicine. I fiori migliorano l'umore di chi passa.</LinkedPlantPotRound.description>
+  <LinkedPlantPotSquare.label>fioriera modulare quadrata</LinkedPlantPotSquare.label>
+  <LinkedPlantPotSquare.description>Si unisce alle fioriere vicine. I fiori migliorano l'umore di chi passa.</LinkedPlantPotSquare.description>
+  <ElectricFan.label>ventilatore elettrico</ElectricFan.label>
+  <ElectricFan.description>Usa elettricità per ventilare una piccola zona.</ElectricFan.description>
+  <SimpleStreetLamp.label>lampione semplice</SimpleStreetLamp.label>
+  <SimpleStreetLamp.description>Una luce tenue adatta agli spazi aperti.</SimpleStreetLamp.description>
+  <Window.label>finestra</Window.label>
+  <Window.description>Una finestra da montare sulla parete.</Window.description>
+</LanguageData>

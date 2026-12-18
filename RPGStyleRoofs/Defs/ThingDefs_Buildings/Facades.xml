@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="Roof_WallSideBase">
+    <defName>ClassicRPG_TimberFascia</defName>
+    <label>clapboard facade</label>
+    <description>Horizontal boards and square end posts. Decorative siding for roofed cells. It does not support a roof.</description>
+    <uiOrder>1150</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/TimberFascia</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/TimberFascia/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/TimberFascia/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/TimberFascia/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/TimberFascia/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_WallSideBase">
+    <defName>ClassicRPG_HalfTimber</defName>
+    <label>timber-framed plaster</label>
+    <description>Pale plaster set between timber braces. Decorative siding for roofed cells. It does not support a roof.</description>
+    <uiOrder>1151</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Facades/HalfTimber</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Facades/HalfTimber/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Facades/HalfTimber/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Facades/HalfTimber/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Facades/HalfTimber/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_WallSideBase">
+    <defName>ClassicRPG_Fieldstone</defName>
+    <label>fieldstone facade</label>
+    <description>Broad irregular fieldstones with recessed mortar. Decorative siding for roofed cells. It does not support a roof.</description>
+    <uiOrder>1152</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Facades/Fieldstone</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Facades/Fieldstone/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Facades/Fieldstone/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Facades/Fieldstone/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Facades/Fieldstone/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_WallSideBase">
+    <defName>ClassicRPG_Brickwork</defName>
+    <label>brick facade</label>
+    <description>Small running-bond bricks with a dressed sill. Decorative siding for roofed cells. It does not support a roof.</description>
+    <uiOrder>1153</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Facades/Brickwork</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Facades/Brickwork/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Facades/Brickwork/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Facades/Brickwork/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Facades/Brickwork/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_WallSideBase">
+    <defName>ClassicRPG_BoardBatten</defName>
+    <label>board and batten facade</label>
+    <description>Vertical planks held together by studded rails. Decorative siding for roofed cells. It does not support a roof.</description>
+    <uiOrder>1154</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Facades/BoardBatten</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Facades/BoardBatten/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Facades/BoardBatten/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Facades/BoardBatten/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Facades/BoardBatten/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+</Defs>

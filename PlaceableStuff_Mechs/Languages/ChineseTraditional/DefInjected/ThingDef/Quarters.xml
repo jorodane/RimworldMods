@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_NoticeFrame.label>圖釘留言板</TB_ColonyProps_NoticeFrame.label>
+  <TB_ColonyProps_NoticeFrame.description>帶安全標識的金屬公告板。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_ColonyProps_NoticeFrame.description>
+  <TB_ColonyProps_NoticeFrameMedical.label>醫務室公告板</TB_ColonyProps_NoticeFrameMedical.label>
+  <TB_ColonyProps_NoticeFrameMedical.description>帶安全標識的金屬公告板。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_ColonyProps_NoticeFrameMedical.description>
+  <TB_ColonyProps_NoticeFrameMemos.label>便利貼留言板</TB_ColonyProps_NoticeFrameMemos.label>
+  <TB_ColonyProps_NoticeFrameMemos.description>帶安全標識的金屬公告板。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_ColonyProps_NoticeFrameMemos.description>
+  <TB_ColonyProps_NoticeFrameMap.label>殖民地地圖板</TB_ColonyProps_NoticeFrameMap.label>
+  <TB_ColonyProps_NoticeFrameMap.description>帶安全標識的金屬公告板。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_ColonyProps_NoticeFrameMap.description>
+  <TB_ColonyProps_ColonyPennant.label>雙色三角旗</TB_ColonyProps_ColonyPennant.label>
+  <TB_ColonyProps_ColonyPennant.description>夾在橫桿上的短布旗。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_ColonyProps_ColonyPennant.description>
+  <TB_ColonyProps_ColonyPennantChevrons.label>人字紋三角旗</TB_ColonyProps_ColonyPennantChevrons.label>
+  <TB_ColonyProps_ColonyPennantChevrons.description>夾在橫桿上的短布旗。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_ColonyProps_ColonyPennantChevrons.description>
+  <TB_ColonyProps_ColonyPennantStar.label>星紋三角旗</TB_ColonyProps_ColonyPennantStar.label>
+  <TB_ColonyProps_ColonyPennantStar.description>夾在橫桿上的短布旗。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_ColonyProps_ColonyPennantStar.description>
+  <TB_ColonyProps_ColonyPennantBolt.label>閃電三角旗</TB_ColonyProps_ColonyPennantBolt.label>
+  <TB_ColonyProps_ColonyPennantBolt.description>夾在橫桿上的短布旗。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_ColonyProps_ColonyPennantBolt.description>
+  <TB_ColonyProps_UtilitySconce.label>工作用壁燈</TB_ColonyProps_UtilitySconce.label>
+  <TB_ColonyProps_UtilitySconce.description>擴散罩光色可調的電壁燈。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_ColonyProps_UtilitySconce.description>
+  <TB_ColonyProps_BunkBlanket.label>折疊床毯</TB_ColonyProps_BunkBlanket.label>
+  <TB_ColonyProps_BunkBlanket.description>藍邊床毯。旋轉改變折法或圖案。</TB_ColonyProps_BunkBlanket.description>
+  <TB_ColonyProps_RubberRunner.label>小型條稜墊</TB_ColonyProps_RubberRunner.label>
+  <TB_ColonyProps_RubberRunner.description>角上塗有條紋的小型防滑墊。</TB_ColonyProps_RubberRunner.description>
+  <TB_ColonyProps_CupTray.label>托盤和搪瓷杯</TB_ColonyProps_CupTray.label>
+  <TB_ColonyProps_CupTray.description>小餐盤上放著一隻綠色杯子。</TB_ColonyProps_CupTray.description>
+  <TB_ColonyProps_WorkGloves.label>工作手套</TB_ColonyProps_WorkGloves.label>
+  <TB_ColonyProps_WorkGloves.description>平放在工具旁的一雙防護手套。</TB_ColonyProps_WorkGloves.description>
+  <TB_ColonyProps_ToyRover.label>發條探測車</TB_ColonyProps_ToyRover.label>
+  <TB_ColonyProps_ToyRover.description>用小履帶行走的發條玩具車。</TB_ColonyProps_ToyRover.description>
+  <TB_ColonyProps_ColonyRadio.label>台式收音機</TB_ColonyProps_ColonyRadio.label>
+  <TB_ColonyProps_ColonyRadio.description>矮小的接收機，配有琥珀色刻度盤和天線。</TB_ColonyProps_ColonyRadio.description>
+</LanguageData>

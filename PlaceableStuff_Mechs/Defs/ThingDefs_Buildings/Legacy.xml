@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--Previous save references. These definitions have no build designators.-->
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_WorkshopStool</defName>
+    <label>polymer workshop stool</label>
+    <description>A blue-topped stool with a chunky three-leg base.</description>
+    <rotatable>false</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/WorkshopStool</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.60,0.60)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.667</uiIconScale>
+    <costList>
+      <Steel>5</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>133</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>0.90</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_ColonyProps_SupplyTote</defName>
+    <label>locking supply tote</label>
+    <description>A seafoam-green tote with a yellow buckle and recessed grips.</description>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Quarters/SupplyTote</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.76,0.76)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconPath>TinyBuilder_RimWorldProps/Quarters/SupplyTote_south</uiIconPath>
+    <uiIconScale>1.316</uiIconScale>
+    <costList>
+      <Steel>5</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>153</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>1.14</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_ColonyProps_DrainCover</defName>
+    <label>workshop drain cover</label>
+    <description>A flat steel drain grille with recessed mounting screws.</description>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <altitudeLayer>FloorCoverings</altitudeLayer>
+    <graphicData>
+      <texPath>TinyBuilder_RimWorldProps/Workshop/DrainCover</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.80,0.80)</drawSize>
+      <drawRotated>true</drawRotated>
+    </graphicData>
+    <uiIconScale>1.250</uiIconScale>
+    <costList>
+      <Steel>4</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>159</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>1.20</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+  </ThingDef>
+</Defs>

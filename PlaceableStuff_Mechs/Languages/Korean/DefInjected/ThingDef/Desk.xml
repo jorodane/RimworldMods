@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_MemoPad.label>빈 메모지</TB_ColonyProps_MemoPad.label>
+  <TB_ColonyProps_MemoPad.description>철사로 제본한 작은 메모지. 책상 어느 쪽에서든 읽을 수 있게 돌려 놓을 수 있다.</TB_ColonyProps_MemoPad.description>
+  <TB_ColonyProps_MemoPadCheck.label>확인 표시 메모지</TB_ColonyProps_MemoPadCheck.label>
+  <TB_ColonyProps_MemoPadCheck.description>철사로 제본한 작은 메모지. 책상 어느 쪽에서든 읽을 수 있게 돌려 놓을 수 있다.</TB_ColonyProps_MemoPadCheck.description>
+  <TB_ColonyProps_MemoPadPencil.label>연필과 메모지</TB_ColonyProps_MemoPadPencil.label>
+  <TB_ColonyProps_MemoPadPencil.description>철사로 제본한 작은 메모지. 책상 어느 쪽에서든 읽을 수 있게 돌려 놓을 수 있다.</TB_ColonyProps_MemoPadPencil.description>
+  <TB_ColonyProps_MemoPadAlert.label>긴급 메모지</TB_ColonyProps_MemoPadAlert.label>
+  <TB_ColonyProps_MemoPadAlert.description>철사로 제본한 작은 메모지. 책상 어느 쪽에서든 읽을 수 있게 돌려 놓을 수 있다.</TB_ColonyProps_MemoPadAlert.description>
+  <TB_ColonyProps_MemoPadGears.label>정비 메모지</TB_ColonyProps_MemoPadGears.label>
+  <TB_ColonyProps_MemoPadGears.description>철사로 제본한 작은 메모지. 책상 어느 쪽에서든 읽을 수 있게 돌려 놓을 수 있다.</TB_ColonyProps_MemoPadGears.description>
+  <TB_ColonyProps_MagneticMat.label>빈 자석 매트</TB_ColonyProps_MagneticMat.label>
+  <TB_ColonyProps_MagneticMat.description>작은 부속이 작업대에서 굴러 떨어지지 않도록 네 칸으로 나눈 자석 매트.</TB_ColonyProps_MagneticMat.description>
+  <TB_ColonyProps_MagneticMatBolts.label>볼트 자석 매트</TB_ColonyProps_MagneticMatBolts.label>
+  <TB_ColonyProps_MagneticMatBolts.description>작은 부속이 작업대에서 굴러 떨어지지 않도록 네 칸으로 나눈 자석 매트.</TB_ColonyProps_MagneticMatBolts.description>
+  <TB_ColonyProps_MagneticMatWashers.label>너트와 와셔 매트</TB_ColonyProps_MagneticMatWashers.label>
+  <TB_ColonyProps_MagneticMatWashers.description>작은 부속이 작업대에서 굴러 떨어지지 않도록 네 칸으로 나눈 자석 매트.</TB_ColonyProps_MagneticMatWashers.description>
+  <TB_ColonyProps_MagneticMatScrews.label>나사 자석 매트</TB_ColonyProps_MagneticMatScrews.label>
+  <TB_ColonyProps_MagneticMatScrews.description>작은 부속이 작업대에서 굴러 떨어지지 않도록 네 칸으로 나눈 자석 매트.</TB_ColonyProps_MagneticMatScrews.description>
+  <TB_ColonyProps_TechManuals.label>정비 매뉴얼</TB_ColonyProps_TechManuals.label>
+  <TB_ColonyProps_TechManuals.description>표지에 톱니바퀴 표식이 있는 정비 안내서 두 권.</TB_ColonyProps_TechManuals.description>
+  <TB_ColonyProps_DataTerminal.label>휴대용 단말기</TB_ColonyProps_DataTerminal.label>
+  <TB_ColonyProps_DataTerminal.description>작은 키보드를 달고 외장을 보강한 접이식 단말기.</TB_ColonyProps_DataTerminal.description>
+  <TB_ColonyProps_DataCartridge.label>데이터 카트리지</TB_ColonyProps_DataCartridge.label>
+  <TB_ColonyProps_DataCartridge.description>호박색 단자가 달린 작은 데이터 카트리지.</TB_ColonyProps_DataCartridge.description>
+  <TB_ColonyProps_BatteryDock.label>배터리 거치대</TB_ColonyProps_BatteryDock.label>
+  <TB_ColonyProps_BatteryDock.description>작은 충전 거치대. 회전하면 꽂아 둔 배터리 개수를 바꿀 수 있다.</TB_ColonyProps_BatteryDock.description>
+</LanguageData>

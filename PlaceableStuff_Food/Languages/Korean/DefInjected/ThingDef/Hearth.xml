@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RusticLoaf.label>나무 판 위의 빵</TB_FoodProps_RusticLoaf.label>
+  <TB_FoodProps_RusticLoaf.description>나무 판에 올린 시골 빵. 통째로 두거나 썰어 놓을 수 있다.</TB_FoodProps_RusticLoaf.description>
+  <TB_FoodProps_CheeseWheel.label>자른 치즈</TB_FoodProps_CheeseWheel.label>
+  <TB_FoodProps_CheeseWheel.description>여러 크기로 잘라 놓은 치즈.</TB_FoodProps_CheeseWheel.description>
+  <TB_FoodProps_Porridge.label>죽 한 그릇</TB_FoodProps_Porridge.label>
+  <TB_FoodProps_Porridge.description>되직한 곡물죽 한 그릇. 회전하면 고명이나 남은 양이 바뀐다.</TB_FoodProps_Porridge.description>
+  <TB_FoodProps_HandPie.label>노릇한 손파이</TB_FoodProps_HandPie.label>
+  <TB_FoodProps_HandPie.description>나무 접시에 올려 둔 노릇한 파이. 통째로 두거나 잘라 놓을 수 있다.</TB_FoodProps_HandPie.description>
+  <TB_FoodProps_HoneyPot.label>꿀 단지</TB_FoodProps_HoneyPot.label>
+  <TB_FoodProps_HoneyPot.description>꿀을 담아 두는 작은 노란 단지.</TB_FoodProps_HoneyPot.description>
+  <TB_FoodProps_ApplePlate.label>사과 접시</TB_FoodProps_ApplePlate.label>
+  <TB_FoodProps_ApplePlate.description>사과를 통째로 담거나 조각으로 썰어 놓은 접시.</TB_FoodProps_ApplePlate.description>
+  <TB_FoodProps_BerryTart.label>베리 타르트</TB_FoodProps_BerryTart.label>
+  <TB_FoodProps_BerryTart.description>노릇하게 구운 타르트. 회전해서 혼합 베리, 딸기, 블루베리, 한 조각 덜어낸 모습 중 고를 수 있다.</TB_FoodProps_BerryTart.description>
+  <TB_FoodProps_ButterDish.label>버터 접시</TB_FoodProps_ButterDish.label>
+  <TB_FoodProps_ButterDish.description>버터를 담아 두는 작은 접시.</TB_FoodProps_ButterDish.description>
+  <TB_FoodProps_RoastVegetables.label>구운 채소 접시</TB_FoodProps_RoastVegetables.label>
+  <TB_FoodProps_RoastVegetables.description>밝은 도기 접시에 구운 뿌리채소를 담았다.</TB_FoodProps_RoastVegetables.description>
+  <TB_FoodProps_GarlicBraid.label>마늘 세 통</TB_FoodProps_GarlicBraid.label>
+  <TB_FoodProps_GarlicBraid.description>부엌에서 말리는 마늘 묶음. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_FoodProps_GarlicBraid.description>
+  <TB_FoodProps_GarlicBraidPair.label>마늘 두 통</TB_FoodProps_GarlicBraidPair.label>
+  <TB_FoodProps_GarlicBraidPair.description>부엌에서 말리는 마늘 묶음. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_FoodProps_GarlicBraidPair.description>
+  <TB_FoodProps_GarlicBraidFour.label>마늘 네 통</TB_FoodProps_GarlicBraidFour.label>
+  <TB_FoodProps_GarlicBraidFour.description>부엌에서 말리는 마늘 묶음. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_FoodProps_GarlicBraidFour.description>
+  <TB_FoodProps_GarlicBraidLeaves.label>잎 달린 마늘</TB_FoodProps_GarlicBraidLeaves.label>
+  <TB_FoodProps_GarlicBraidLeaves.description>부엌에서 말리는 마늘 묶음. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_FoodProps_GarlicBraidLeaves.description>
+  <TB_FoodProps_CuredSausages.label>소시지 두 줄</TB_FoodProps_CuredSausages.label>
+  <TB_FoodProps_CuredSausages.description>나무 걸이에 매달아 놓은 숙성 소시지. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_FoodProps_CuredSausages.description>
+  <TB_FoodProps_CuredSausagesSingle.label>소시지 한 줄</TB_FoodProps_CuredSausagesSingle.label>
+  <TB_FoodProps_CuredSausagesSingle.description>나무 걸이에 매달아 놓은 숙성 소시지. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_FoodProps_CuredSausagesSingle.description>
+  <TB_FoodProps_CuredSausagesThree.label>소시지 세 줄</TB_FoodProps_CuredSausagesThree.label>
+  <TB_FoodProps_CuredSausagesThree.description>나무 걸이에 매달아 놓은 숙성 소시지. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_FoodProps_CuredSausagesThree.description>
+  <TB_FoodProps_CuredSausagesMixed.label>모둠 소시지</TB_FoodProps_CuredSausagesMixed.label>
+  <TB_FoodProps_CuredSausagesMixed.description>나무 걸이에 매달아 놓은 숙성 소시지. 방 안을 향하도록 돌려 벽 가장자리에 설치한다.</TB_FoodProps_CuredSausagesMixed.description>
+  <TB_FoodProps_VegetableBasket.label>무 바구니</TB_FoodProps_VegetableBasket.label>
+  <TB_FoodProps_VegetableBasket.description>부엌 선반에 올릴 만한 얕은 바구니에 잎 달린 무를 담았다.</TB_FoodProps_VegetableBasket.description>
+  <TB_FoodProps_OliveDish.label>올리브 접시</TB_FoodProps_OliveDish.label>
+  <TB_FoodProps_OliveDish.description>검거나 푸른 올리브가 담긴 작은 접시.</TB_FoodProps_OliveDish.description>
+</LanguageData>

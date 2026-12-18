@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RoofsOnRoofs_TrackPawnMovementForRoofVisibility>Скрывать крыши при движении выбранных персонажей (влияет на быстродействие)</RoofsOnRoofs_TrackPawnMovementForRoofVisibility>
+  <RoofsOnRoofs_TrackThingSelectForRoofVisibility>Скрывать крыши над выбранными объектами (влияет на быстродействие)</RoofsOnRoofs_TrackThingSelectForRoofVisibility>
+  <RoofsOnRoofs_TrackMousePositionForRoofVisibility>Скрывать крыши под курсором (влияет на быстродействие)</RoofsOnRoofs_TrackMousePositionForRoofVisibility>
+  <RoofsOnRoofs_ShowRoofGraphicToggle_Description>Показать внешний вид крыш</RoofsOnRoofs_ShowRoofGraphicToggle_Description>
+  <RoofsOnRoofs_ShowRoofOverlayToggle_Description>Показать зоны крыш</RoofsOnRoofs_ShowRoofOverlayToggle_Description>
+  <RoofsOnRoofs_DeconstructRoof_Label>Снять кровлю</RoofsOnRoofs_DeconstructRoof_Label>
+  <RoofsOnRoofs_DeconstructWallSide_Label>Снять облицовку</RoofsOnRoofs_DeconstructWallSide_Label>
+  <RoofsOnRoofs_DeconstructPatch_Label>Снять украшение</RoofsOnRoofs_DeconstructPatch_Label>
+  <RoofsOnRoofs_ChangeBrightnessRoof_Label>Покрасить кровлю</RoofsOnRoofs_ChangeBrightnessRoof_Label>
+  <RoofsOnRoofs_ChangeBrightnessWallSide_Label>Покрасить фасад</RoofsOnRoofs_ChangeBrightnessWallSide_Label>
+  <RoofsOnRoofs_ChangeBrightnessPatch_Label>Покрасить украшение</RoofsOnRoofs_ChangeBrightnessPatch_Label>
+  <RoofsOnRoofs_BrightType0>Светлый</RoofsOnRoofs_BrightType0>
+  <RoofsOnRoofs_BrightType1>Обычный</RoofsOnRoofs_BrightType1>
+  <RoofsOnRoofs_BrightType2>Тёмный</RoofsOnRoofs_BrightType2>
+  <RoofsOnRoofs_BrightType3>Светлый/Обычный</RoofsOnRoofs_BrightType3>
+  <RoofsOnRoofs_BrightType4>Светлый/Тёмный</RoofsOnRoofs_BrightType4>
+  <RoofsOnRoofs_BrightType5>Обычный/Светлый</RoofsOnRoofs_BrightType5>
+  <RoofsOnRoofs_BrightType6>Обычный/Тёмный</RoofsOnRoofs_BrightType6>
+  <RoofsOnRoofs_BrightType7>Тёмный/Светлый</RoofsOnRoofs_BrightType7>
+  <RoofsOnRoofs_BrightType8>Тёмный/Обычный</RoofsOnRoofs_BrightType8>
+</LanguageData>

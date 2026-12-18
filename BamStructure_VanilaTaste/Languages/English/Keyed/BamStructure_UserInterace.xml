@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BamStructure_UseCategoryIntegration>Use BamStructure Category Integration (Restart Needed)</BamStructure_UseCategoryIntegration>
+  <BamStructure_Use_Ownership_Color>Show Ownership Color</BamStructure_Use_Ownership_Color>
+  <BamStructure_Fan_Level_Desc>Fan speed — {CurrentLevel}</BamStructure_Fan_Level_Desc>
+  <BamStructure_Fan_Button_Desc>Change to {NextLevel} (now {CurrentLevel})</BamStructure_Fan_Button_Desc>
+  <BamStructure_Fan_Gentle>Gentle</BamStructure_Fan_Gentle>
+  <BamStructure_Fan_Light>Light</BamStructure_Fan_Light>
+  <BamStructure_Fan_Strong>Strong</BamStructure_Fan_Strong>
+</LanguageData>

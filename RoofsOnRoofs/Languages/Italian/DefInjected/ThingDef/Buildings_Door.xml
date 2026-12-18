@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FilledDoor.label>porta piena</FilledDoor.label>
+	<FilledAutodoor.label>porta automatica piena</FilledAutodoor.label>
+	<RevolvingDoor.label>porta girevole</RevolvingDoor.label>
+</LanguageData>

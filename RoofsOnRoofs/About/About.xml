@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>Roofs on Roofs</name>
+  <author>BamMalTing</author>
+  <packageId>bammalting.roofsonroofs</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>bammalting.roofdrawingsystem</packageId>
+      <displayName>Roof Drawing System</displayName>	  
+	  <steamWorkshopUrl>steam://url/CommunityFilePage/3858098307</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>bammalting.roofdrawingsystem</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>bammalting.bamstructure</li>
+  </incompatibleWith>
+  <description>Add left, flat and right roof sections, facade panels, chimneys and window trim to the Roofs tab. Place them over an existing roof. Requires Roof Drawing System.</description>
+</ModMetaData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TinyBuilderClear_Label>清除建造快取</TinyBuilderClear_Label>
+  <TinyBuilderClear_Description>清除錯誤的建造位置記錄，以便重新放置在正確的位置。</TinyBuilderClear_Description>
+  <TinyBuilderClear_Warning>確定要清除建造快取嗎？尚未完工的物件可能會失去已設定的位置偏移。</TinyBuilderClear_Warning>
+  <TinyBuilderClear_Complete>已清除建造快取。</TinyBuilderClear_Complete>
+  <TinyBuilderSelect_Label>選擇裝飾</TinyBuilderSelect_Label>
+  <TinyBuilderSelect_Description>在游標所在格內選擇離游標最近的裝飾。</TinyBuilderSelect_Description>
+  <TinyBuilderSelect_NoTinyThing>這格裡沒有裝飾。</TinyBuilderSelect_NoTinyThing>
+  <TinyBuilderDeconstruct_Label>拆除裝飾</TinyBuilderDeconstruct_Label>
+  <TinyBuilderDeconstruct_Description>在游標所在格內拆除離游標最近的裝飾。</TinyBuilderDeconstruct_Description>
+  <TinyBuilderCancel_Label>取消建造裝飾</TinyBuilderCancel_Label>
+  <TinyBuilderCancel_Description>在游標所在格內取消建造離游標最近的裝飾。</TinyBuilderCancel_Description>
+</LanguageData>

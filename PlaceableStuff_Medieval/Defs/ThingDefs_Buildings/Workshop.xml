@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_SewingBasket</defName>
+    <label>sewing basket</label>
+    <description>A low basket for keeping thread and sewing supplies within reach.</description>
+    <uiOrder>234</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/SewingBasket</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.386349,0.386349)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.347669</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Cloth>2</Cloth>
+    </costList>
+    <statBases>
+      <WorkToBuild>114</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.69</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_ThreadBobbin</defName>
+    <label>thread bobbin</label>
+    <description>A spool of sewing thread. Rotate to choose the color and amount of thread.</description>
+    <uiOrder>235</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/ThreadBobbin</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.107055,0.107055)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>8.472247</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <statBases>
+      <WorkToBuild>92</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.43</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_MedievalProps_TailorShears</defName>
+    <label>tailor's shears</label>
+    <description>Heavy iron shears with loops broad enough for a gloved hand.</description>
+    <uiOrder>236</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/TailorShears</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.269964,0.269964)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.359711</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>112</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.66</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_MedievalProps_ShoeLast</defName>
+    <label>shoemaker's last</label>
+    <description>A foot-shaped form used to make shoes.</description>
+    <uiOrder>237</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/ShoeLast</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.304593,0.304593)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.977677</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>100</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.52</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc" Abstract="true" Name="TB_MedievalProps_ApprenticeSlateWallBase">
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <altitudeLayer>ItemImportant</altitudeLayer>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <costList>
+      <BlocksGranite>1</BlocksGranite>
+    </costList>
+    <statBases>
+      <WorkToBuild>125</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.81</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_ApprenticeSlateWallBase">
+    <defName>TB_MedievalProps_ApprenticeSlate</defName>
+    <label>slate with tally marks</label>
+    <description>A shallow framed slate with a chalk drawing. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>238</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/ApprenticeSlate</texPath>
+      <drawSize>(0.5295,0.5295)</drawSize>
+    </graphicData>
+    <uiIconScale>1.7141</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_ApprenticeSlateWallBase">
+    <defName>TB_MedievalProps_ApprenticeSlateBread</defName>
+    <label>bakery slate</label>
+    <description>A shallow framed slate with a chalk drawing. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>239</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/ApprenticeSlateBread</texPath>
+      <drawSize>(0.5295,0.5295)</drawSize>
+    </graphicData>
+    <uiIconScale>1.7141</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_ApprenticeSlateWallBase">
+    <defName>TB_MedievalProps_ApprenticeSlateFlower</defName>
+    <label>flower slate</label>
+    <description>A shallow framed slate with a chalk drawing. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>240</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/ApprenticeSlateFlower</texPath>
+      <drawSize>(0.5295,0.5295)</drawSize>
+    </graphicData>
+    <uiIconScale>1.7141</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_ApprenticeSlateWallBase">
+    <defName>TB_MedievalProps_ApprenticeSlateSun</defName>
+    <label>sunrise slate</label>
+    <description>A shallow framed slate with a chalk drawing. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>241</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/ApprenticeSlateSun</texPath>
+      <drawSize>(0.5295,0.5295)</drawSize>
+    </graphicData>
+    <uiIconScale>1.7141</uiIconScale>
+    <uiIconOffset>(0,-0.1484)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_MedievalProps_TiedParchment</defName>
+    <label>tied parchment</label>
+    <description>A bundle of folded papers secured with cord.</description>
+    <uiOrder>242</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/TiedParchment</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.275321,0.275321)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.294339</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <WoodLog>2</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>108</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.61</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_Inkwell</defName>
+    <label>quill and inkwell</label>
+    <description>An inkwell with quills ready for writing.</description>
+    <uiOrder>243</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/Inkwell</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.180364,0.180364)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>5.028711</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <WoodLog>1</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>95</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.46</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_Mortar</defName>
+    <label>mortar and pestle</label>
+    <description>A shallow stone mortar for grinding spices and herbs.</description>
+    <uiOrder>244</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/Mortar</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.213333,0.213333)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.251538</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>113</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.68</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_SeedJar</defName>
+    <label>seed jar</label>
+    <description>A glazed pot for storing seeds.</description>
+    <uiOrder>245</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/SeedJar</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.183855,0.183855)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>4.933251</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <statBases>
+      <WorkToBuild>104</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.57</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Stony</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc">
+    <defName>TB_MedievalProps_CooperMallet</defName>
+    <label>cooper's mallet</label>
+    <description>A mallet for fitting barrel staves and hoops.</description>
+    <uiOrder>246</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/CooperMallet</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.354909,0.354909)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.555573</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>116</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.70</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_ToyBlocks</defName>
+    <label>toy blocks</label>
+    <description>A set of blocks for building little towers and gates.</description>
+    <uiOrder>247</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/ToyBlocks</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.228991,0.228991)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>3.960879</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>107</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.60</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+      <li>Stony</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_MerchantScales</defName>
+    <label>merchant's scales</label>
+    <description>A tabletop balance. Rotate to change the load on the pans.</description>
+    <uiOrder>248</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/MerchantScales</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.476771,0.476771)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.902345</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>130</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.87</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>4</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_CopperKettle</defName>
+    <label>kettle</label>
+    <description>A squat kettle with a looping handle.</description>
+    <uiOrder>249</uiOrder>
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/CopperKettle</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.352,0.352)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>2.576693</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>118</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.73</Mass>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc" Abstract="true" Name="TB_MedievalProps_WorkshopHooksWallBase">
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <altitudeLayer>ItemImportant</altitudeLayer>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <costList>
+      <Steel>2</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>148</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>1.08</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_WorkshopHooksWallBase">
+    <defName>TB_MedievalProps_WorkshopHooks</defName>
+    <label>brush and tongs rail</label>
+    <description>A wall rail for hanging workshop tools. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>250</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/WorkshopHooks</texPath>
+      <drawSize>(0.6179,0.6179)</drawSize>
+    </graphicData>
+    <uiIconScale>1.4689</uiIconScale>
+    <uiIconOffset>(0,-0.1544)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_WorkshopHooksWallBase">
+    <defName>TB_MedievalProps_WorkshopHooksMallet</defName>
+    <label>mallet and tongs rail</label>
+    <description>A wall rail for hanging workshop tools. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>251</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/WorkshopHooksMallet</texPath>
+      <drawSize>(0.6179,0.6179)</drawSize>
+    </graphicData>
+    <uiIconScale>1.4689</uiIconScale>
+    <uiIconOffset>(0,-0.1544)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_WorkshopHooksWallBase">
+    <defName>TB_MedievalProps_WorkshopHooksSaw</defName>
+    <label>brush and saw rail</label>
+    <description>A wall rail for hanging workshop tools. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>252</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/WorkshopHooksSaw</texPath>
+      <drawSize>(0.6179,0.6179)</drawSize>
+    </graphicData>
+    <uiIconScale>1.4689</uiIconScale>
+    <uiIconOffset>(0,-0.1544)</uiIconOffset>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_WorkshopHooksWallBase">
+    <defName>TB_MedievalProps_WorkshopHooksKeys</defName>
+    <label>key rail</label>
+    <description>A wall rail for hanging workshop tools. Rotate to face the room and place the mount on the wall edge.</description>
+    <uiOrder>253</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/WorkshopHooksKeys</texPath>
+      <drawSize>(0.6179,0.6179)</drawSize>
+    </graphicData>
+    <uiIconScale>1.4689</uiIconScale>
+    <uiIconOffset>(0,-0.1544)</uiIconOffset>
+  </ThingDef>
+</Defs>

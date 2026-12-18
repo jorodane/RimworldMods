@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Roof_LeftSide.label>левый скат</Roof_LeftSide.label>
+  <Roof_Flat.label>плоская крыша</Roof_Flat.label>
+  <Roof_RightSide.label>правый скат</Roof_RightSide.label>
+  <Chimney_Simple.label>простая труба</Chimney_Simple.label>
+  <Chimney_Crown.label>труба с оголовком</Chimney_Crown.label>
+</LanguageData>

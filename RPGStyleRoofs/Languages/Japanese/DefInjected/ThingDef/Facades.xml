@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_TimberFascia.label>横板張りの壁面</ClassicRPG_TimberFascia.label>
+  <ClassicRPG_TimberFascia.description>横板の両端に角柱を立てた壁面。屋根のあるマスに使う装飾です。屋根を支える機能はありません。</ClassicRPG_TimberFascia.description>
+  <ClassicRPG_HalfTimber.label>木組みの漆喰壁</ClassicRPG_HalfTimber.label>
+  <ClassicRPG_HalfTimber.description>木の筋交いの間を明るい漆喰で仕上げた壁面。屋根のあるマスに使う装飾です。屋根を支える機能はありません。</ClassicRPG_HalfTimber.description>
+  <ClassicRPG_Fieldstone.label>野石積みの壁面</ClassicRPG_Fieldstone.label>
+  <ClassicRPG_Fieldstone.description>形の異なる大きな石と深い目地。屋根のあるマスに使う装飾です。屋根を支える機能はありません。</ClassicRPG_Fieldstone.description>
+  <ClassicRPG_Brickwork.label>レンガの壁面</ClassicRPG_Brickwork.label>
+  <ClassicRPG_Brickwork.description>小さなレンガをずらして積み、窓台を添えた壁面。屋根のあるマスに使う装飾です。屋根を支える機能はありません。</ClassicRPG_Brickwork.description>
+  <ClassicRPG_BoardBatten.label>縦板張りの壁面</ClassicRPG_BoardBatten.label>
+  <ClassicRPG_BoardBatten.description>鋲打ちの横桟で固定した縦板。屋根のあるマスに使う装飾です。屋根を支える機能はありません。</ClassicRPG_BoardBatten.description>
+</LanguageData>

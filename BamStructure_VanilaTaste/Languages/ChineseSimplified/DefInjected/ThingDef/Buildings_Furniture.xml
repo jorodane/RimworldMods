@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BamHammock.label>吊床</BamHammock.label>
+  <BamHammock.description>木架上悬挂着舒适的床布，供人休息。</BamHammock.description>
+  <WoodBed.label>木床</WoodBed.label>
+  <WoodBed.description>木制床架上铺有舒适的床垫和床单。</WoodBed.description>
+  <WoodDoubleBed.label>双人床</WoodDoubleBed.label>
+  <WoodDoubleBed.description>可供两人睡觉的简易木床。</WoodDoubleBed.description>
+  <GoldRoyalBed.label>皇家大床</GoldRoyalBed.label>
+  <GoldRoyalBed.description>镶金的豪华双人床，舒适又美观，堪称为贵族打造的艺术品。</GoldRoyalBed.description>
+  <BamSleepingBag.label>睡袋</BamSleepingBag.label>
+  <BamSleepingBag.description>布或皮革制成的简易铺盖，常衬有毛皮。比床硬些，但轻便易卷，能让商队在旅途中睡得更好。</BamSleepingBag.description>
+  <SchoolChair.label>教室椅</SchoolChair.label>
+  <SchoolChair.description>造型美观但不太舒适，可放在餐桌或工作台前。</SchoolChair.description>
+  <RoundStool.label>圆凳</RoundStool.label>
+  <RoundStool.description>简单的圆凳，不太舒适，可放在餐桌或工作台前。</RoundStool.description>
+  <LinkedTable.label>拼接餐桌</LinkedTable.label>
+  <LinkedTable.description>可与相邻餐桌拼接。配上座椅后，居民就能在此用餐。</LinkedTable.description>
+  <LinkedCoveredTable.label>带桌布的拼接餐桌</LinkedCoveredTable.label>
+  <LinkedCoveredTable.description>可与相邻餐桌拼接。配上座椅后，居民就能在此用餐。</LinkedCoveredTable.description>
+  <LinkedPlantPotRound.label>拼接圆花盆</LinkedPlantPotRound.label>
+  <LinkedPlantPotRound.description>可以连成一排。种上观赏花卉，让附近的人心情愉悦。</LinkedPlantPotRound.description>
+  <LinkedPlantPotSquare.label>拼接方花盆</LinkedPlantPotSquare.label>
+  <LinkedPlantPotSquare.description>可以连成一排。种上观赏花卉，让附近的人心情愉悦。</LinkedPlantPotSquare.description>
+  <ElectricFan.label>电风扇</ElectricFan.label>
+  <ElectricFan.description>用电向小范围内送风。</ElectricFan.description>
+  <SimpleStreetLamp.label>简易路灯</SimpleStreetLamp.label>
+  <SimpleStreetLamp.description>适合户外使用的柔和灯光。</SimpleStreetLamp.description>
+  <Window.label>窗户</Window.label>
+  <Window.description>可安装在墙上的窗户。</Window.description>
+</LanguageData>

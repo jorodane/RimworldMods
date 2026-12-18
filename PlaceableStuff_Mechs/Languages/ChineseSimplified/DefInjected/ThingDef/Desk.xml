@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_MemoPad.label>空白线圈本</TB_ColonyProps_MemoPad.label>
+  <TB_ColonyProps_MemoPad.description>金属线圈装订的口袋便笺本。可旋转至面向书桌的任一侧。</TB_ColonyProps_MemoPad.description>
+  <TB_ColonyProps_MemoPadCheck.label>清单便笺本</TB_ColonyProps_MemoPadCheck.label>
+  <TB_ColonyProps_MemoPadCheck.description>金属线圈装订的口袋便笺本。可旋转至面向书桌的任一侧。</TB_ColonyProps_MemoPadCheck.description>
+  <TB_ColonyProps_MemoPadPencil.label>素描本和铅笔</TB_ColonyProps_MemoPadPencil.label>
+  <TB_ColonyProps_MemoPadPencil.description>金属线圈装订的口袋便笺本。可旋转至面向书桌的任一侧。</TB_ColonyProps_MemoPadPencil.description>
+  <TB_ColonyProps_MemoPadAlert.label>紧急便条</TB_ColonyProps_MemoPadAlert.label>
+  <TB_ColonyProps_MemoPadAlert.description>金属线圈装订的口袋便笺本。可旋转至面向书桌的任一侧。</TB_ColonyProps_MemoPadAlert.description>
+  <TB_ColonyProps_MemoPadGears.label>维修便条</TB_ColonyProps_MemoPadGears.label>
+  <TB_ColonyProps_MemoPadGears.description>金属线圈装订的口袋便笺本。可旋转至面向书桌的任一侧。</TB_ColonyProps_MemoPadGears.description>
+  <TB_ColonyProps_MagneticMat.label>空磁性垫</TB_ColonyProps_MagneticMat.label>
+  <TB_ColonyProps_MagneticMat.description>四格磁性垫，防止小零件滚下工作台。</TB_ColonyProps_MagneticMat.description>
+  <TB_ColonyProps_MagneticMatBolts.label>螺栓磁性垫</TB_ColonyProps_MagneticMatBolts.label>
+  <TB_ColonyProps_MagneticMatBolts.description>四格磁性垫，防止小零件滚下工作台。</TB_ColonyProps_MagneticMatBolts.description>
+  <TB_ColonyProps_MagneticMatWashers.label>螺母垫圈磁性垫</TB_ColonyProps_MagneticMatWashers.label>
+  <TB_ColonyProps_MagneticMatWashers.description>四格磁性垫，防止小零件滚下工作台。</TB_ColonyProps_MagneticMatWashers.description>
+  <TB_ColonyProps_MagneticMatScrews.label>螺丝磁性垫</TB_ColonyProps_MagneticMatScrews.label>
+  <TB_ColonyProps_MagneticMatScrews.description>四格磁性垫，防止小零件滚下工作台。</TB_ColonyProps_MagneticMatScrews.description>
+  <TB_ColonyProps_TechManuals.label>维修手册</TB_ColonyProps_TechManuals.label>
+  <TB_ColonyProps_TechManuals.description>两本印有齿轮图案的维修手册。</TB_ColonyProps_TechManuals.description>
+  <TB_ColonyProps_DataTerminal.label>便携式数据终端</TB_ColonyProps_DataTerminal.label>
+  <TB_ColonyProps_DataTerminal.description>打开的加固终端，配有小键盘。</TB_ColonyProps_DataTerminal.description>
+  <TB_ColonyProps_DataCartridge.label>数据卡匣</TB_ColonyProps_DataCartridge.label>
+  <TB_ColonyProps_DataCartridge.description>带琥珀色接口的小型数据卡匣。</TB_ColonyProps_DataCartridge.description>
+  <TB_ColonyProps_BatteryDock.label>备用电池充电座</TB_ColonyProps_BatteryDock.label>
+  <TB_ColonyProps_BatteryDock.description>小型充电座。旋转改变备用电池数量。</TB_ColonyProps_BatteryDock.description>
+</LanguageData>

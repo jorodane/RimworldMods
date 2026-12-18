@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RoofsOnRoofs_TrackPawnMovementForRoofVisibility>Ocultar los tejados al moverse los personajes seleccionados (puede afectar al rendimiento)</RoofsOnRoofs_TrackPawnMovementForRoofVisibility>
+  <RoofsOnRoofs_TrackThingSelectForRoofVisibility>Ocultar los tejados sobre los objetos seleccionados (puede afectar al rendimiento)</RoofsOnRoofs_TrackThingSelectForRoofVisibility>
+  <RoofsOnRoofs_TrackMousePositionForRoofVisibility>Ocultar los tejados bajo el cursor (puede afectar al rendimiento)</RoofsOnRoofs_TrackMousePositionForRoofVisibility>
+  <RoofsOnRoofs_ShowRoofGraphicToggle_Description>Mostrar el aspecto de los tejados</RoofsOnRoofs_ShowRoofGraphicToggle_Description>
+  <RoofsOnRoofs_ShowRoofOverlayToggle_Description>Mostrar zonas techadas</RoofsOnRoofs_ShowRoofOverlayToggle_Description>
+  <RoofsOnRoofs_DeconstructRoof_Label>Retirar cubierta</RoofsOnRoofs_DeconstructRoof_Label>
+  <RoofsOnRoofs_DeconstructWallSide_Label>Retirar fachada</RoofsOnRoofs_DeconstructWallSide_Label>
+  <RoofsOnRoofs_DeconstructPatch_Label>Retirar adorno</RoofsOnRoofs_DeconstructPatch_Label>
+  <RoofsOnRoofs_ChangeBrightnessRoof_Label>Pintar cubierta</RoofsOnRoofs_ChangeBrightnessRoof_Label>
+  <RoofsOnRoofs_ChangeBrightnessWallSide_Label>Pintar fachada</RoofsOnRoofs_ChangeBrightnessWallSide_Label>
+  <RoofsOnRoofs_ChangeBrightnessPatch_Label>Pintar adorno</RoofsOnRoofs_ChangeBrightnessPatch_Label>
+  <RoofsOnRoofs_BrightType0>Claro</RoofsOnRoofs_BrightType0>
+  <RoofsOnRoofs_BrightType1>Normal</RoofsOnRoofs_BrightType1>
+  <RoofsOnRoofs_BrightType2>Oscuro</RoofsOnRoofs_BrightType2>
+  <RoofsOnRoofs_BrightType3>Claro/Normal</RoofsOnRoofs_BrightType3>
+  <RoofsOnRoofs_BrightType4>Claro/Oscuro</RoofsOnRoofs_BrightType4>
+  <RoofsOnRoofs_BrightType5>Normal/Claro</RoofsOnRoofs_BrightType5>
+  <RoofsOnRoofs_BrightType6>Normal/Oscuro</RoofsOnRoofs_BrightType6>
+  <RoofsOnRoofs_BrightType7>Oscuro/Claro</RoofsOnRoofs_BrightType7>
+  <RoofsOnRoofs_BrightType8>Oscuro/Normal</RoofsOnRoofs_BrightType8>
+</LanguageData>

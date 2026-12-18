@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Roof_LeftSide.label>屋根（左勾配）</Roof_LeftSide.label>
+  <Roof_Flat.label>陸屋根</Roof_Flat.label>
+  <Roof_RightSide.label>屋根（右勾配）</Roof_RightSide.label>
+  <Chimney_Simple.label>簡素な煙突</Chimney_Simple.label>
+  <Chimney_Crown.label>笠付き煙突</Chimney_Crown.label>
+</LanguageData>

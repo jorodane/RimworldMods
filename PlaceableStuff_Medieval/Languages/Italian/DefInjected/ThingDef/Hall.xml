@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_Portrait.label>ritratto con cuffia</TB_MedievalProps_Portrait.label>
+  <TB_MedievalProps_Portrait.description>Piccolo ritratto ovale in una cornice spessa. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_Portrait.description>
+  <TB_MedievalProps_PortraitFarmer.label>ritratto con cappello di paglia</TB_MedievalProps_PortraitFarmer.label>
+  <TB_MedievalProps_PortraitFarmer.description>Piccolo ritratto ovale in una cornice spessa. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_PortraitFarmer.description>
+  <TB_MedievalProps_PortraitElder.label>ritratto di un anziano</TB_MedievalProps_PortraitElder.label>
+  <TB_MedievalProps_PortraitElder.description>Piccolo ritratto ovale in una cornice spessa. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_PortraitElder.description>
+  <TB_MedievalProps_PortraitBeard.label>ritratto di un uomo barbuto</TB_MedievalProps_PortraitBeard.label>
+  <TB_MedievalProps_PortraitBeard.description>Piccolo ritratto ovale in una cornice spessa. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_PortraitBeard.description>
+  <TB_MedievalProps_WovenBanner.label>arazzo a rombi</TB_MedievalProps_WovenBanner.label>
+  <TB_MedievalProps_WovenBanner.description>Telo ricamato appeso a un'asta di legno. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_WovenBanner.description>
+  <TB_MedievalProps_WovenBannerSun.label>arazzo con sole</TB_MedievalProps_WovenBannerSun.label>
+  <TB_MedievalProps_WovenBannerSun.description>Telo ricamato appeso a un'asta di legno. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_WovenBannerSun.description>
+  <TB_MedievalProps_WovenBannerOak.label>arazzo con foglia di quercia</TB_MedievalProps_WovenBannerOak.label>
+  <TB_MedievalProps_WovenBannerOak.description>Telo ricamato appeso a un'asta di legno. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_WovenBannerOak.description>
+  <TB_MedievalProps_WovenBannerLion.label>arazzo con leone</TB_MedievalProps_WovenBannerLion.label>
+  <TB_MedievalProps_WovenBannerLion.description>Telo ricamato appeso a un'asta di legno. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_WovenBannerLion.description>
+  <TB_MedievalProps_CandleSconce.label>candeliere a parete</TB_MedievalProps_CandleSconce.label>
+  <TB_MedievalProps_CandleSconce.description>Candela su una staffa metallica a parete. La fiamma si spegne quando il combustibile finisce. Il colore della luce è regolabile. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_CandleSconce.description>
+  <TB_MedievalProps_FoldedBlanket.label>coperta piegata</TB_MedievalProps_FoldedBlanket.label>
+  <TB_MedievalProps_FoldedBlanket.description>Morbida coperta con bordo dorato. Ruota per cambiare la piega.</TB_MedievalProps_FoldedBlanket.description>
+  <TB_MedievalProps_SpoonBowl.label>ciotola e cucchiaio</TB_MedievalProps_SpoonBowl.label>
+  <TB_MedievalProps_SpoonBowl.description>Ciotola tonda con un cucchiaio di legno.</TB_MedievalProps_SpoonBowl.description>
+  <TB_MedievalProps_TerracottaJug.label>brocca smaltata</TB_MedievalProps_TerracottaJug.label>
+  <TB_MedievalProps_TerracottaJug.description>Brocca smaltata per il tavolo della cucina.</TB_MedievalProps_TerracottaJug.description>
+  <TB_MedievalProps_ClaspBooks.label>libri con fermagli</TB_MedievalProps_ClaspBooks.label>
+  <TB_MedievalProps_ClaspBooks.description>Due libri rilegati in pelle con fermagli d'ottone.</TB_MedievalProps_ClaspBooks.description>
+  <TB_MedievalProps_ToyKnight.label>cavaliere giocattolo</TB_MedievalProps_ToyKnight.label>
+  <TB_MedievalProps_ToyKnight.description>Un cavaliere dipinto su un cavallo giocattolo.</TB_MedievalProps_ToyKnight.description>
+  <TB_MedievalProps_CandleSnuffer.label>spegnicandela</TB_MedievalProps_CandleSnuffer.label>
+  <TB_MedievalProps_CandleSnuffer.description>Piccola campana spegnicandela dal manico sottile.</TB_MedievalProps_CandleSnuffer.description>
+  <TB_MedievalProps_SealKit.label>kit per ceralacca</TB_MedievalProps_SealKit.label>
+  <TB_MedievalProps_SealKit.description>Un sigillo e due pezzi di ceralacca su un panno piegato.</TB_MedievalProps_SealKit.description>
+  <TB_MedievalProps_HandMirror.label>specchio a mano</TB_MedievalProps_HandMirror.label>
+  <TB_MedievalProps_HandMirror.description>Specchietto con bordo in ottone e manico corto.</TB_MedievalProps_HandMirror.description>
+  <TB_MedievalProps_BrassOilLamp.label>lanterna a olio</TB_MedievalProps_BrassOilLamp.label>
+  <TB_MedievalProps_BrassOilLamp.description>Lanterna a olio ricaricabile con paralume di vetro. La fiamma si spegne quando il combustibile finisce. Il colore della luce è regolabile.</TB_MedievalProps_BrassOilLamp.description>
+  <TB_MedievalProps_Bookrest.label>leggio da tavolo</TB_MedievalProps_Bookrest.label>
+  <TB_MedievalProps_Bookrest.description>Piccolo leggio inclinato con un libro rilegato in pelle.</TB_MedievalProps_Bookrest.description>
+</LanguageData>

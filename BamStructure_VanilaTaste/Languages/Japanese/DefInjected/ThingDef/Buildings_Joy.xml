@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DartBoard.label>ダーツボード</DartBoard.label>
+  <DartBoard.description>壁の丸い的にダーツを投げて得点を競います。遊びながら射撃の腕を磨けます。</DartBoard.description>
+  <RoundMirror.label>丸鏡</RoundMirror.label>
+  <RoundMirror.description>顔を映す丸鏡。容姿の良い人は身だしなみを整えて楽しむことがあります。</RoundMirror.description>
+  <SquareMirror.label>角鏡</SquareMirror.label>
+  <SquareMirror.description>顔を映す角鏡。容姿の良い人は身だしなみを整えて楽しむことがあります。</SquareMirror.description>
+</LanguageData>

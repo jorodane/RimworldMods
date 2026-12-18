@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_BenchToolCase.label>소켓 렌치함</TB_ColonyProps_BenchToolCase.label>
+  <TB_ColonyProps_BenchToolCase.description>래칫과 소켓을 가지런히 넣어 둔 손바닥만 한 공구 케이스.</TB_ColonyProps_BenchToolCase.description>
+  <TB_ColonyProps_HandScanner.label>휴대용 스캐너</TB_ColonyProps_HandScanner.label>
+  <TB_ColonyProps_HandScanner.description>초록색 표시창이 달린 휴대용 스캐너.</TB_ColonyProps_HandScanner.description>
+  <TB_ColonyProps_CalibrationGauge.label>교정용 계기</TB_ColonyProps_CalibrationGauge.label>
+  <TB_ColonyProps_CalibrationGauge.description>튼튼한 회색 받침 위에 올라간 원형 교정 계기.</TB_ColonyProps_CalibrationGauge.description>
+  <TB_ColonyProps_CoiledCable.label>전원 케이블</TB_ColonyProps_CoiledCable.label>
+  <TB_ColonyProps_CoiledCable.description>짙은색 플러그가 달린 짧은 전원선을 감아 두었다.</TB_ColonyProps_CoiledCable.description>
+  <TB_ColonyProps_InspectionLamp.label>관절형 작업등</TB_ColonyProps_InspectionLamp.label>
+  <TB_ColonyProps_InspectionLamp.description>관절을 꺾을 수 있고 확산판의 빛 색도 바꿀 수 있는 작업등.</TB_ColonyProps_InspectionLamp.description>
+  <TB_ColonyProps_ElectronicsTray.label>전자 부품 쟁반</TB_ColonyProps_ElectronicsTray.label>
+  <TB_ColonyProps_ElectronicsTray.description>회로 기판과 나사 두 개를 담은 낮은 쟁반.</TB_ColonyProps_ElectronicsTray.description>
+  <TB_ColonyProps_BenchVise.label>작업대 바이스</TB_ColonyProps_BenchVise.label>
+  <TB_ColonyProps_BenchVise.description>나사 손잡이가 밖으로 드러난 소형 바이스.</TB_ColonyProps_BenchVise.description>
+  <TB_ColonyProps_CeramicCell.label>세라믹 전력 셀</TB_ColonyProps_CeramicCell.label>
+  <TB_ColonyProps_CeramicCell.description>청록색 단자가 달린 작은 절연 전력 셀.</TB_ColonyProps_CeramicCell.description>
+  <TB_ColonyProps_CartridgeRack.label>카트리지 받침</TB_ColonyProps_CartridgeRack.label>
+  <TB_ColonyProps_CartridgeRack.description>데이터 카트리지를 세워 보관하는 작은 받침대.</TB_ColonyProps_CartridgeRack.description>
+  <TB_ColonyProps_WeatherReceiver.label>기상 수신기</TB_ColonyProps_WeatherReceiver.label>
+  <TB_ColonyProps_WeatherReceiver.description>안테나와 작은 구름 표시창이 달린 사각형 기상 수신기.</TB_ColonyProps_WeatherReceiver.description>
+  <TB_ColonyProps_Dynamo.label>소형 발전기 모형</TB_ColonyProps_Dynamo.label>
+  <TB_ColonyProps_Dynamo.description>감긴 코일이 드러난 작업대 크기의 발전기 모형.</TB_ColonyProps_Dynamo.description>
+  <TB_ColonyProps_Terrarium.label>테라리움</TB_ColonyProps_Terrarium.label>
+  <TB_ColonyProps_Terrarium.description>식물이나 버섯을 기르는 유리 상자. 회전하면 안에서 자라는 종류가 바뀐다.</TB_ColonyProps_Terrarium.description>
+  <TB_ColonyProps_VialRack.label>시험관 거치대</TB_ColonyProps_VialRack.label>
+  <TB_ColonyProps_VialRack.description>시료 시험관을 꽂는 금속 거치대. 회전해서 시료를 바꿀 수 있다.</TB_ColonyProps_VialRack.description>
+  <TB_ColonyProps_FastenerDish.label>부속 접시</TB_ColonyProps_FastenerDish.label>
+  <TB_ColonyProps_FastenerDish.description>풀어 둔 볼트 세 개를 담은 얕은 부속 접시.</TB_ColonyProps_FastenerDish.description>
+  <TB_ColonyProps_BunkNightlight.label>침상 무드등</TB_ColonyProps_BunkNightlight.label>
+  <TB_ColonyProps_BunkNightlight.description>빛의 색을 바꿀 수 있는 반투명 덮개를 씌운 작은 침상 조명.</TB_ColonyProps_BunkNightlight.description>
+</LanguageData>

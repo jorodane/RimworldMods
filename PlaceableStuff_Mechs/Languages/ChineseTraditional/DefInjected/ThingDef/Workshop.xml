@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_BenchToolCase.label>套筒扳手盒</TB_ColonyProps_BenchToolCase.label>
+  <TB_ColonyProps_BenchToolCase.description>打開的手掌大小的工具盒，裝有棘輪扳手和套筒。</TB_ColonyProps_BenchToolCase.description>
+  <TB_ColonyProps_HandScanner.label>手持掃描器</TB_ColonyProps_HandScanner.label>
+  <TB_ColonyProps_HandScanner.description>帶綠色顯示器的手持掃描器。</TB_ColonyProps_HandScanner.description>
+  <TB_ColonyProps_CalibrationGauge.label>校准儀表</TB_ColonyProps_CalibrationGauge.label>
+  <TB_ColonyProps_CalibrationGauge.description>牢固的灰色底座上裝有圓形指針表。</TB_ColonyProps_CalibrationGauge.description>
+  <TB_ColonyProps_CoiledCable.label>盤繞的電源線</TB_ColonyProps_CoiledCable.label>
+  <TB_ColonyProps_CoiledCable.description>盤成一圈的電纜，帶深色插頭。</TB_ColonyProps_CoiledCable.description>
+  <TB_ColonyProps_InspectionLamp.label>檢修燈</TB_ColonyProps_InspectionLamp.label>
+  <TB_ColonyProps_InspectionLamp.description>關節式工作台燈，擴散罩光色可調。</TB_ColonyProps_InspectionLamp.description>
+  <TB_ColonyProps_ElectronicsTray.label>電子零件盤</TB_ColonyProps_ElectronicsTray.label>
+  <TB_ColonyProps_ElectronicsTray.description>淺盤裡放著一塊電路板和兩個固定件。</TB_ColonyProps_ElectronicsTray.description>
+  <TB_ColonyProps_BenchVise.label>虎鉗</TB_ColonyProps_BenchVise.label>
+  <TB_ColonyProps_BenchVise.description>螺桿手柄外露的小型虎鉗。</TB_ColonyProps_BenchVise.description>
+  <TB_ColonyProps_CeramicCell.label>陶瓷電池</TB_ColonyProps_CeramicCell.label>
+  <TB_ColonyProps_CeramicCell.description>帶青綠色接線端子的小型絕緣電池。</TB_ColonyProps_CeramicCell.description>
+  <TB_ColonyProps_CartridgeRack.label>資料卡匣架</TB_ColonyProps_CartridgeRack.label>
+  <TB_ColonyProps_CartridgeRack.description>用來收納資料卡匣的小架子。</TB_ColonyProps_CartridgeRack.description>
+  <TB_ColonyProps_WeatherReceiver.label>氣象接收器</TB_ColonyProps_WeatherReceiver.label>
+  <TB_ColonyProps_WeatherReceiver.description>方形接收器，配有天線和小型雲況顯示器。</TB_ColonyProps_WeatherReceiver.description>
+  <TB_ColonyProps_Dynamo.label>小型發電機</TB_ColonyProps_Dynamo.label>
+  <TB_ColonyProps_Dynamo.description>線圈外露的桌面發電機。</TB_ColonyProps_Dynamo.description>
+  <TB_ColonyProps_Terrarium.label>桌面生態瓶</TB_ColonyProps_Terrarium.label>
+  <TB_ColonyProps_Terrarium.description>培育植物和真菌的玻璃箱。旋轉選擇裡面的種類。</TB_ColonyProps_Terrarium.description>
+  <TB_ColonyProps_VialRack.label>樣品瓶架</TB_ColonyProps_VialRack.label>
+  <TB_ColonyProps_VialRack.description>放置樣品瓶的金屬架。旋轉更換樣品。</TB_ColonyProps_VialRack.description>
+  <TB_ColonyProps_FastenerDish.label>固定件小碟</TB_ColonyProps_FastenerDish.label>
+  <TB_ColonyProps_FastenerDish.description>放著三顆散裝螺栓的淺碟。</TB_ColonyProps_FastenerDish.description>
+  <TB_ColonyProps_BunkNightlight.label>床頭夜燈</TB_ColonyProps_BunkNightlight.label>
+  <TB_ColonyProps_BunkNightlight.description>磨砂圓頂的小電夜燈，光色可調。</TB_ColonyProps_BunkNightlight.description>
+</LanguageData>

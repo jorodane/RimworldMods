@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_LinkedRoof_DiagonalNW.label>черепичная крыша (левый скат)</ClassicRPG_LinkedRoof_DiagonalNW.label>
+  <ClassicRPG_LinkedRoof_DiagonalNW.description>Ряды черепицы с округлыми краями уложены внахлёст. Каждый следующий столбец справа сдвигайте на клетку вверх. Уложите поверх существующей крыши.</ClassicRPG_LinkedRoof_DiagonalNW.description>
+  <ClassicRPG_LinkedRoof_Flat.label>черепичная крыша (плоская часть)</ClassicRPG_LinkedRoof_Flat.label>
+  <ClassicRPG_LinkedRoof_Flat.description>Ряды черепицы с округлыми краями уложены внахлёст. Заполняет промежуток между скатами или образует широкую крышу. Уложите поверх существующей крыши.</ClassicRPG_LinkedRoof_Flat.description>
+  <ClassicRPG_LinkedRoof_DiagonalNE.label>черепичная крыша (правый скат)</ClassicRPG_LinkedRoof_DiagonalNE.label>
+  <ClassicRPG_LinkedRoof_DiagonalNE.description>Ряды черепицы с округлыми краями уложены внахлёст. Каждый следующий столбец справа сдвигайте на клетку вниз. Уложите поверх существующей крыши.</ClassicRPG_LinkedRoof_DiagonalNE.description>
+  <ClassicRPG_LinkedRoof_Corner.label>черепичная крыша (вершина)</ClassicRPG_LinkedRoof_Corner.label>
+  <ClassicRPG_LinkedRoof_Corner.description>Ряды черепицы с округлыми краями уложены внахлёст. Вершина и вырезы подстраиваются под соседние секции крыши. Уложите поверх существующей крыши.</ClassicRPG_LinkedRoof_Corner.description>
+  <ClassicRPG_Lapboard_DiagonalNW.label>тесовая крыша (левый скат)</ClassicRPG_Lapboard_DiagonalNW.label>
+  <ClassicRPG_Lapboard_DiagonalNW.description>Длинные доски перекрывают друг друга, отбрасывая глубокие тени. Каждый следующий столбец справа сдвигайте на клетку вверх. Уложите поверх существующей крыши.</ClassicRPG_Lapboard_DiagonalNW.description>
+  <ClassicRPG_Lapboard_Flat.label>тесовая крыша (плоская часть)</ClassicRPG_Lapboard_Flat.label>
+  <ClassicRPG_Lapboard_Flat.description>Длинные доски перекрывают друг друга, отбрасывая глубокие тени. Заполняет промежуток между скатами или образует широкую крышу. Уложите поверх существующей крыши.</ClassicRPG_Lapboard_Flat.description>
+  <ClassicRPG_Lapboard_DiagonalNE.label>тесовая крыша (правый скат)</ClassicRPG_Lapboard_DiagonalNE.label>
+  <ClassicRPG_Lapboard_DiagonalNE.description>Длинные доски перекрывают друг друга, отбрасывая глубокие тени. Каждый следующий столбец справа сдвигайте на клетку вниз. Уложите поверх существующей крыши.</ClassicRPG_Lapboard_DiagonalNE.description>
+  <ClassicRPG_Lapboard_Corner.label>тесовая крыша (вершина)</ClassicRPG_Lapboard_Corner.label>
+  <ClassicRPG_Lapboard_Corner.description>Длинные доски перекрывают друг друга, отбрасывая глубокие тени. Вершина и вырезы подстраиваются под соседние секции крыши. Уложите поверх существующей крыши.</ClassicRPG_Lapboard_Corner.description>
+  <ClassicRPG_Diamond_DiagonalNW.label>ромбовидная сланцевая кровля (левый скат)</ClassicRPG_Diamond_DiagonalNW.label>
+  <ClassicRPG_Diamond_DiagonalNW.description>Заострённые сланцевые плитки со светлыми фасками. Каждый следующий столбец справа сдвигайте на клетку вверх. Уложите поверх существующей крыши.</ClassicRPG_Diamond_DiagonalNW.description>
+  <ClassicRPG_Diamond_Flat.label>ромбовидная сланцевая кровля (плоская часть)</ClassicRPG_Diamond_Flat.label>
+  <ClassicRPG_Diamond_Flat.description>Заострённые сланцевые плитки со светлыми фасками. Заполняет промежуток между скатами или образует широкую крышу. Уложите поверх существующей крыши.</ClassicRPG_Diamond_Flat.description>
+  <ClassicRPG_Diamond_DiagonalNE.label>ромбовидная сланцевая кровля (правый скат)</ClassicRPG_Diamond_DiagonalNE.label>
+  <ClassicRPG_Diamond_DiagonalNE.description>Заострённые сланцевые плитки со светлыми фасками. Каждый следующий столбец справа сдвигайте на клетку вниз. Уложите поверх существующей крыши.</ClassicRPG_Diamond_DiagonalNE.description>
+  <ClassicRPG_Diamond_Corner.label>ромбовидная сланцевая кровля (вершина)</ClassicRPG_Diamond_Corner.label>
+  <ClassicRPG_Diamond_Corner.description>Заострённые сланцевые плитки со светлыми фасками. Вершина и вырезы подстраиваются под соседние секции крыши. Уложите поверх существующей крыши.</ClassicRPG_Diamond_Corner.description>
+  <ClassicRPG_Ridge.label>конёк крыши</ClassicRPG_Ridge.label>
+  <ClassicRPG_Ridge.description>Выложите вертикальный ряд коньковых элементов между скатами существующей крыши.</ClassicRPG_Ridge.description>
+</LanguageData>

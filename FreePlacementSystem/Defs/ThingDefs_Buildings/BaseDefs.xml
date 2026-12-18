@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Abstract="true" ParentName="BuildingBase" Name="TinyBase">
+    <thingClass>TinyBuilder.Building_Tiny</thingClass>
+    <designationCategory>TinyBuildings</designationCategory>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <altitudeLayer>Item</altitudeLayer>
+    <passability>Standable</passability>
+    <tradeability>None</tradeability>
+    <pathCost>0</pathCost>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <placeWorkers>
+      <li>TinyBuilder.Placeworker_TinyThing</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>false</drawPlaceWorkersWhileSelected>
+    <building>
+      <isEdifice>false</isEdifice>
+    </building>
+  </ThingDef>
+  <ThingDef Abstract="true" ParentName="TinyBase" Name="TinyBase_Asc">
+    <comps>
+      <li Class="TinyBuilder.CompProperties_TinyThing" />
+    </comps>
+  </ThingDef>
+  <ThingDef Abstract="true" ParentName="TinyBase" Name="TinyBase_Desc">
+    <comps>
+      <li Class="TinyBuilder.CompProperties_TinyThing">
+        <sortDescending>true</sortDescending>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef Abstract="true" ParentName="TinyBase_Asc" Name="TinyLamp">
+    <thingClass>TinyBuilder.Building_TinyLamp</thingClass>
+    <statBases>
+      <WorkToBuild>100</WorkToBuild>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>1</Mass>
+      <Flammability>1.0</Flammability>
+    </statBases>
+    <researchPrerequisites>
+      <li>Electricity</li>
+    </researchPrerequisites>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costList>
+      <Steel>2</Steel>
+    </costList>
+    <costStuffCount>2</costStuffCount>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>4</basePowerConsumption>
+        <powerUpgrades>
+          <li>
+            <researchProject>ColoredLights</researchProject>
+            <factor>0.5</factor>
+          </li>
+        </powerUpgrades>
+      </li>
+      <li Class="TinyBuilder.CompProperties_GlowerWithNotify">
+        <glowRadius>1</glowRadius>
+        <glowColor>(255,255,255,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+        <darklightToggle>true</darklightToggle>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

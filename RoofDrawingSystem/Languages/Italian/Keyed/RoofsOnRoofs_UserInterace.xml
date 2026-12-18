@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RoofsOnRoofs_TrackPawnMovementForRoofVisibility>Nascondi i tetti seguendo i personaggi selezionati (può ridurre le prestazioni)</RoofsOnRoofs_TrackPawnMovementForRoofVisibility>
+  <RoofsOnRoofs_TrackThingSelectForRoofVisibility>Nascondi i tetti sopra gli oggetti selezionati (può ridurre le prestazioni)</RoofsOnRoofs_TrackThingSelectForRoofVisibility>
+  <RoofsOnRoofs_TrackMousePositionForRoofVisibility>Nascondi i tetti sotto il cursore (può ridurre le prestazioni)</RoofsOnRoofs_TrackMousePositionForRoofVisibility>
+  <RoofsOnRoofs_ShowRoofGraphicToggle_Description>Mostra l'aspetto dei tetti</RoofsOnRoofs_ShowRoofGraphicToggle_Description>
+  <RoofsOnRoofs_ShowRoofOverlayToggle_Description>Mostra le aree coperte</RoofsOnRoofs_ShowRoofOverlayToggle_Description>
+  <RoofsOnRoofs_DeconstructRoof_Label>Rimuovi copertura</RoofsOnRoofs_DeconstructRoof_Label>
+  <RoofsOnRoofs_DeconstructWallSide_Label>Rimuovi rivestimento</RoofsOnRoofs_DeconstructWallSide_Label>
+  <RoofsOnRoofs_DeconstructPatch_Label>Rimuovi ornamento</RoofsOnRoofs_DeconstructPatch_Label>
+  <RoofsOnRoofs_ChangeBrightnessRoof_Label>Dipingi copertura</RoofsOnRoofs_ChangeBrightnessRoof_Label>
+  <RoofsOnRoofs_ChangeBrightnessWallSide_Label>Dipingi facciata</RoofsOnRoofs_ChangeBrightnessWallSide_Label>
+  <RoofsOnRoofs_ChangeBrightnessPatch_Label>Dipingi ornamento</RoofsOnRoofs_ChangeBrightnessPatch_Label>
+  <RoofsOnRoofs_BrightType0>Chiaro</RoofsOnRoofs_BrightType0>
+  <RoofsOnRoofs_BrightType1>Normale</RoofsOnRoofs_BrightType1>
+  <RoofsOnRoofs_BrightType2>Scuro</RoofsOnRoofs_BrightType2>
+  <RoofsOnRoofs_BrightType3>Chiaro/Normale</RoofsOnRoofs_BrightType3>
+  <RoofsOnRoofs_BrightType4>Chiaro/Scuro</RoofsOnRoofs_BrightType4>
+  <RoofsOnRoofs_BrightType5>Normale/Chiaro</RoofsOnRoofs_BrightType5>
+  <RoofsOnRoofs_BrightType6>Normale/Scuro</RoofsOnRoofs_BrightType6>
+  <RoofsOnRoofs_BrightType7>Scuro/Chiaro</RoofsOnRoofs_BrightType7>
+  <RoofsOnRoofs_BrightType8>Scuro/Normale</RoofsOnRoofs_BrightType8>
+</LanguageData>

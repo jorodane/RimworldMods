@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_Portrait.label>retrato con cofia</TB_MedievalProps_Portrait.label>
+  <TB_MedievalProps_Portrait.description>Pequeño retrato ovalado con marco grueso. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_Portrait.description>
+  <TB_MedievalProps_PortraitFarmer.label>retrato con sombrero de paja</TB_MedievalProps_PortraitFarmer.label>
+  <TB_MedievalProps_PortraitFarmer.description>Pequeño retrato ovalado con marco grueso. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_PortraitFarmer.description>
+  <TB_MedievalProps_PortraitElder.label>retrato de un anciano</TB_MedievalProps_PortraitElder.label>
+  <TB_MedievalProps_PortraitElder.description>Pequeño retrato ovalado con marco grueso. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_PortraitElder.description>
+  <TB_MedievalProps_PortraitBeard.label>retrato de un hombre barbudo</TB_MedievalProps_PortraitBeard.label>
+  <TB_MedievalProps_PortraitBeard.description>Pequeño retrato ovalado con marco grueso. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_PortraitBeard.description>
+  <TB_MedievalProps_WovenBanner.label>tapiz de rombos</TB_MedievalProps_WovenBanner.label>
+  <TB_MedievalProps_WovenBanner.description>Tela bordada colgada de una barra de madera. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_WovenBanner.description>
+  <TB_MedievalProps_WovenBannerSun.label>tapiz de sol</TB_MedievalProps_WovenBannerSun.label>
+  <TB_MedievalProps_WovenBannerSun.description>Tela bordada colgada de una barra de madera. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_WovenBannerSun.description>
+  <TB_MedievalProps_WovenBannerOak.label>tapiz de hoja de roble</TB_MedievalProps_WovenBannerOak.label>
+  <TB_MedievalProps_WovenBannerOak.description>Tela bordada colgada de una barra de madera. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_WovenBannerOak.description>
+  <TB_MedievalProps_WovenBannerLion.label>tapiz de león</TB_MedievalProps_WovenBannerLion.label>
+  <TB_MedievalProps_WovenBannerLion.description>Tela bordada colgada de una barra de madera. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_WovenBannerLion.description>
+  <TB_MedievalProps_CandleSconce.label>candelero de pared</TB_MedievalProps_CandleSconce.label>
+  <TB_MedievalProps_CandleSconce.description>Vela en un soporte metálico de pared. La llama se apaga al agotarse el combustible. El color de la luz es ajustable. Gira hacia el interior de la habitación y alinea el soporte con el borde de la pared.</TB_MedievalProps_CandleSconce.description>
+  <TB_MedievalProps_FoldedBlanket.label>manta doblada</TB_MedievalProps_FoldedBlanket.label>
+  <TB_MedievalProps_FoldedBlanket.description>Manta suave con ribete dorado. Gira para cambiar el pliegue.</TB_MedievalProps_FoldedBlanket.description>
+  <TB_MedievalProps_SpoonBowl.label>cuenco y cuchara</TB_MedievalProps_SpoonBowl.label>
+  <TB_MedievalProps_SpoonBowl.description>Cuenco redondo con una cucharita de madera.</TB_MedievalProps_SpoonBowl.description>
+  <TB_MedievalProps_TerracottaJug.label>jarra vidriada</TB_MedievalProps_TerracottaJug.label>
+  <TB_MedievalProps_TerracottaJug.description>Jarra vidriada para la mesa de cocina.</TB_MedievalProps_TerracottaJug.description>
+  <TB_MedievalProps_ClaspBooks.label>libros con broches</TB_MedievalProps_ClaspBooks.label>
+  <TB_MedievalProps_ClaspBooks.description>Dos libros de cuero con broches de latón.</TB_MedievalProps_ClaspBooks.description>
+  <TB_MedievalProps_ToyKnight.label>caballero de juguete</TB_MedievalProps_ToyKnight.label>
+  <TB_MedievalProps_ToyKnight.description>Caballero pintado sobre un caballo de juguete.</TB_MedievalProps_ToyKnight.description>
+  <TB_MedievalProps_CandleSnuffer.label>apagavelas</TB_MedievalProps_CandleSnuffer.label>
+  <TB_MedievalProps_CandleSnuffer.description>Pequeño apagavelas en forma de campana con mango fino.</TB_MedievalProps_CandleSnuffer.description>
+  <TB_MedievalProps_SealKit.label>juego de lacre</TB_MedievalProps_SealKit.label>
+  <TB_MedievalProps_SealKit.description>Sello de cartas y dos trozos de lacre sobre una tela doblada.</TB_MedievalProps_SealKit.description>
+  <TB_MedievalProps_HandMirror.label>espejo de mano</TB_MedievalProps_HandMirror.label>
+  <TB_MedievalProps_HandMirror.description>Espejo pequeño con borde de latón y mango corto.</TB_MedievalProps_HandMirror.description>
+  <TB_MedievalProps_BrassOilLamp.label>farol de aceite</TB_MedievalProps_BrassOilLamp.label>
+  <TB_MedievalProps_BrassOilLamp.description>Farol de aceite rellenable con pantalla de vidrio. La llama se apaga al agotarse el combustible. El color de la luz es ajustable.</TB_MedievalProps_BrassOilLamp.description>
+  <TB_MedievalProps_Bookrest.label>atril de mesa</TB_MedievalProps_Bookrest.label>
+  <TB_MedievalProps_Bookrest.description>Pequeño atril inclinado con un libro encuadernado en cuero.</TB_MedievalProps_Bookrest.description>
+</LanguageData>

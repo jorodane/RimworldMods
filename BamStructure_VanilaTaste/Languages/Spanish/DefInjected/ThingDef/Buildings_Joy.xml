@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DartBoard.label>diana de dardos</DartBoard.label>
+  <DartBoard.description>Se lanzan dardos a una diana redonda en la pared para sumar puntos. Divierte y mejora el tiro.</DartBoard.description>
+  <RoundMirror.label>espejo redondo</RoundMirror.label>
+  <RoundMirror.description>Un espejo redondo. Las personas atractivas a veces se divierten arreglándose.</RoundMirror.description>
+  <SquareMirror.label>espejo cuadrado</SquareMirror.label>
+  <SquareMirror.description>Un espejo cuadrado. Las personas atractivas a veces se divierten arreglándose.</SquareMirror.description>
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_Chimney.label>chimenea de ladrillo</ClassicRPG_Chimney.label>
+  <ClassicRPG_Chimney.description>Chimenea con vierteaguas metálico en la base. Gira para ajustar la base al plano (S), al faldón izquierdo (O), a la cumbrera (N) o al faldón derecho (E).</ClassicRPG_Chimney.description>
+  <ClassicRPG_Dormer.label>buhardilla a dos aguas</ClassicRPG_Dormer.label>
+  <ClassicRPG_Dormer.description>Ventana de cristales ámbar con un hueco por el que se ve el fondo. En una cumbrera va en el extremo delantero. Gira para ajustar la base al plano (S), al faldón izquierdo (O), a la cumbrera (N) o al faldón derecho (E).</ClassicRPG_Dormer.description>
+  <ClassicRPG_Vane.label>veleta</ClassicRPG_Vane.label>
+  <ClassicRPG_Vane.description>Veleta atornillada. Gira para elegir el soporte. El gallo va en plano, el barco en el lado izquierdo, la golondrina en la cumbrera y la luna en el derecho.</ClassicRPG_Vane.description>
+  <ClassicRPG_Belfry.label>campanario de tejado</ClassicRPG_Belfry.label>
+  <ClassicRPG_Belfry.description>Campana de latón sobre postes de madera. En plano y en cumbreras, alinea la base con el borde superior. Gira para ajustar la base al plano (S), al faldón izquierdo (O), a la cumbrera (N) o al faldón derecho (E).</ClassicRPG_Belfry.description>
+  <ClassicRPG_Shutters.label>ventana con contraventanas</ClassicRPG_Shutters.label>
+  <ClassicRPG_Shutters.description>Sustituye una casilla de fachada. Se ve el fondo entre los reflejos del cristal. Gira para elegir el diseño.</ClassicRPG_Shutters.description>
+  <ClassicRPG_RoseWindow.label>vidriera circular</ClassicRPG_RoseWindow.label>
+  <ClassicRPG_RoseWindow.description>Marco de piedra que sustituye una casilla de fachada. Se ve el fondo entre los vidrios de colores. Gira para elegir el diseño.</ClassicRPG_RoseWindow.description>
+  <ClassicRPG_TownClock.label>esfera de reloj de torre</ClassicRPG_TownClock.label>
+  <ClassicRPG_TownClock.description>Reloj sujeto con dos soportes laterales y una repisa. Las agujas están fijas. Gira para elegir el diseño.</ClassicRPG_TownClock.description>
+  <ClassicRPG_Awning.label>toldo de tienda a rayas</ClassicRPG_Awning.label>
+  <ClassicRPG_Awning.description>Fija la barra a la pared una casilla por encima de la entrada. El toldo sobresale hacia delante. Gira para elegir el diseño.</ClassicRPG_Awning.description>
+  <ClassicRPG_TradeSign.label>letrero colgante</ClassicRPG_TradeSign.label>
+  <ClassicRPG_TradeSign.description>Letrero colgado con dos correas de una barra de pared. Puede mostrar una jarra, pan, la luna o un pez. Gira para elegir el diseño.</ClassicRPG_TradeSign.description>
+  <ClassicRPG_Sconce.label>farol decorativo</ClassicRPG_Sconce.label>
+  <ClassicRPG_Sconce.description>Farol frontal sujeto a una placa metálica en la pared. No ilumina. Gira para elegir el diseño.</ClassicRPG_Sconce.description>
+  <ClassicRPG_WindowBox.label>jardinera de ventana</ClassicRPG_WindowBox.label>
+  <ClassicRPG_WindowBox.description>Fíjala una casilla por debajo de la ventana. Flores rojas, blancas, azules o rosas. Gira para elegir el diseño.</ClassicRPG_WindowBox.description>
+  <ClassicRPG_Pennant.label>estandarte heráldico</ClassicRPG_Pennant.label>
+  <ClassicRPG_Pennant.description>Barra fijada a la pared por ambos extremos. Hay diseños de corona, sol, árbol y estrella. Gira para elegir el diseño.</ClassicRPG_Pennant.description>
+</LanguageData>

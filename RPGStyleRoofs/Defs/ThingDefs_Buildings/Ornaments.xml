@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_Chimney</defName>
+    <label>brick chimney</label>
+    <description>A brick stack with metal flashing at the base. Rotate to fit a flat roof (S), the left slope (W), a ridge (N) or the right slope (E).</description>
+    <uiOrder>7100</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Chimney</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2.4,2.4)</drawSize>
+      <drawOffset>(0,0.2,0.5)</drawOffset>
+    </graphicData>
+    <costStuffCount>10</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Chimney_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_Dormer</defName>
+    <label>gable dormer</label>
+    <description>A small gable with amber panes. On a ridge, place it on the front end. The opening shows the surface behind it. Rotate to fit a flat roof (S), the left slope (W), a ridge (N) or the right slope (E).</description>
+    <uiOrder>7101</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Ornaments/Dormer</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2.4,2.4)</drawSize>
+      <drawOffset>(0,0.2,0.5)</drawOffset>
+    </graphicData>
+    <costStuffCount>5</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Ornaments/Dormer_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_Vane</defName>
+    <label>weather vane</label>
+    <description>A weather vane on a bolted foot. The rooster fits a flat roof, the ship the left slope, the swallow the ridge and the crescent the right slope. Rotate to choose the mount.</description>
+    <uiOrder>7102</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Ornaments/Vane</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2,2)</drawSize>
+      <drawOffset>(0,0.2,0.5)</drawOffset>
+    </graphicData>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Ornaments/Vane_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_Belfry</defName>
+    <label>rooftop belfry</label>
+    <description>A small brass bell on timber posts. On flat roofs and ridges, fit the base to the top edge. Rotate to fit a flat roof (S), the left slope (W), a ridge (N) or the right slope (E).</description>
+    <uiOrder>7103</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Ornaments/Belfry</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2.4,2.4)</drawSize>
+      <drawOffset>(0,0.2,0.5)</drawOffset>
+    </graphicData>
+    <costStuffCount>6</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Ornaments/Belfry_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="WallSideDecorationBase">
+    <defName>ClassicRPG_Shutters</defName>
+    <label>shuttered window</label>
+    <description>Fit this hinged window in place of one facade tile. The gaps between the reflections show the surface behind it. Rotate to choose a design.</description>
+    <uiOrder>6100</uiOrder>
+    <replaceTags Inherit="False">
+      <li>WallSide</li>
+    </replaceTags>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Ornaments/Shutters</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1.6,1.6)</drawSize>
+    </graphicData>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Ornaments/Shutters_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="WallSideDecorationBase">
+    <defName>ClassicRPG_RoseWindow</defName>
+    <label>round stained glass</label>
+    <description>Fit this stone surround in place of one facade tile. See through the openings in the stained glass. Rotate to choose a design.</description>
+    <uiOrder>6101</uiOrder>
+    <replaceTags Inherit="False">
+      <li>WallSide</li>
+    </replaceTags>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Ornaments/RoseWindow</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1.2,1.2)</drawSize>
+    </graphicData>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Ornaments/RoseWindow_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="WallSideDecorationBase">
+    <defName>ClassicRPG_TownClock</defName>
+    <label>clock tower dial</label>
+    <description>A clock supported by two side brackets and a sill. The hands stay still. Rotate to choose a design.</description>
+    <uiOrder>6102</uiOrder>
+    <replaceTags Inherit="False">
+      <li>RoofPatch</li>
+    </replaceTags>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Ornaments/TownClock</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1.6,1.6)</drawSize>
+    </graphicData>
+    <costStuffCount>5</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Ornaments/TownClock_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="WallSideDecorationBase">
+    <defName>ClassicRPG_Awning</defName>
+    <label>striped shop awning</label>
+    <description>Fix the mounting rail to the wall one cell above an entrance. The canopy projects towards you. Rotate to choose a design.</description>
+    <uiOrder>6103</uiOrder>
+    <replaceTags Inherit="False">
+      <li>RoofPatch</li>
+    </replaceTags>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Ornaments/Awning</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2.4,2.4)</drawSize>
+    </graphicData>
+    <costStuffCount>4</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Ornaments/Awning_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="WallSideDecorationBase">
+    <defName>ClassicRPG_TradeSign</defName>
+    <label>hanging shop sign</label>
+    <description>A sign hung from a wall rail by two straps. Choose a tankard, loaf, moon or fish. Rotate to choose a design.</description>
+    <uiOrder>6104</uiOrder>
+    <replaceTags Inherit="False">
+      <li>RoofPatch</li>
+    </replaceTags>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Ornaments/TradeSign</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Ornaments/TradeSign_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="WallSideDecorationBase">
+    <defName>ClassicRPG_Sconce</defName>
+    <label>wall lantern ornament</label>
+    <description>A front-facing lantern fixed to a metal wall plate. It casts no light. Rotate to choose a design.</description>
+    <uiOrder>6105</uiOrder>
+    <replaceTags Inherit="False">
+      <li>RoofPatch</li>
+    </replaceTags>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Ornaments/Sconce</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Ornaments/Sconce_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="WallSideDecorationBase">
+    <defName>ClassicRPG_WindowBox</defName>
+    <label>window box</label>
+    <description>Place this bracketed flower box one cell below a window. Choose red, white, blue or pink flowers. Rotate to choose a design.</description>
+    <uiOrder>6106</uiOrder>
+    <replaceTags Inherit="False">
+      <li>RoofPatch</li>
+    </replaceTags>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Ornaments/WindowBox</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Ornaments/WindowBox_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="WallSideDecorationBase">
+    <defName>ClassicRPG_Pennant</defName>
+    <label>heraldic banner</label>
+    <description>A banner on a rod fastened to the wall at both ends. Choose a crown, sun, tree or star. Rotate to choose a design.</description>
+    <uiOrder>6107</uiOrder>
+    <replaceTags Inherit="False">
+      <li>RoofPatch</li>
+    </replaceTags>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Ornaments/Pennant</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1.35,1.35)</drawSize>
+    </graphicData>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Ornaments/Pennant_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RusticLoaf.label>木板麵包</TB_FoodProps_RusticLoaf.label>
+  <TB_FoodProps_RusticLoaf.description>木板上的鄉村麵包，可整條或切片。</TB_FoodProps_RusticLoaf.description>
+  <TB_FoodProps_CheeseWheel.label>切塊起司</TB_FoodProps_CheeseWheel.label>
+  <TB_FoodProps_CheeseWheel.description>切成大小不一扇形塊的圓起司。</TB_FoodProps_CheeseWheel.description>
+  <TB_FoodProps_Porridge.label>一碗粥</TB_FoodProps_Porridge.label>
+  <TB_FoodProps_Porridge.description>一碗濃稠的穀物粥。旋轉選擇配料或快吃完的樣子。</TB_FoodProps_Porridge.description>
+  <TB_FoodProps_HandPie.label>金黃小餡餅</TB_FoodProps_HandPie.label>
+  <TB_FoodProps_HandPie.description>木盤上的金黃餡餅，可整個或切開。</TB_FoodProps_HandPie.description>
+  <TB_FoodProps_HoneyPot.label>蜂蜜罐</TB_FoodProps_HoneyPot.label>
+  <TB_FoodProps_HoneyPot.description>黃色的小蜂蜜罐。</TB_FoodProps_HoneyPot.description>
+  <TB_FoodProps_ApplePlate.label>蘋果盤</TB_FoodProps_ApplePlate.label>
+  <TB_FoodProps_ApplePlate.description>一盤完整或切片的蘋果。</TB_FoodProps_ApplePlate.description>
+  <TB_FoodProps_BerryTart.label>漿果撻</TB_FoodProps_BerryTart.label>
+  <TB_FoodProps_BerryTart.description>金黃的果撻。旋轉可選混合漿果、草莓、藍莓或少一塊的果撻。</TB_FoodProps_BerryTart.description>
+  <TB_FoodProps_ButterDish.label>奶油碟</TB_FoodProps_ButterDish.label>
+  <TB_FoodProps_ButterDish.description>盛放奶油的小碟子。</TB_FoodProps_ButterDish.description>
+  <TB_FoodProps_RoastVegetables.label>烤蔬菜拼盤</TB_FoodProps_RoastVegetables.label>
+  <TB_FoodProps_RoastVegetables.description>淺色陶盤上盛著烤胡蘿蔔和其他根菜。</TB_FoodProps_RoastVegetables.description>
+  <TB_FoodProps_GarlicBraid.label>蒜辮</TB_FoodProps_GarlicBraid.label>
+  <TB_FoodProps_GarlicBraid.description>廚房掛鉤上晾曬的大蒜。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_FoodProps_GarlicBraid.description>
+  <TB_FoodProps_GarlicBraidPair.label>兩頭蒜</TB_FoodProps_GarlicBraidPair.label>
+  <TB_FoodProps_GarlicBraidPair.description>廚房掛鉤上晾曬的大蒜。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_FoodProps_GarlicBraidPair.description>
+  <TB_FoodProps_GarlicBraidFour.label>大蒜辮</TB_FoodProps_GarlicBraidFour.label>
+  <TB_FoodProps_GarlicBraidFour.description>廚房掛鉤上晾曬的大蒜。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_FoodProps_GarlicBraidFour.description>
+  <TB_FoodProps_GarlicBraidLeaves.label>帶葉蒜辮</TB_FoodProps_GarlicBraidLeaves.label>
+  <TB_FoodProps_GarlicBraidLeaves.description>廚房掛鉤上晾曬的大蒜。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_FoodProps_GarlicBraidLeaves.description>
+  <TB_FoodProps_CuredSausages.label>兩圈香腸</TB_FoodProps_CuredSausages.label>
+  <TB_FoodProps_CuredSausages.description>掛在廚房木桿上的醃制香腸。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_FoodProps_CuredSausages.description>
+  <TB_FoodProps_CuredSausagesSingle.label>一圈香腸</TB_FoodProps_CuredSausagesSingle.label>
+  <TB_FoodProps_CuredSausagesSingle.description>掛在廚房木桿上的醃制香腸。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_FoodProps_CuredSausagesSingle.description>
+  <TB_FoodProps_CuredSausagesThree.label>三圈香腸</TB_FoodProps_CuredSausagesThree.label>
+  <TB_FoodProps_CuredSausagesThree.description>掛在廚房木桿上的醃制香腸。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_FoodProps_CuredSausagesThree.description>
+  <TB_FoodProps_CuredSausagesMixed.label>什錦香腸</TB_FoodProps_CuredSausagesMixed.label>
+  <TB_FoodProps_CuredSausagesMixed.description>掛在廚房木桿上的醃制香腸。旋轉使正面朝向室內，將固定件對齊牆邊。</TB_FoodProps_CuredSausagesMixed.description>
+  <TB_FoodProps_VegetableBasket.label>蘿蔔籃</TB_FoodProps_VegetableBasket.label>
+  <TB_FoodProps_VegetableBasket.description>裝著蘿蔔的淺藤籃，大小適合放在廚房架子上。</TB_FoodProps_VegetableBasket.description>
+  <TB_FoodProps_OliveDish.label>橄欖碟</TB_FoodProps_OliveDish.label>
+  <TB_FoodProps_OliveDish.description>盛著黑橄欖或青橄欖的小碟。</TB_FoodProps_OliveDish.description>
+</LanguageData>

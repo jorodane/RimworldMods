@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DartBoard.label>다트판</DartBoard.label>
+  <DartBoard.description>간단한 고대의 놀이로, 몇 개의 다트와 벽에 걸린 둥근 판만으로 즐길 수 있습니다. 참가자들은 멀리 떨어져서 다트를 던져 판에 적중시켜야 합니다. 긴장을 부여하며 사격 기술을 훈련할 수 있습니다.</DartBoard.description>
+  <RoundMirror.label>둥근 거울</RoundMirror.label>
+  <RoundMirror.description>빛을 반사하는 둥근 거울입니다. 잘생긴 사람들은 때때로 본인의 외모를 통해 재미를 충족하곤 합니다.</RoundMirror.description>
+  <SquareMirror.label>네모난 거울</SquareMirror.label>
+  <SquareMirror.description>빛을 반사하는 네모난 거울입니다. 잘생긴 사람들은 때때로 본인의 외모를 통해 재미를 충족하곤 합니다.</SquareMirror.description>
+</LanguageData>

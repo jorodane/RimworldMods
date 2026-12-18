@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_TimberFascia.label>facciata a doghe orizzontali</ClassicRPG_TimberFascia.label>
+  <ClassicRPG_TimberFascia.description>Assi orizzontali con montanti quadrati alle estremità. Rivestimento decorativo per caselle coperte. Non sostiene il tetto.</ClassicRPG_TimberFascia.description>
+  <ClassicRPG_HalfTimber.label>facciata a graticcio</ClassicRPG_HalfTimber.label>
+  <ClassicRPG_HalfTimber.description>Intonaco chiaro tra travi di legno. Rivestimento decorativo per caselle coperte. Non sostiene il tetto.</ClassicRPG_HalfTimber.description>
+  <ClassicRPG_Fieldstone.label>facciata in pietra grezza</ClassicRPG_Fieldstone.label>
+  <ClassicRPG_Fieldstone.description>Grandi pietre irregolari con giunti incassati. Rivestimento decorativo per caselle coperte. Non sostiene il tetto.</ClassicRPG_Fieldstone.description>
+  <ClassicRPG_Brickwork.label>facciata in mattoni</ClassicRPG_Brickwork.label>
+  <ClassicRPG_Brickwork.description>Mattoni sfalsati e davanzale in pietra lavorata. Rivestimento decorativo per caselle coperte. Non sostiene il tetto.</ClassicRPG_Brickwork.description>
+  <ClassicRPG_BoardBatten.label>facciata a doghe verticali</ClassicRPG_BoardBatten.label>
+  <ClassicRPG_BoardBatten.description>Assi verticali fissate con traverse chiodate. Rivestimento decorativo per caselle coperte. Non sostiene il tetto.</ClassicRPG_BoardBatten.description>
+</LanguageData>

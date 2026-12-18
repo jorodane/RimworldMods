@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CallToArms_DraftContext_Label>К оружию!</CallToArms_DraftContext_Label>
+  <CallToArms_Selected_Label>Сбор назначенных</CallToArms_Selected_Label>
+  <CallToArms_DrafterCount_Label>Выбрано колонистов — {count}</CallToArms_DrafterCount_Label>
+  <CallToArms_Not_Selected_Description>Никто не выбран для сбора.</CallToArms_Not_Selected_Description>
+  <CallToArms_HasNot_Draftable_Description>Некого мобилизовать.</CallToArms_HasNot_Draftable_Description>
+  <CallToArms_Selected_Description>Призывает к оружию колонистов, назначенных этому зданию.</CallToArms_Selected_Description>
+  <CallToArms_All_Label>Общий сбор</CallToArms_All_Label>
+  <CallToArms_All_Description>Призывает всех колонистов к оружию.</CallToArms_All_Description>
+  <CallToArms_AllowCarryingBaby_Label>Призывать с младенцами</CallToArms_AllowCarryingBaby_Label>
+  <CallToArms_AllowCarryingBaby_Description>Колонисты с младенцами сначала отнесут их в безопасное место, а затем направятся к месту сбора.</CallToArms_AllowCarryingBaby_Description>
+  <CallToArms_AllowDraftChild_Label>Призывать детей</CallToArms_AllowDraftChild_Label>
+  <CallToArms_AllowDraftChild_Description>Позволяет призывать несовершеннолетних колонистов.</CallToArms_AllowDraftChild_Description>
+  <CallToArms_AllowDraftWithoutWeapon_Label>Призывать без оружия</CallToArms_AllowDraftWithoutWeapon_Label>
+  <CallToArms_AllowDraftWithoutUtility_Label>Призывать без снаряжения</CallToArms_AllowDraftWithoutUtility_Label>
+  <CallToArms_Tab_EquipmentSelecter>Снаряжение</CallToArms_Tab_EquipmentSelecter>
+  <CallToArms_Tab_DraftSelecter>Сбор</CallToArms_Tab_DraftSelecter>
+  <CallToArms_Button_DraftAll>Призвать всех</CallToArms_Button_DraftAll>
+  <CallToArms_Button_DraftAreaEmpty>Зона не задана (рядом)</CallToArms_Button_DraftAreaEmpty>
+  <CallToArms_Message_DraftAreaNotEnough>На месте сбора мало места. Не удалось призвать колонистов — {count}.</CallToArms_Message_DraftAreaNotEnough>
+  <CallToArms_Message_DraftCancelByCarryingBaby>Не удалось призвать колонистов с младенцами. Их число — {count}.</CallToArms_Message_DraftCancelByCarryingBaby>
+</LanguageData>

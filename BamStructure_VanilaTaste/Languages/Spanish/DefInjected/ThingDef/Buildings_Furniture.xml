@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BamHammock.label>hamaca</BamHammock.label>
+  <BamHammock.description>Una cómoda tela suspendida de un armazón de madera para descansar.</BamHammock.description>
+  <WoodBed.label>cama de madera</WoodBed.label>
+  <WoodBed.description>Un armazón de madera con un colchón cómodo y sábanas.</WoodBed.description>
+  <WoodDoubleBed.label>cama doble</WoodDoubleBed.label>
+  <WoodDoubleBed.description>Una sencilla cama de madera para dos personas.</WoodDoubleBed.description>
+  <GoldRoyalBed.label>cama real</GoldRoyalBed.label>
+  <GoldRoyalBed.description>Una lujosa cama doble con incrustaciones de oro. Una obra de arte cómoda y hermosa, digna de la nobleza.</GoldRoyalBed.description>
+  <BamSleepingBag.label>saco de dormir</BamSleepingBag.label>
+  <BamSleepingBag.description>Lecho de tela o cuero, a menudo forrado de piel. Menos cómodo que una cama, pero ligero y fácil de enrollar. Mejora el descanso en caravana.</BamSleepingBag.description>
+  <SchoolChair.label>silla escolar</SchoolChair.label>
+  <SchoolChair.description>Una silla atractiva pero incómoda para mesas y bancos de trabajo.</SchoolChair.description>
+  <RoundStool.label>taburete redondo</RoundStool.label>
+  <RoundStool.description>Un asiento redondo sencillo y algo incómodo para mesas y bancos de trabajo.</RoundStool.description>
+  <LinkedTable.label>mesa modular</LinkedTable.label>
+  <LinkedTable.description>Se une a las mesas contiguas. Con asientos, los colonos pueden comer aquí.</LinkedTable.description>
+  <LinkedCoveredTable.label>mesa modular con mantel</LinkedCoveredTable.label>
+  <LinkedCoveredTable.description>Se une a las mesas contiguas. Con asientos, los colonos pueden comer aquí.</LinkedCoveredTable.description>
+  <LinkedPlantPotRound.label>maceta modular redonda</LinkedPlantPotRound.label>
+  <LinkedPlantPotRound.description>Se une a las macetas contiguas. Las flores alegran a quienes están cerca.</LinkedPlantPotRound.description>
+  <LinkedPlantPotSquare.label>maceta modular cuadrada</LinkedPlantPotSquare.label>
+  <LinkedPlantPotSquare.description>Se une a las macetas contiguas. Las flores alegran a quienes están cerca.</LinkedPlantPotSquare.description>
+  <ElectricFan.label>ventilador eléctrico</ElectricFan.label>
+  <ElectricFan.description>Usa electricidad para ventilar una zona pequeña.</ElectricFan.description>
+  <SimpleStreetLamp.label>farola sencilla</SimpleStreetLamp.label>
+  <SimpleStreetLamp.description>Una luz tenue adecuada para exteriores.</SimpleStreetLamp.description>
+  <Window.label>ventana</Window.label>
+  <Window.description>Una ventana que se instala en la pared.</Window.description>
+</LanguageData>

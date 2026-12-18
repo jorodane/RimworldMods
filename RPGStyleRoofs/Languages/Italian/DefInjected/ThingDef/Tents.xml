@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_MarketCanvas_DiagonalNW.label>tenda da mercato a righe (falda sinistra)</ClassicRPG_MarketCanvas_DiagonalNW.label>
+  <ClassicRPG_MarketCanvas_DiagonalNW.description>Le righe larghe si incontrano a spina di pesce. Sposta ogni colonna di una casella in alto procedendo verso destra. Posa sopra un tetto esistente. Per ricolorare la fascia bianca usa un altro materiale per la fodera corrispondente.</ClassicRPG_MarketCanvas_DiagonalNW.description>
+  <ClassicRPG_MarketCanvas_Flat.label>tenda da mercato a righe (sezione piana)</ClassicRPG_MarketCanvas_Flat.label>
+  <ClassicRPG_MarketCanvas_Flat.description>Le righe larghe si incontrano a spina di pesce. Unisci le falde con una striscia piana della larghezza desiderata. Posa sopra un tetto esistente. Per ricolorare la fascia bianca usa un altro materiale per la fodera corrispondente.</ClassicRPG_MarketCanvas_Flat.description>
+  <ClassicRPG_MarketCanvas_DiagonalNE.label>tenda da mercato a righe (falda destra)</ClassicRPG_MarketCanvas_DiagonalNE.label>
+  <ClassicRPG_MarketCanvas_DiagonalNE.description>Le righe larghe si incontrano a spina di pesce. Sposta ogni colonna di una casella in basso procedendo verso destra. Posa sopra un tetto esistente. Per ricolorare la fascia bianca usa un altro materiale per la fodera corrispondente.</ClassicRPG_MarketCanvas_DiagonalNE.description>
+  <ClassicRPG_MarketCanvas_Corner.label>tenda da mercato a righe (cuspide)</ClassicRPG_MarketCanvas_Corner.label>
+  <ClassicRPG_MarketCanvas_Corner.description>Le righe larghe si incontrano a spina di pesce. Una sezione forma la punta e si adatta a quelle vicine. Posa sopra un tetto esistente. Per ricolorare la fascia bianca usa un altro materiale per la fodera corrispondente.</ClassicRPG_MarketCanvas_Corner.description>
+  <ClassicRPG_FestivalCanvas_DiagonalNW.label>tenda festiva ricamata (falda sinistra)</ClassicRPG_FestivalCanvas_DiagonalNW.label>
+  <ClassicRPG_FestivalCanvas_DiagonalNW.description>Rombi ricamati e bordo intrecciato. Sposta ogni colonna di una casella in alto procedendo verso destra. Posa sopra un tetto esistente. Per ricolorare la fascia bianca usa un altro materiale per la fodera corrispondente.</ClassicRPG_FestivalCanvas_DiagonalNW.description>
+  <ClassicRPG_FestivalCanvas_Flat.label>tenda festiva ricamata (sezione piana)</ClassicRPG_FestivalCanvas_Flat.label>
+  <ClassicRPG_FestivalCanvas_Flat.description>Rombi ricamati e bordo intrecciato. Unisci le falde con una striscia piana della larghezza desiderata. Posa sopra un tetto esistente. Per ricolorare la fascia bianca usa un altro materiale per la fodera corrispondente.</ClassicRPG_FestivalCanvas_Flat.description>
+  <ClassicRPG_FestivalCanvas_DiagonalNE.label>tenda festiva ricamata (falda destra)</ClassicRPG_FestivalCanvas_DiagonalNE.label>
+  <ClassicRPG_FestivalCanvas_DiagonalNE.description>Rombi ricamati e bordo intrecciato. Sposta ogni colonna di una casella in basso procedendo verso destra. Posa sopra un tetto esistente. Per ricolorare la fascia bianca usa un altro materiale per la fodera corrispondente.</ClassicRPG_FestivalCanvas_DiagonalNE.description>
+  <ClassicRPG_FestivalCanvas_Corner.label>tenda festiva ricamata (cuspide)</ClassicRPG_FestivalCanvas_Corner.label>
+  <ClassicRPG_FestivalCanvas_Corner.description>Rombi ricamati e bordo intrecciato. Una sezione forma la punta e si adatta a quelle vicine. Posa sopra un tetto esistente. Per ricolorare la fascia bianca usa un altro materiale per la fodera corrispondente.</ClassicRPG_FestivalCanvas_Corner.description>
+  <ClassicRPG_PavilionCloth.label>frontale pieghettato</ClassicRPG_PavilionCloth.label>
+  <ClassicRPG_PavilionCloth.description>Tela decorativa sotto le falde anteriori. Stendi una fila sopra i pali e riempi il timpano. Richiede un tetto esistente.</ClassicRPG_PavilionCloth.description>
+  <ClassicRPG_PavilionPole.label>palo da tenda</ClassicRPG_PavilionPole.label>
+  <ClassicRPG_PavilionPole.description>Disponi due pali sotto la gronda lasciando una casella per la ghirlanda. Ruota per cerchi di ferro, spirale, intagli o dorature. Non sostiene il tetto.</ClassicRPG_PavilionPole.description>
+  <ClassicRPG_Tieback.label>tenda raccolta</ClassicRPG_Tieback.label>
+  <ClassicRPG_Tieback.description>Appendi l'asta sotto il frontale. Ruota per il telo liscio a sinistra (S) o destra (O), con frange a sinistra (N) o destra (E).</ClassicRPG_Tieback.description>
+  <ClassicRPG_Festoon.label>ghirlanda da tenda</ClassicRPG_Festoon.label>
+  <ClassicRPG_Festoon.description>Mettila nello spazio di una casella tra due pali allineati. Ruota per bandierine, lanterne, nappe o fiori. Le lanterne non illuminano.</ClassicRPG_Festoon.description>
+  <ClassicRPG_Finial.label>bandiera da sommità</ClassicRPG_Finial.label>
+  <ClassicRPG_Finial.description>Sul bordo posteriore. Se la punta è tra due caselle, usa S a destra oppure O a sinistra. Sul piano scegli la bandiera solare centrale (N) o i nastri (E).</ClassicRPG_Finial.description>
+  <ClassicRPG_Valance.label>mantovana da tenda</ClassicRPG_Valance.label>
+  <ClassicRPG_Valance.description>Allinea lungo il fronte. Ruota per festoni, punte, nappe o rombi ricamati.</ClassicRPG_Valance.description>
+  <ClassicRPG_MarketBand.label>fodera da mercato (pannello)</ClassicRPG_MarketBand.label>
+  <ClassicRPG_MarketBand.description>Copri la striscia bianca della tenda da mercato con un secondo materiale. Ruota per piano (S), falda sinistra intera (O), punta singola (N) o falda destra intera (E). Occupa lo spazio per l'ornamento del tetto.</ClassicRPG_MarketBand.description>
+  <ClassicRPG_MarketTip.label>fodera da mercato (estremità)</ClassicRPG_MarketTip.label>
+  <ClassicRPG_MarketTip.description>Copri la striscia bianca della tenda da mercato con un secondo materiale. Per i triangoli alle estremità. Ruota per sinistra dietro (S), sinistra davanti (O), destra dietro (N) o destra davanti (E). Occupa lo spazio per l'ornamento del tetto.</ClassicRPG_MarketTip.description>
+  <ClassicRPG_FestivalBand.label>fodera festiva (pannello)</ClassicRPG_FestivalBand.label>
+  <ClassicRPG_FestivalBand.description>Copri la striscia bianca della tenda festiva con un secondo materiale. Ruota per piano (S), falda sinistra intera (O), punta singola (N) o falda destra intera (E). Occupa lo spazio per l'ornamento del tetto.</ClassicRPG_FestivalBand.description>
+  <ClassicRPG_FestivalTip.label>fodera festiva (estremità)</ClassicRPG_FestivalTip.label>
+  <ClassicRPG_FestivalTip.description>Copri la striscia bianca della tenda festiva con un secondo materiale. Per i triangoli alle estremità. Ruota per sinistra dietro (S), sinistra davanti (O), destra dietro (N) o destra davanti (E). Occupa lo spazio per l'ornamento del tetto.</ClassicRPG_FestivalTip.description>
+</LanguageData>

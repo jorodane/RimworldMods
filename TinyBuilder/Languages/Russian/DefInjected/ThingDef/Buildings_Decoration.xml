@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TinyDish.label>круглая тарелка</TinyDish.label>
+  <TinyDishSquare.label>квадратная тарелка</TinyDishSquare.label>
+  <TinySpoon.label>ложка</TinySpoon.label>
+  <TinyKnife.label>столовый нож</TinyKnife.label>
+  <TinyFork.label>вилка</TinyFork.label>
+  <TinyChopStick.label>палочки для еды</TinyChopStick.label>
+  <TinyScissors.label>ножницы</TinyScissors.label>
+  <TinyMug.label>кружка</TinyMug.label>
+  <TinyTeaCup_Orient.label>восточная пиала</TinyTeaCup_Orient.label>
+  <TinyTeaCup_Occident.label>чайная чашка</TinyTeaCup_Occident.label>
+  <TinyWineGlass.label>винный бокал</TinyWineGlass.label>
+  <TinyNapkinBox.label>салфетница</TinyNapkinBox.label>
+  <TinyCuttingBoard.label>разделочная доска</TinyCuttingBoard.label>
+  <TinyBook.label>книга</TinyBook.label>
+  <TinyBookVertical.label>стоящая книга</TinyBookVertical.label>
+  <TinyBookOpen.label>раскрытая книга</TinyBookOpen.label>
+  <TinyBookDown.label>книга страницами вниз</TinyBookDown.label>
+  <TinyBookend.label>держатель для книг</TinyBookend.label>
+  <TinyBallPointPen.label>шариковая ручка</TinyBallPointPen.label>
+  <TinyPencil.label>карандаш</TinyPencil.label>
+  <TinyPillow.label>большая подушка</TinyPillow.label>
+  <TinyPillowSmall.label>маленькая подушка</TinyPillowSmall.label>
+  <TinyPlantPotFlower.label>цветы в горшке</TinyPlantPotFlower.label>
+  <TinyPlantPotPlant.label>растение в горшке</TinyPlantPotPlant.label>
+  <TinyBeerBottle.label>бутылка пива</TinyBeerBottle.label>
+  <TinyWineBottle.label>бутылка вина</TinyWineBottle.label>
+  <TinyCylinder_Black.label>чёрный цилиндр</TinyCylinder_Black.label>
+  <TinyCylinder_White.label>белый цилиндр</TinyCylinder_White.label>
+  <TinyTube.label>тюбик</TinyTube.label>
+  <TinyLipStick.label>помада</TinyLipStick.label>
+  <TinyDiffuser.label>аромадиффузор</TinyDiffuser.label>
+  <TinyPortraitRound.label>круглый портрет</TinyPortraitRound.label>
+  <TinyPortraitRound.description>Небольшой круглый настенный портрет. Поверните лицом в комнату и совместите крепление с краем стены.</TinyPortraitRound.description>
+  <TinyPortraitSquare.label>квадратный портрет</TinyPortraitSquare.label>
+  <TinyPortraitSquare.description>Небольшой квадратный настенный портрет. Поверните лицом в комнату и совместите крепление с краем стены.</TinyPortraitSquare.description>
+  <TinyLandscapetSquare.label>пейзаж в раме</TinyLandscapetSquare.label>
+  <TinyLandscapetSquare.description>Настенный пейзаж в раме. Поверните лицом в комнату и совместите крепление с краем стены.</TinyLandscapetSquare.description>
+  <TinyPhone.label>мобильный телефон</TinyPhone.label>
+  <RecessedLight.label>встроенный светильник</RecessedLight.label>
+  <TinyDeskLamp.label>настольная лампа</TinyDeskLamp.label>
+  <TinyCandle.label>свеча</TinyCandle.label>
+</LanguageData>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--Previous save references. These definitions have no build designators.-->
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_ThreeLeggedStool</defName>
+    <label>three-legged stool</label>
+    <description>A plain wooden stool with three splayed legs.</description>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/ThreeLeggedStool</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.64,0.64)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconPath>TinyBuilder_MedievalProps/Hall/ThreeLeggedStool_south</uiIconPath>
+    <uiIconScale>1.562</uiIconScale>
+    <costList>
+      <WoodLog>5</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>138</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>0.96</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Desc">
+    <defName>TB_MedievalProps_DocumentChest</defName>
+    <label>document chest</label>
+    <description>A small wood chest with ironwork to protect its papers.</description>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/DocumentChest</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.79,0.79)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconPath>TinyBuilder_MedievalProps/Hall/DocumentChest_south</uiIconPath>
+    <uiIconScale>1.266</uiIconScale>
+    <costList>
+      <WoodLog>6</WoodLog>
+      <Steel>2</Steel>
+    </costList>
+    <statBases>
+      <WorkToBuild>157</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>1.19</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+  </ThingDef>
+</Defs>

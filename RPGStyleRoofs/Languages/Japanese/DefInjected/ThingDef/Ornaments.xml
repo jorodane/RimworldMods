@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_Chimney.label>レンガの煙突</ClassicRPG_Chimney.label>
+  <ClassicRPG_Chimney.description>根元に金属の水切りを付けた煙突。回転で平面（南）、左勾配（西）、棟（北）、右勾配（東）に合わせます。</ClassicRPG_Chimney.description>
+  <ClassicRPG_Dormer.label>切妻の屋根窓</ClassicRPG_Dormer.label>
+  <ClassicRPG_Dormer.description>琥珀色のガラスをはめた小さな切妻窓。棟に置く場合は手前の端に取り付けます。開口部から奥が見えます。回転で平面（南）、左勾配（西）、棟（北）、右勾配（東）に合わせます。</ClassicRPG_Dormer.description>
+  <ClassicRPG_Vane.label>風見飾り</ClassicRPG_Vane.label>
+  <ClassicRPG_Vane.description>ボルト留めの風見飾り。回転で台座を選びます。雄鶏は平面、船は左勾配、ツバメは棟、三日月は右勾配用です。</ClassicRPG_Vane.description>
+  <ClassicRPG_Belfry.label>屋上の鐘楼</ClassicRPG_Belfry.label>
+  <ClassicRPG_Belfry.description>木柱に吊るした真鍮の小鐘。平面や棟では台座を上端に合わせます。回転で平面（南）、左勾配（西）、棟（北）、右勾配（東）に合わせます。</ClassicRPG_Belfry.description>
+  <ClassicRPG_Shutters.label>鎧戸付きの窓</ClassicRPG_Shutters.label>
+  <ClassicRPG_Shutters.description>壁面1マスの代わりにはめ込む開き窓。反射の隙間から奥が見えます。回転で柄を選べます。</ClassicRPG_Shutters.description>
+  <ClassicRPG_RoseWindow.label>円形ステンドグラス</ClassicRPG_RoseWindow.label>
+  <ClassicRPG_RoseWindow.description>壁面1マスに代えてはめ込む石枠の飾り窓。色ガラスの隙間から奥が見えます。回転で柄を選べます。</ClassicRPG_RoseWindow.description>
+  <ClassicRPG_TownClock.label>時計塔の文字盤</ClassicRPG_TownClock.label>
+  <ClassicRPG_TownClock.description>両脇の金具と台で支えた時計。針は動きません。回転で柄を選べます。</ClassicRPG_TownClock.description>
+  <ClassicRPG_Awning.label>店先の縞柄ひさし</ClassicRPG_Awning.label>
+  <ClassicRPG_Awning.description>入口の1マス上の壁にレールを固定します。ひさしが手前に張り出します。回転で柄を選べます。</ClassicRPG_Awning.description>
+  <ClassicRPG_TradeSign.label>吊り看板</ClassicRPG_TradeSign.label>
+  <ClassicRPG_TradeSign.description>壁の棒に2本のベルトで吊るす看板。ジョッキ、パン、月、魚の絵柄があります。回転で柄を選べます。</ClassicRPG_TradeSign.description>
+  <ClassicRPG_Sconce.label>壁飾りのランタン</ClassicRPG_Sconce.label>
+  <ClassicRPG_Sconce.description>金属板で壁に固定した正面向きのランタン。明かりは灯りません。回転で柄を選べます。</ClassicRPG_Sconce.description>
+  <ClassicRPG_WindowBox.label>窓辺の花箱</ClassicRPG_WindowBox.label>
+  <ClassicRPG_WindowBox.description>窓の1マス下に金具で取り付けます。花は赤、白、青、ピンクの4色です。回転で柄を選べます。</ClassicRPG_WindowBox.description>
+  <ClassicRPG_Pennant.label>紋章旗</ClassicRPG_Pennant.label>
+  <ClassicRPG_Pennant.description>両端を壁に固定した棒に掛ける旗。王冠、太陽、木、星の紋章があります。回転で柄を選べます。</ClassicRPG_Pennant.description>
+</LanguageData>

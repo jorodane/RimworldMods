@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EmergencyAlarm.label>тревожная сирена</EmergencyAlarm.label>
+  <EmergencyAlarm.description>Настенная сирена для сбора колонистов в точке в радиусе 8 клеток.</EmergencyAlarm.description>
+  <Mini_Town_Bell.label>малый набатный колокол</Mini_Town_Bell.label>
+  <Mini_Town_Bell.description>Собирает колонистов в выбранной точке в радиусе 12 клеток.</Mini_Town_Bell.description>
+  <Medium_Town_Bell.label>средний набатный колокол</Medium_Town_Bell.label>
+  <Medium_Town_Bell.description>Собирает колонистов в выбранной точке в радиусе 25 клеток.</Medium_Town_Bell.description>
+</LanguageData>

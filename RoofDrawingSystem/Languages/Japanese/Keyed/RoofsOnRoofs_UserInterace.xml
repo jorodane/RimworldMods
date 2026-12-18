@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RoofsOnRoofs_TrackPawnMovementForRoofVisibility>選択したポーンの移動に合わせて屋根を隠す（負荷が増える場合あり）</RoofsOnRoofs_TrackPawnMovementForRoofVisibility>
+  <RoofsOnRoofs_TrackThingSelectForRoofVisibility>選択した物の上の屋根を隠す（負荷が増える場合あり）</RoofsOnRoofs_TrackThingSelectForRoofVisibility>
+  <RoofsOnRoofs_TrackMousePositionForRoofVisibility>マウスカーソルの下の屋根を隠す（負荷が増える場合あり）</RoofsOnRoofs_TrackMousePositionForRoofVisibility>
+  <RoofsOnRoofs_ShowRoofGraphicToggle_Description>屋根の外観を表示</RoofsOnRoofs_ShowRoofGraphicToggle_Description>
+  <RoofsOnRoofs_ShowRoofOverlayToggle_Description>屋根の範囲を表示</RoofsOnRoofs_ShowRoofOverlayToggle_Description>
+  <RoofsOnRoofs_DeconstructRoof_Label>屋根の外装を撤去</RoofsOnRoofs_DeconstructRoof_Label>
+  <RoofsOnRoofs_DeconstructWallSide_Label>壁面を撤去</RoofsOnRoofs_DeconstructWallSide_Label>
+  <RoofsOnRoofs_DeconstructPatch_Label>屋根飾りを撤去</RoofsOnRoofs_DeconstructPatch_Label>
+  <RoofsOnRoofs_ChangeBrightnessRoof_Label>屋根を塗装</RoofsOnRoofs_ChangeBrightnessRoof_Label>
+  <RoofsOnRoofs_ChangeBrightnessWallSide_Label>壁面を塗装</RoofsOnRoofs_ChangeBrightnessWallSide_Label>
+  <RoofsOnRoofs_ChangeBrightnessPatch_Label>屋根飾りを塗装</RoofsOnRoofs_ChangeBrightnessPatch_Label>
+  <RoofsOnRoofs_BrightType0>明るい</RoofsOnRoofs_BrightType0>
+  <RoofsOnRoofs_BrightType1>標準</RoofsOnRoofs_BrightType1>
+  <RoofsOnRoofs_BrightType2>暗い</RoofsOnRoofs_BrightType2>
+  <RoofsOnRoofs_BrightType3>明るい/標準</RoofsOnRoofs_BrightType3>
+  <RoofsOnRoofs_BrightType4>明るい/暗い</RoofsOnRoofs_BrightType4>
+  <RoofsOnRoofs_BrightType5>標準/明るい</RoofsOnRoofs_BrightType5>
+  <RoofsOnRoofs_BrightType6>標準/暗い</RoofsOnRoofs_BrightType6>
+  <RoofsOnRoofs_BrightType7>暗い/明るい</RoofsOnRoofs_BrightType7>
+  <RoofsOnRoofs_BrightType8>暗い/標準</RoofsOnRoofs_BrightType8>
+</LanguageData>

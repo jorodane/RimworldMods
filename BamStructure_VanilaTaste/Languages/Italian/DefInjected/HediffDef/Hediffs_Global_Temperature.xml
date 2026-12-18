@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FanBreeze.label>brezza del ventilatore</FanBreeze.label>
+  <FanBreeze.description>La brezza del ventilatore allevia il caldo e permette di tollerare temperature più alte senza disagio.</FanBreeze.description>
+  <FanBreeze.stages.0.label>lieve</FanBreeze.stages.0.label>
+  <FanBreeze.stages.1.label>moderato</FanBreeze.stages.1.label>
+  <FanBreeze.stages.2.label>forte</FanBreeze.stages.2.label>
+</LanguageData>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_Portrait.label>портрет в чепце</TB_MedievalProps_Portrait.label>
+  <TB_MedievalProps_Portrait.description>Маленький овальный портрет в массивной раме. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_Portrait.description>
+  <TB_MedievalProps_PortraitFarmer.label>портрет в соломенной шляпе</TB_MedievalProps_PortraitFarmer.label>
+  <TB_MedievalProps_PortraitFarmer.description>Маленький овальный портрет в массивной раме. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_PortraitFarmer.description>
+  <TB_MedievalProps_PortraitElder.label>портрет старейшины</TB_MedievalProps_PortraitElder.label>
+  <TB_MedievalProps_PortraitElder.description>Маленький овальный портрет в массивной раме. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_PortraitElder.description>
+  <TB_MedievalProps_PortraitBeard.label>портрет бородача</TB_MedievalProps_PortraitBeard.label>
+  <TB_MedievalProps_PortraitBeard.description>Маленький овальный портрет в массивной раме. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_PortraitBeard.description>
+  <TB_MedievalProps_WovenBanner.label>панно с ромбом</TB_MedievalProps_WovenBanner.label>
+  <TB_MedievalProps_WovenBanner.description>Вышитое полотно на деревянной перекладине. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_WovenBanner.description>
+  <TB_MedievalProps_WovenBannerSun.label>панно с солнцем</TB_MedievalProps_WovenBannerSun.label>
+  <TB_MedievalProps_WovenBannerSun.description>Вышитое полотно на деревянной перекладине. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_WovenBannerSun.description>
+  <TB_MedievalProps_WovenBannerOak.label>панно с дубовым листом</TB_MedievalProps_WovenBannerOak.label>
+  <TB_MedievalProps_WovenBannerOak.description>Вышитое полотно на деревянной перекладине. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_WovenBannerOak.description>
+  <TB_MedievalProps_WovenBannerLion.label>панно со львом</TB_MedievalProps_WovenBannerLion.label>
+  <TB_MedievalProps_WovenBannerLion.description>Вышитое полотно на деревянной перекладине. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_WovenBannerLion.description>
+  <TB_MedievalProps_CandleSconce.label>настенный подсвечник</TB_MedievalProps_CandleSconce.label>
+  <TB_MedievalProps_CandleSconce.description>Свеча на металлическом кронштейне. Без топлива пламя гаснет. Цвет освещения можно менять. Поверните лицом в комнату и совместите крепление с краем стены.</TB_MedievalProps_CandleSconce.description>
+  <TB_MedievalProps_FoldedBlanket.label>сложенное одеяло</TB_MedievalProps_FoldedBlanket.label>
+  <TB_MedievalProps_FoldedBlanket.description>Мягкое одеяло с золотой каймой. Поворот меняет способ складывания.</TB_MedievalProps_FoldedBlanket.description>
+  <TB_MedievalProps_SpoonBowl.label>миска с ложкой</TB_MedievalProps_SpoonBowl.label>
+  <TB_MedievalProps_SpoonBowl.description>Круглая миска с маленькой деревянной ложкой.</TB_MedievalProps_SpoonBowl.description>
+  <TB_MedievalProps_TerracottaJug.label>глазурованный кувшин</TB_MedievalProps_TerracottaJug.label>
+  <TB_MedievalProps_TerracottaJug.description>Глазурованный кувшин для обеденного стола.</TB_MedievalProps_TerracottaJug.description>
+  <TB_MedievalProps_ClaspBooks.label>книги с застёжками</TB_MedievalProps_ClaspBooks.label>
+  <TB_MedievalProps_ClaspBooks.description>Две книги в коже с латунными застёжками.</TB_MedievalProps_ClaspBooks.description>
+  <TB_MedievalProps_ToyKnight.label>игрушечный рыцарь</TB_MedievalProps_ToyKnight.label>
+  <TB_MedievalProps_ToyKnight.description>Раскрашенный рыцарь на игрушечном коне.</TB_MedievalProps_ToyKnight.description>
+  <TB_MedievalProps_CandleSnuffer.label>гасильник для свечей</TB_MedievalProps_CandleSnuffer.label>
+  <TB_MedievalProps_CandleSnuffer.description>Маленький колпачок на тонкой ручке для гашения свечей.</TB_MedievalProps_CandleSnuffer.description>
+  <TB_MedievalProps_SealKit.label>набор для печатей</TB_MedievalProps_SealKit.label>
+  <TB_MedievalProps_SealKit.description>На сложенной ткани лежат печать для писем и два куска сургуча.</TB_MedievalProps_SealKit.description>
+  <TB_MedievalProps_HandMirror.label>ручное зеркало</TB_MedievalProps_HandMirror.label>
+  <TB_MedievalProps_HandMirror.description>Маленькое зеркало в латунной оправе с короткой ручкой.</TB_MedievalProps_HandMirror.description>
+  <TB_MedievalProps_BrassOilLamp.label>масляный фонарь</TB_MedievalProps_BrassOilLamp.label>
+  <TB_MedievalProps_BrassOilLamp.description>Заправляемый масляный фонарь со стеклянным колпаком. Без топлива пламя гаснет. Цвет освещения можно менять.</TB_MedievalProps_BrassOilLamp.description>
+  <TB_MedievalProps_Bookrest.label>настольная подставка для книг</TB_MedievalProps_Bookrest.label>
+  <TB_MedievalProps_Bookrest.description>Небольшая наклонная подставка с книгой в кожаном переплёте.</TB_MedievalProps_Bookrest.description>
+</LanguageData>

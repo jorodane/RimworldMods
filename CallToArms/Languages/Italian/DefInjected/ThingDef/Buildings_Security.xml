@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EmergencyAlarm.label>sirena d'emergenza</EmergencyAlarm.label>
+  <EmergencyAlarm.description>Sirena a parete che raduna i coloni in un punto nel raggio di 8 caselle.</EmergencyAlarm.description>
+  <Mini_Town_Bell.label>campanella d'allarme</Mini_Town_Bell.label>
+  <Mini_Town_Bell.description>Raduna i coloni in un punto nel raggio di 12 caselle.</Mini_Town_Bell.description>
+  <Medium_Town_Bell.label>campana d'allarme media</Medium_Town_Bell.label>
+  <Medium_Town_Bell.description>Raduna i coloni in un punto nel raggio di 25 caselle.</Medium_Town_Bell.description>
+</LanguageData>

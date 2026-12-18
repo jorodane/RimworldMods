@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- scalloped tile -->
+  <ThingDef ParentName="Roof_Linked_LeftSide">
+    <defName>ClassicRPG_LinkedRoof_DiagonalNW</defName>
+    <label>scalloped tile roof (left slope)</label>
+    <description>Overlapping rows of round-ended tiles. Step each column up one cell to the right. Place over an existing roof.</description>
+    <uiOrder>2200</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/LinkedRoof/DiagonalNW</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/LinkedRoof/DiagonalNW/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/LinkedRoof/DiagonalNW/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/LinkedRoof/DiagonalNW/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/LinkedRoof/DiagonalNW/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_BothSide">
+    <defName>ClassicRPG_LinkedRoof_Flat</defName>
+    <label>scalloped tile roof (flat)</label>
+    <description>Overlapping rows of round-ended tiles. Use this between slopes or for a broad roof. Place over an existing roof.</description>
+    <uiOrder>2201</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/LinkedRoof/Flat</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/LinkedRoof/Flat/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/LinkedRoof/Flat/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/LinkedRoof/Flat/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/LinkedRoof/Flat/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_RightSide">
+    <defName>ClassicRPG_LinkedRoof_DiagonalNE</defName>
+    <label>scalloped tile roof (right slope)</label>
+    <description>Overlapping rows of round-ended tiles. Step each column down one cell to the right. Place over an existing roof.</description>
+    <uiOrder>2202</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/LinkedRoof/DiagonalNE</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/LinkedRoof/DiagonalNE/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/LinkedRoof/DiagonalNE/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/LinkedRoof/DiagonalNE/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/LinkedRoof/DiagonalNE/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_BothSide">
+    <defName>ClassicRPG_LinkedRoof_Corner</defName>
+    <label>scalloped tile roof (pointed corner)</label>
+    <description>Overlapping rows of round-ended tiles. The peak and inner notches follow adjacent roof tiles. Place over an existing roof.</description>
+    <uiOrder>2203</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/LinkedRoof/Corner</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/LinkedRoof/Corner/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/LinkedRoof/Corner/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/LinkedRoof/Corner/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/LinkedRoof/Corner/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <!-- lapboard -->
+  <ThingDef ParentName="Roof_Linked_LeftSide">
+    <defName>ClassicRPG_Lapboard_DiagonalNW</defName>
+    <label>lapboard roof (left slope)</label>
+    <description>Long lapped boards with a deep shadow beneath each lip. Step each column up one cell to the right. Place over an existing roof.</description>
+    <uiOrder>2210</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Lapboard/DiagonalNW</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Lapboard/DiagonalNW/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Lapboard/DiagonalNW/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Lapboard/DiagonalNW/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Lapboard/DiagonalNW/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_BothSide">
+    <defName>ClassicRPG_Lapboard_Flat</defName>
+    <label>lapboard roof (flat)</label>
+    <description>Long lapped boards with a deep shadow beneath each lip. Use this between slopes or for a broad roof. Place over an existing roof.</description>
+    <uiOrder>2211</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Lapboard/Flat</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Lapboard/Flat/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Lapboard/Flat/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Lapboard/Flat/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Lapboard/Flat/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_RightSide">
+    <defName>ClassicRPG_Lapboard_DiagonalNE</defName>
+    <label>lapboard roof (right slope)</label>
+    <description>Long lapped boards with a deep shadow beneath each lip. Step each column down one cell to the right. Place over an existing roof.</description>
+    <uiOrder>2212</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Lapboard/DiagonalNE</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Lapboard/DiagonalNE/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Lapboard/DiagonalNE/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Lapboard/DiagonalNE/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Lapboard/DiagonalNE/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_BothSide">
+    <defName>ClassicRPG_Lapboard_Corner</defName>
+    <label>lapboard roof (pointed corner)</label>
+    <description>Long lapped boards with a deep shadow beneath each lip. The peak and inner notches follow adjacent roof tiles. Place over an existing roof.</description>
+    <uiOrder>2213</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Lapboard/Corner</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Lapboard/Corner/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Lapboard/Corner/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Lapboard/Corner/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Lapboard/Corner/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <!-- diamond slate -->
+  <ThingDef ParentName="Roof_Linked_LeftSide">
+    <defName>ClassicRPG_Diamond_DiagonalNW</defName>
+    <label>diamond slate roof (left slope)</label>
+    <description>Pointed slate tiles with bright bevels. Step each column up one cell to the right. Place over an existing roof.</description>
+    <uiOrder>2220</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Diamond/DiagonalNW</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Diamond/DiagonalNW/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Diamond/DiagonalNW/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Diamond/DiagonalNW/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Diamond/DiagonalNW/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_BothSide">
+    <defName>ClassicRPG_Diamond_Flat</defName>
+    <label>diamond slate roof (flat)</label>
+    <description>Pointed slate tiles with bright bevels. Use this between slopes or for a broad roof. Place over an existing roof.</description>
+    <uiOrder>2221</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Diamond/Flat</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Diamond/Flat/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Diamond/Flat/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Diamond/Flat/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Diamond/Flat/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_RightSide">
+    <defName>ClassicRPG_Diamond_DiagonalNE</defName>
+    <label>diamond slate roof (right slope)</label>
+    <description>Pointed slate tiles with bright bevels. Step each column down one cell to the right. Place over an existing roof.</description>
+    <uiOrder>2222</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Diamond/DiagonalNE</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Diamond/DiagonalNE/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Diamond/DiagonalNE/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Diamond/DiagonalNE/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Diamond/DiagonalNE/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_BothSide">
+    <defName>ClassicRPG_Diamond_Corner</defName>
+    <label>diamond slate roof (pointed corner)</label>
+    <description>Pointed slate tiles with bright bevels. The peak and inner notches follow adjacent roof tiles. Place over an existing roof.</description>
+    <uiOrder>2223</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Diamond/Corner</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Diamond/Corner/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Diamond/Corner/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Diamond/Corner/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Diamond/Corner/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_BothSide">
+    <defName>ClassicRPG_Ridge</defName>
+    <label>capped roof ridge</label>
+    <description>Lay a vertical line of caps between the two slopes above an existing roof.</description>
+    <uiOrder>2230</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Ridge</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Ridge/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Ridge/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Ridge/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Ridge/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+</Defs>

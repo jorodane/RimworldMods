@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TinyBuilderClear_Label>建築キャッシュを消去</TinyBuilderClear_Label>
+  <TinyBuilderClear_Description>誤って保存された位置情報を消去し、正しい位置に建て直せるようにします。</TinyBuilderClear_Description>
+  <TinyBuilderClear_Warning>建築キャッシュを消去しますか？ 建築予定の装飾の位置調整がリセットされる場合があります。</TinyBuilderClear_Warning>
+  <TinyBuilderClear_Complete>建築キャッシュを消去しました。</TinyBuilderClear_Complete>
+  <TinyBuilderSelect_Label>装飾を選択</TinyBuilderSelect_Label>
+  <TinyBuilderSelect_Description>カーソルのあるマス内で一番近い装飾を選びます。</TinyBuilderSelect_Description>
+  <TinyBuilderSelect_NoTinyThing>このマスに装飾はありません。</TinyBuilderSelect_NoTinyThing>
+  <TinyBuilderDeconstruct_Label>装飾を解体</TinyBuilderDeconstruct_Label>
+  <TinyBuilderDeconstruct_Description>カーソルのあるマス内で一番近い装飾を解体します。</TinyBuilderDeconstruct_Description>
+  <TinyBuilderCancel_Label>装飾の建築を中止</TinyBuilderCancel_Label>
+  <TinyBuilderCancel_Description>カーソルのあるマス内で一番近い装飾の建築を中止します。</TinyBuilderCancel_Description>
+</LanguageData>

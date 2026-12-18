@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BamHammock.label>ハンモック</BamHammock.label>
+  <BamHammock.description>木枠に心地よい布を吊るした寝床。</BamHammock.description>
+  <WoodBed.label>木製ベッド</WoodBed.label>
+  <WoodBed.description>木枠に快適なマットレスとシーツを敷いたベッド。</WoodBed.description>
+  <WoodDoubleBed.label>ダブルベッド</WoodDoubleBed.label>
+  <WoodDoubleBed.description>2人で眠れるシンプルな木製ベッド。</WoodDoubleBed.description>
+  <GoldRoyalBed.label>王族用ベッド</GoldRoyalBed.label>
+  <GoldRoyalBed.description>金の象嵌を施した貴族向けの豪華な二人用ベッド。芸術品のように美しく、寝心地も抜群です。</GoldRoyalBed.description>
+  <BamSleepingBag.label>寝袋</BamSleepingBag.label>
+  <BamSleepingBag.description>布や革で作り、毛皮を裏地に使うこともある簡易寝具。ベッドより寝心地は劣りますが、軽くて丸めやすく、キャラバンの睡眠の質を高めます。</BamSleepingBag.description>
+  <SchoolChair.label>学校の椅子</SchoolChair.label>
+  <SchoolChair.description>見栄えは良いものの座り心地は今ひとつ。食卓や作業台に使えます。</SchoolChair.description>
+  <RoundStool.label>丸椅子</RoundStool.label>
+  <RoundStool.description>食卓や作業台で使える簡素な丸椅子。あまり快適ではありません。</RoundStool.description>
+  <LinkedTable.label>連結式テーブル</LinkedTable.label>
+  <LinkedTable.description>隣とつながる食卓。椅子を置くと入植者が食事に使えます。</LinkedTable.description>
+  <LinkedCoveredTable.label>クロス付き連結テーブル</LinkedCoveredTable.label>
+  <LinkedCoveredTable.description>隣とつながる食卓。椅子を置くと入植者が食事に使えます。</LinkedCoveredTable.description>
+  <LinkedPlantPotRound.label>連結式の丸い植木鉢</LinkedPlantPotRound.label>
+  <LinkedPlantPotRound.description>隣の鉢とつながります。花を植えると周囲の人の気分が良くなります。</LinkedPlantPotRound.description>
+  <LinkedPlantPotSquare.label>連結式の角形植木鉢</LinkedPlantPotSquare.label>
+  <LinkedPlantPotSquare.description>隣の鉢とつながります。花を植えると周囲の人の気分が良くなります。</LinkedPlantPotSquare.description>
+  <ElectricFan.label>扇風機</ElectricFan.label>
+  <ElectricFan.description>電力を使って狭い範囲に風を送ります。</ElectricFan.description>
+  <SimpleStreetLamp.label>簡易街灯</SimpleStreetLamp.label>
+  <SimpleStreetLamp.description>屋外向けの控えめな明かり。</SimpleStreetLamp.description>
+  <Window.label>窓</Window.label>
+  <Window.description>壁に取り付けられる窓。</Window.description>
+</LanguageData>

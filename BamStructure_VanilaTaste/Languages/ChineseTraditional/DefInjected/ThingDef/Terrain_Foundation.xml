@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CurbStoneStraight.label>直路緣石</CurbStoneStraight.label>
+  <CurbStoneStraight.description>用於標記道路邊界的石塊。</CurbStoneStraight.description>
+  <CurbStoneCorner.label>轉角路緣石</CurbStoneCorner.label>
+  <CurbStoneCorner.description>用於標記道路邊界的石塊。</CurbStoneCorner.description>
+  <CurbStoneEdge.label>角緣石</CurbStoneEdge.label>
+  <CurbStoneEdge.description>用於標記道路邊界的石塊。</CurbStoneEdge.description>
+  <CurbStoneDoubleEdge.label>雙角路緣石</CurbStoneDoubleEdge.label>
+  <CurbStoneDoubleEdge.description>用於標記道路邊界的石塊。</CurbStoneDoubleEdge.description>
+  <CurbStoneDoubleEdgeEnd.label>雙角直路緣石</CurbStoneDoubleEdgeEnd.label>
+  <CurbStoneDoubleEdgeEnd.description>用於標記道路邊界的石塊。</CurbStoneDoubleEdgeEnd.description>
+  <CurbStoneLeftEdgeEnd.label>左角直路緣石</CurbStoneLeftEdgeEnd.label>
+  <CurbStoneLeftEdgeEnd.description>用於標記道路邊界的石塊。</CurbStoneLeftEdgeEnd.description>
+  <CurbStoneRightEdgeEnd.label>右角直路緣石</CurbStoneRightEdgeEnd.label>
+  <CurbStoneRightEdgeEnd.description>用於標記道路邊界的石塊。</CurbStoneRightEdgeEnd.description>
+  <CurbStoneTripleEdge.label>三角路緣石</CurbStoneTripleEdge.label>
+  <CurbStoneTripleEdge.description>用於標記道路邊界的石塊。</CurbStoneTripleEdge.description>
+  <CurbStoneEveryEdge.label>四角路緣石</CurbStoneEveryEdge.label>
+  <CurbStoneEveryEdge.description>用於標記道路邊界的石塊。</CurbStoneEveryEdge.description>
+  <CurbStoneSquare.label>方形路緣石</CurbStoneSquare.label>
+  <CurbStoneSquare.description>用於標記道路邊界的石塊。</CurbStoneSquare.description>
+  <CurbStoneDoubleStraight.label>雙排直路緣石</CurbStoneDoubleStraight.label>
+  <CurbStoneDoubleStraight.description>用於標記道路邊界的石塊。</CurbStoneDoubleStraight.description>
+  <CurbStoneDoubleCorner.label>雙轉角路緣石</CurbStoneDoubleCorner.label>
+  <CurbStoneDoubleCorner.description>用於標記道路邊界的石塊。</CurbStoneDoubleCorner.description>
+  <CurbStoneDoubleEnd.label>雙端路緣石</CurbStoneDoubleEnd.label>
+  <CurbStoneDoubleEnd.description>用於標記道路邊界的石塊。</CurbStoneDoubleEnd.description>
+</LanguageData>

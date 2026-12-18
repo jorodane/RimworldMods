@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_FoodProps_RationTin.label>非常食の缶詰</TB_FoodProps_RationTin.label>
+  <TB_FoodProps_RationTin.description>非常食の缶詰。回転で開けられます。</TB_FoodProps_RationTin.description>
+  <TB_FoodProps_NoodleBowl.label>麺のどんぶり</TB_FoodProps_NoodleBowl.label>
+  <TB_FoodProps_NoodleBowl.description>具材を選べる麺料理。</TB_FoodProps_NoodleBowl.description>
+  <TB_FoodProps_OpenSoupCan.label>開いたスープ缶</TB_FoodProps_OpenSoupCan.label>
+  <TB_FoodProps_OpenSoupCan.description>開封済みのトマトスープ缶。</TB_FoodProps_OpenSoupCan.description>
+  <TB_FoodProps_SaladTray.label>水耕野菜のサラダ</TB_FoodProps_SaladTray.label>
+  <TB_FoodProps_SaladTray.description>コロニーで水耕栽培した葉野菜を透明なトレーに盛りました。</TB_FoodProps_SaladTray.description>
+  <TB_FoodProps_MealBox.label>開いた弁当箱</TB_FoodProps_MealBox.label>
+  <TB_FoodProps_MealBox.description>仕切りごとにおかずを詰めた弁当箱。</TB_FoodProps_MealBox.description>
+  <TB_FoodProps_JuiceBottle.label>果汁のボトル</TB_FoodProps_JuiceBottle.label>
+  <TB_FoodProps_JuiceBottle.description>丸いジュース瓶。回転で味や残量を選べます。</TB_FoodProps_JuiceBottle.description>
+  <TB_FoodProps_PartyCupcake.label>お祝いのカップケーキ</TB_FoodProps_PartyCupcake.label>
+  <TB_FoodProps_PartyCupcake.description>濃い色の紙カップに入った、渦巻き状のアイシングをのせたケーキ。</TB_FoodProps_PartyCupcake.description>
+  <TB_FoodProps_TableWaterCarafe.label>卓上の水差し</TB_FoodProps_TableWaterCarafe.label>
+  <TB_FoodProps_TableWaterCarafe.description>青い栓が付いた小さな飲料水の瓶。</TB_FoodProps_TableWaterCarafe.description>
+  <TB_FoodProps_PotatoSack.label>ジャガイモの袋</TB_FoodProps_PotatoSack.label>
+  <TB_FoodProps_PotatoSack.description>貯蔵庫用の小さなジャガイモ袋。</TB_FoodProps_PotatoSack.description>
+  <TB_FoodProps_PickledBerries.label>ベリーの保存瓶</TB_FoodProps_PickledBerries.label>
+  <TB_FoodProps_PickledBerries.description>金属のふたが付いたベリーの保存瓶。</TB_FoodProps_PickledBerries.description>
+  <TB_FoodProps_PopcornBowl.label>ポップコーンの器</TB_FoodProps_PopcornBowl.label>
+  <TB_FoodProps_PopcornBowl.description>映画のお供のポップコーン。回転で量が変わります。</TB_FoodProps_PopcornBowl.description>
+  <TB_FoodProps_ToastBites.label>ひと口トースト</TB_FoodProps_ToastBites.label>
+  <TB_FoodProps_ToastBites.description>トレーに並べた小さなトースト。回転で量が変わります。</TB_FoodProps_ToastBites.description>
+  <TB_FoodProps_HerbalTea.label>ハーブティー</TB_FoodProps_HerbalTea.label>
+  <TB_FoodProps_HerbalTea.description>カップと受け皿。回転で飾りを変えたり空にしたりできます。</TB_FoodProps_HerbalTea.description>
+</LanguageData>

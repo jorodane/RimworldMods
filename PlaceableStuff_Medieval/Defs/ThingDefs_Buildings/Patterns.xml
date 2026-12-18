@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="TinyBase_Asc" Name="TB_MedievalProps_RushRugBase" Abstract="true">
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <altitudeLayer>FloorCoverings</altitudeLayer>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.93945,0.93945)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>0.965423</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>162</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>1.24</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>4</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_RushRugBase">
+    <defName>TB_MedievalProps_RushRug</defName>
+    <label>plain braided mat</label>
+    <description>An oval mat made from braided strips. The weave keeps its pattern when rotated.</description>
+    <uiOrder>219</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/RushRug</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_RushRugBase">
+    <defName>TB_MedievalProps_RushRugRing</defName>
+    <label>braided mat with a brown ring</label>
+    <description>An oval mat made from braided strips. The weave keeps its pattern when rotated.</description>
+    <uiOrder>220</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/RushRugRing</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_RushRugBase">
+    <defName>TB_MedievalProps_RushRugDoubleRing</defName>
+    <label>braided mat with blue rings</label>
+    <description>An oval mat made from braided strips. The weave keeps its pattern when rotated.</description>
+    <uiOrder>221</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/RushRugDoubleRing</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_RushRugBase">
+    <defName>TB_MedievalProps_RushRugDiamond</defName>
+    <label>diamond braided mat</label>
+    <description>An oval mat made from braided strips. The weave keeps its pattern when rotated.</description>
+    <uiOrder>222</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/RushRugDiamond</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_RushRugBase">
+    <defName>TB_MedievalProps_RushRugSun</defName>
+    <label>sunburst braided mat</label>
+    <description>An oval mat made from braided strips. The weave keeps its pattern when rotated.</description>
+    <uiOrder>223</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/RushRugSun</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc" Name="TB_MedievalProps_OpenLedgerBase" Abstract="true">
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.476112,0.476112)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.904967</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <costList>
+      <WoodLog>2</WoodLog>
+    </costList>
+    <statBases>
+      <WorkToBuild>130</WorkToBuild>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Mass>0.87</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Leathery</li>
+      <li>Fabric</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_OpenLedgerBase">
+    <defName>TB_MedievalProps_OpenLedger</defName>
+    <label>blank ledger</label>
+    <description>A bound ledger left open on the desk. Turn the book to face the reader.</description>
+    <uiOrder>224</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/OpenLedger</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_OpenLedgerBase">
+    <defName>TB_MedievalProps_OpenLedgerRibbon</defName>
+    <label>ledger with a bookmark</label>
+    <description>A bound ledger left open on the desk. Turn the book to face the reader.</description>
+    <uiOrder>225</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/OpenLedgerRibbon</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_OpenLedgerBase">
+    <defName>TB_MedievalProps_OpenLedgerHerb</defName>
+    <label>ledger with a pressed herb</label>
+    <description>A bound ledger left open on the desk. Turn the book to face the reader.</description>
+    <uiOrder>226</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/OpenLedgerHerb</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_OpenLedgerBase">
+    <defName>TB_MedievalProps_OpenLedgerMap</defName>
+    <label>ledger with a map</label>
+    <description>A bound ledger left open on the desk. Turn the book to face the reader.</description>
+    <uiOrder>227</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/OpenLedgerMap</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_OpenLedgerBase">
+    <defName>TB_MedievalProps_OpenLedgerTally</defName>
+    <label>ledger with tally marks</label>
+    <description>A bound ledger left open on the desk. Turn the book to face the reader.</description>
+    <uiOrder>228</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Workshop/OpenLedgerTally</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TinyBase_Asc" Name="TB_MedievalProps_DinnerClothBase" Abstract="true">
+    <designationCategory>TB_MedievalDecor</designationCategory>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.804404,0.804404)</drawSize>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <uiIconScale>1.127532</uiIconScale>
+    <uiIconOffset>(0,-0.06)</uiIconOffset>
+    <statBases>
+      <WorkToBuild>165</WorkToBuild>
+      <MaxHitPoints>65</MaxHitPoints>
+      <Mass>1.27</Mass>
+      <Flammability>0.9</Flammability>
+    </statBases>
+    <costStuffCount>4</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_DinnerClothBase">
+    <defName>TB_MedievalProps_DinnerCloth</defName>
+    <label>leaf border tablecloth</label>
+    <description>A square tablecloth with a hand-stitched pattern. The embroidery turns with the cloth.</description>
+    <uiOrder>229</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/DinnerCloth</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_DinnerClothBase">
+    <defName>TB_MedievalProps_DinnerClothLavender</defName>
+    <label>lavender tablecloth</label>
+    <description>A square tablecloth with a hand-stitched pattern. The embroidery turns with the cloth.</description>
+    <uiOrder>230</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/DinnerClothLavender</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_DinnerClothBase">
+    <defName>TB_MedievalProps_DinnerClothZigzag</defName>
+    <label>zigzag tablecloth</label>
+    <description>A square tablecloth with a hand-stitched pattern. The embroidery turns with the cloth.</description>
+    <uiOrder>231</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/DinnerClothZigzag</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_DinnerClothBase">
+    <defName>TB_MedievalProps_DinnerClothSun</defName>
+    <label>sun and daisies tablecloth</label>
+    <description>A square tablecloth with a hand-stitched pattern. The embroidery turns with the cloth.</description>
+    <uiOrder>232</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/DinnerClothSun</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="TB_MedievalProps_DinnerClothBase">
+    <defName>TB_MedievalProps_DinnerClothStars</defName>
+    <label>star border tablecloth</label>
+    <description>A square tablecloth with a hand-stitched pattern. The embroidery turns with the cloth.</description>
+    <uiOrder>233</uiOrder>
+    <graphicData>
+      <texPath>TinyBuilder_MedievalProps/Hall/DinnerClothStars</texPath>
+    </graphicData>
+  </ThingDef>
+</Defs>

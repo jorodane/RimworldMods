@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <!-- Wall Side -->
+  <ThingDef ParentName="Roof_WallSideBase" Name="Roof_WallSide">
+    <defName>Roof_WallSide</defName>
+    <label>wall side</label>
+    <graphicData>
+      <texPath>Things/Building/Roof/Roof_WallSide</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/Roof_WallSide/WallSmooth_MenuIcon</uiIconPath>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/Roof_WallSide/WallPlanks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/Roof_WallSide/WallBricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+  </ThingDef>
+  
+  <!-- Wall Side Decoration -->
+  <ThingDef ParentName="RoofDecorationBase" Name="Window_WallSide">
+    <defName>Window_WallSide</defName>
+    <label>window (wall side)</label>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Building/Roof/Window_WallSide</texPath>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <costStuffCount>10</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconOffset>(0, -0.15)</uiIconOffset>
+    <uiIconScale>0.75</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="Window_WallSide" Name="WindowFrame_WallSide">
+    <defName>WindowFrame_WallSide</defName>
+    <label>windowframe (wall side)</label>
+    <graphicData>
+      <texPath>Things/Building/Roof/WindowFrame_WallSide</texPath>
+    </graphicData>
+  </ThingDef>
+</Defs>

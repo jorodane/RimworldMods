@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Placeable Stuff: Mechs</name>
+  <author>BamMalTing</author>
+  <packageId>bammalting.placeablestuff.mechs</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>bammalting.freeplacementsystem</packageId>
+      <displayName>Free Placement System</displayName>
+	  <steamWorkshopUrl>steam://url/CommunityFilePage/3858097732</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>bammalting.freeplacementsystem</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>bammalting.bamstructure</li>
+  </incompatibleWith>
+  <description>Thirty workshop and colony decorations, including tools, portable electronics and three lights with adjustable colors. Choose a design in the Colony decor tab, then pick a material. Rotate wall fixtures towards the room. Requires Free Placement System.</description>
+</ModMetaData>

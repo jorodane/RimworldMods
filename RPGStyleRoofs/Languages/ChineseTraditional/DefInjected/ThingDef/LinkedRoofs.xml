@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_LinkedRoof_DiagonalNW.label>魚鱗瓦屋頂（左坡）</ClassicRPG_LinkedRoof_DiagonalNW.label>
+  <ClassicRPG_LinkedRoof_DiagonalNW.description>圓頭瓦片層層搭接。向右每列升高一格。鋪在已有的屋頂上。</ClassicRPG_LinkedRoof_DiagonalNW.description>
+  <ClassicRPG_LinkedRoof_Flat.label>魚鱗瓦屋頂（平面）</ClassicRPG_LinkedRoof_Flat.label>
+  <ClassicRPG_LinkedRoof_Flat.description>圓頭瓦片層層搭接。放在兩坡之間，也可鋪成寬闊的平頂。鋪在已有的屋頂上。</ClassicRPG_LinkedRoof_Flat.description>
+  <ClassicRPG_LinkedRoof_DiagonalNE.label>魚鱗瓦屋頂（右坡）</ClassicRPG_LinkedRoof_DiagonalNE.label>
+  <ClassicRPG_LinkedRoof_DiagonalNE.description>圓頭瓦片層層搭接。向右每列降低一格。鋪在已有的屋頂上。</ClassicRPG_LinkedRoof_DiagonalNE.description>
+  <ClassicRPG_LinkedRoof_Corner.label>魚鱗瓦屋頂（尖角）</ClassicRPG_LinkedRoof_Corner.label>
+  <ClassicRPG_LinkedRoof_Corner.description>圓頭瓦片層層搭接。頂尖和內凹處會隨相鄰屋面自動銜接。鋪在已有的屋頂上。</ClassicRPG_LinkedRoof_Corner.description>
+  <ClassicRPG_Lapboard_DiagonalNW.label>疊板屋頂（左坡）</ClassicRPG_Lapboard_DiagonalNW.label>
+  <ClassicRPG_Lapboard_DiagonalNW.description>長木板層層搭接，板沿下有深色陰影。向右每列升高一格。鋪在已有的屋頂上。</ClassicRPG_Lapboard_DiagonalNW.description>
+  <ClassicRPG_Lapboard_Flat.label>疊板屋頂（平面）</ClassicRPG_Lapboard_Flat.label>
+  <ClassicRPG_Lapboard_Flat.description>長木板層層搭接，板沿下有深色陰影。放在兩坡之間，也可鋪成寬闊的平頂。鋪在已有的屋頂上。</ClassicRPG_Lapboard_Flat.description>
+  <ClassicRPG_Lapboard_DiagonalNE.label>疊板屋頂（右坡）</ClassicRPG_Lapboard_DiagonalNE.label>
+  <ClassicRPG_Lapboard_DiagonalNE.description>長木板層層搭接，板沿下有深色陰影。向右每列降低一格。鋪在已有的屋頂上。</ClassicRPG_Lapboard_DiagonalNE.description>
+  <ClassicRPG_Lapboard_Corner.label>疊板屋頂（尖角）</ClassicRPG_Lapboard_Corner.label>
+  <ClassicRPG_Lapboard_Corner.description>長木板層層搭接，板沿下有深色陰影。頂尖和內凹處會隨相鄰屋面自動銜接。鋪在已有的屋頂上。</ClassicRPG_Lapboard_Corner.description>
+  <ClassicRPG_Diamond_DiagonalNW.label>菱形石板屋頂（左坡）</ClassicRPG_Diamond_DiagonalNW.label>
+  <ClassicRPG_Diamond_DiagonalNW.description>尖角石板配有明亮的斜邊。向右每列升高一格。鋪在已有的屋頂上。</ClassicRPG_Diamond_DiagonalNW.description>
+  <ClassicRPG_Diamond_Flat.label>菱形石板屋頂（平面）</ClassicRPG_Diamond_Flat.label>
+  <ClassicRPG_Diamond_Flat.description>尖角石板配有明亮的斜邊。放在兩坡之間，也可鋪成寬闊的平頂。鋪在已有的屋頂上。</ClassicRPG_Diamond_Flat.description>
+  <ClassicRPG_Diamond_DiagonalNE.label>菱形石板屋頂（右坡）</ClassicRPG_Diamond_DiagonalNE.label>
+  <ClassicRPG_Diamond_DiagonalNE.description>尖角石板配有明亮的斜邊。向右每列降低一格。鋪在已有的屋頂上。</ClassicRPG_Diamond_DiagonalNE.description>
+  <ClassicRPG_Diamond_Corner.label>菱形石板屋頂（尖角）</ClassicRPG_Diamond_Corner.label>
+  <ClassicRPG_Diamond_Corner.description>尖角石板配有明亮的斜邊。頂尖和內凹處會隨相鄰屋面自動銜接。鋪在已有的屋頂上。</ClassicRPG_Diamond_Corner.description>
+  <ClassicRPG_Ridge.label>包邊屋脊</ClassicRPG_Ridge.label>
+  <ClassicRPG_Ridge.description>在已有屋頂的兩坡之間，沿縱向鋪一列脊瓦。</ClassicRPG_Ridge.description>
+</LanguageData>

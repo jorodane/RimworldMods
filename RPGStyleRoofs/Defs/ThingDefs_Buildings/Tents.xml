@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="Roof_Linked_LeftSide">
+    <defName>ClassicRPG_MarketCanvas_DiagonalNW</defName>
+    <label>striped market tent (left slope)</label>
+    <description>Broad stripes meet in a chevron. Step each column up one cell to the right. Build over an existing roof. Use a second material on matching tent linings to recolor the white band.</description>
+    <uiOrder>2240</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Market/DiagonalNW</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Market/DiagonalNW/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Market/DiagonalNW/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Market/DiagonalNW/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Tents/Market/DiagonalNW/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_BothSide">
+    <defName>ClassicRPG_MarketCanvas_Flat</defName>
+    <label>striped market tent (flat)</label>
+    <description>Broad stripes meet in a chevron. Join the slopes with a flat strip of any width. Build over an existing roof. Use a second material on matching tent linings to recolor the white band.</description>
+    <uiOrder>2241</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Market/Flat</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Market/Flat/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Market/Flat/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Market/Flat/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Tents/Market/Flat/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_RightSide">
+    <defName>ClassicRPG_MarketCanvas_DiagonalNE</defName>
+    <label>striped market tent (right slope)</label>
+    <description>Broad stripes meet in a chevron. Step each column down one cell to the right. Build over an existing roof. Use a second material on matching tent linings to recolor the white band.</description>
+    <uiOrder>2242</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Market/DiagonalNE</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Market/DiagonalNE/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Market/DiagonalNE/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Market/DiagonalNE/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Tents/Market/DiagonalNE/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_BothSide">
+    <defName>ClassicRPG_MarketCanvas_Corner</defName>
+    <label>striped market tent (pointed corner)</label>
+    <description>Broad stripes meet in a chevron. Use a single point for a peak. Its outline follows adjacent roof sections. Build over an existing roof. Use a second material on matching tent linings to recolor the white band.</description>
+    <uiOrder>2243</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Market/Corner</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Market/Corner/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Market/Corner/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Market/Corner/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Tents/Market/Corner/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_LeftSide">
+    <defName>ClassicRPG_FestivalCanvas_DiagonalNW</defName>
+    <label>embroidered festival tent (left slope)</label>
+    <description>Diamond embroidery and a braided edge. Step each column up one cell to the right. Build over an existing roof. Use a second material on matching tent linings to recolor the white band.</description>
+    <uiOrder>2250</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Festival/DiagonalNW</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Festival/DiagonalNW/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Festival/DiagonalNW/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Festival/DiagonalNW/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Tents/Festival/DiagonalNW/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_BothSide">
+    <defName>ClassicRPG_FestivalCanvas_Flat</defName>
+    <label>embroidered festival tent (flat)</label>
+    <description>Diamond embroidery and a braided edge. Join the slopes with a flat strip of any width. Build over an existing roof. Use a second material on matching tent linings to recolor the white band.</description>
+    <uiOrder>2251</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Festival/Flat</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Festival/Flat/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Festival/Flat/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Festival/Flat/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Tents/Festival/Flat/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_RightSide">
+    <defName>ClassicRPG_FestivalCanvas_DiagonalNE</defName>
+    <label>embroidered festival tent (right slope)</label>
+    <description>Diamond embroidery and a braided edge. Step each column down one cell to the right. Build over an existing roof. Use a second material on matching tent linings to recolor the white band.</description>
+    <uiOrder>2252</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Festival/DiagonalNE</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Festival/DiagonalNE/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Festival/DiagonalNE/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Festival/DiagonalNE/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Tents/Festival/DiagonalNE/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_Linked_BothSide">
+    <defName>ClassicRPG_FestivalCanvas_Corner</defName>
+    <label>embroidered festival tent (pointed corner)</label>
+    <description>Diamond embroidery and a braided edge. Use a single point for a peak. Its outline follows adjacent roof sections. Build over an existing roof. Use a second material on matching tent linings to recolor the white band.</description>
+    <uiOrder>2253</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Festival/Corner</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Festival/Corner/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Festival/Corner/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/Festival/Corner/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Tents/Festival/Corner/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="Roof_WallSideBase">
+    <defName>ClassicRPG_PavilionCloth</defName>
+    <label>pleated tent front</label>
+    <description>Pleated canvas for the space beneath the front slopes. Place a row across the opening above the posts and fill the gable. Decorative only. Requires an existing roof.</description>
+    <uiOrder>1155</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/PavilionCloth</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/PavilionCloth/Smooth_MenuIcon</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+    <uiIconPathsStuff>
+      <li>
+        <appearance>Planks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/PavilionCloth/Planks_MenuIcon</iconPath>
+      </li>
+      <li>
+        <appearance>Bricks</appearance>
+        <iconPath>Things/Building/Roof/ClassicRPG/Tents/PavilionCloth/Bricks_MenuIcon</iconPath>
+      </li>
+    </uiIconPathsStuff>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Tents/PavilionCloth/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_PavilionPole</defName>
+    <label>tent pole</label>
+    <description>Set a pair of decorative poles under the eaves, leaving one cell between them for a garland. Rotate for iron bands, a spiral wrap, carved wood or gilded trim. Provides no roof support.</description>
+    <uiOrder>7120</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Details/PavilionPole</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2.2,2.2)</drawSize>
+      <drawOffset>(0,0.2,0)</drawOffset>
+    </graphicData>
+    <costStuffCount>3</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Details/PavilionPole_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_Tieback</defName>
+    <label>tied tent curtain</label>
+    <description>Hang the rod just below the tent front. Rotate for plain left (S), plain right (W), fringed left (N) or fringed right (E).</description>
+    <uiOrder>7121</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Details/Tieback</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2.2,2.2)</drawSize>
+      <drawOffset>(0,0.2,0)</drawOffset>
+    </graphicData>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Details/Tieback_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_Festoon</defName>
+    <label>tent garland</label>
+    <description>Place in the single gap between two poles in the same row. Rotate for pennants, lanterns, tassels or flowers. The lanterns are decorative.</description>
+    <uiOrder>7122</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Details/Festoon</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2.6,2.6)</drawSize>
+      <drawOffset>(0,0.2,0.5)</drawOffset>
+    </graphicData>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Details/Festoon_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_Finial</defName>
+    <label>tent finial flag</label>
+    <description>Set on the back edge. At a peak between two cells use S in the right cell or W in the left. On a flat roof choose a centered sun flag (N) or streamers (E).</description>
+    <uiOrder>7123</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Details/Finial</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2,2)</drawSize>
+      <drawOffset>(0,0.2,0.5)</drawOffset>
+    </graphicData>
+    <costStuffCount>2</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Details/Finial_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_Valance</defName>
+    <label>tent valance</label>
+    <description>Line up sections across the tent front. Rotate for scallops, points, tassels or embroidered diamonds.</description>
+    <uiOrder>7124</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Details/Valance</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1,1)</drawSize>
+      <drawOffset>(0,0.2,0)</drawOffset>
+    </graphicData>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Details/Valance_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_MarketBand</defName>
+    <label>market lining (panel)</label>
+    <description>Choose a second material to cover the white stripe of the striped market tent. Rotate for a flat panel (S), full left slope (W), single peak (N) or full right slope (E). Uses the roof decoration slot.</description>
+    <uiOrder>7125</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Details/MarketBand</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1,1)</drawSize>
+      <drawOffset>(0,0.16,0)</drawOffset>
+    </graphicData>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Details/MarketBand_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_MarketTip</defName>
+    <label>market lining (ends)</label>
+    <description>Choose a second material to cover the white stripe of the striped market tent. Fit to a triangular end. Rotate for left back (S), left front (W), right back (N) or right front (E). Uses the roof decoration slot.</description>
+    <uiOrder>7126</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Details/MarketTip</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1,1)</drawSize>
+      <drawOffset>(0,0.16,0)</drawOffset>
+    </graphicData>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Details/MarketTip_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_FestivalBand</defName>
+    <label>festival lining (panel)</label>
+    <description>Choose a second material to cover the white stripe of the embroidered festival tent. Rotate for a flat panel (S), full left slope (W), single peak (N) or full right slope (E). Uses the roof decoration slot.</description>
+    <uiOrder>7127</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Details/FestivalBand</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1,1)</drawSize>
+      <drawOffset>(0,0.16,0)</drawOffset>
+    </graphicData>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Details/FestivalBand_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+  <ThingDef ParentName="RoofDecorationBase">
+    <defName>ClassicRPG_FestivalTip</defName>
+    <label>festival lining (ends)</label>
+    <description>Choose a second material to cover the white stripe of the embroidered festival tent. Fit to a triangular end. Rotate for left back (S), left front (W), right back (N) or right front (E). Uses the roof decoration slot.</description>
+    <uiOrder>7128</uiOrder>
+    <graphicData>
+      <graphicClass>RoofsOnRoofs.Graphic_Multi_MultiColored</graphicClass>
+      <texPath>Things/Building/Roof/ClassicRPG/Tents/Details/FestivalTip</texPath>
+      <shaderType>CutoutComplex</shaderType>
+      <drawRotated>false</drawRotated>
+      <drawSize>(1,1)</drawSize>
+      <drawOffset>(0,0.16,0)</drawOffset>
+    </graphicData>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Stony</li>
+      <li>Metallic</li>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Tents/Details/FestivalTip_south</uiIconPath>
+    <uiIconScale>0.88</uiIconScale>
+  </ThingDef>
+</Defs>

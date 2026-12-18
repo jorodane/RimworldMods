@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ClassicRPG_MarketCanvas_DiagonalNW.label>縞柄の市場テント（左勾配）</ClassicRPG_MarketCanvas_DiagonalNW.label>
+  <ClassicRPG_MarketCanvas_DiagonalNW.description>太い縞が山形に合わさる天幕。右に1列進むごとに1マス上げます。既存の屋根の上に設置します。対応する裏布を別の素材で作ると白い縞の色を変えられます。</ClassicRPG_MarketCanvas_DiagonalNW.description>
+  <ClassicRPG_MarketCanvas_Flat.label>縞柄の市場テント（平面）</ClassicRPG_MarketCanvas_Flat.label>
+  <ClassicRPG_MarketCanvas_Flat.description>太い縞が山形に合わさる天幕。好きな幅の平面で左右の勾配をつなぎます。既存の屋根の上に設置します。対応する裏布を別の素材で作ると白い縞の色を変えられます。</ClassicRPG_MarketCanvas_Flat.description>
+  <ClassicRPG_MarketCanvas_DiagonalNE.label>縞柄の市場テント（右勾配）</ClassicRPG_MarketCanvas_DiagonalNE.label>
+  <ClassicRPG_MarketCanvas_DiagonalNE.description>太い縞が山形に合わさる天幕。右に1列進むごとに1マス下げます。既存の屋根の上に設置します。対応する裏布を別の素材で作ると白い縞の色を変えられます。</ClassicRPG_MarketCanvas_DiagonalNE.description>
+  <ClassicRPG_MarketCanvas_Corner.label>縞柄の市場テント（頂点）</ClassicRPG_MarketCanvas_Corner.label>
+  <ClassicRPG_MarketCanvas_Corner.description>太い縞が山形に合わさる天幕。1マスで頂点を作ります。輪郭は隣の屋根に合わせて変化します。既存の屋根の上に設置します。対応する裏布を別の素材で作ると白い縞の色を変えられます。</ClassicRPG_MarketCanvas_Corner.description>
+  <ClassicRPG_FestivalCanvas_DiagonalNW.label>刺繍入りの祭りテント（左勾配）</ClassicRPG_FestivalCanvas_DiagonalNW.label>
+  <ClassicRPG_FestivalCanvas_DiagonalNW.description>ひし形の刺繍と組みひもの縁飾り。右に1列進むごとに1マス上げます。既存の屋根の上に設置します。対応する裏布を別の素材で作ると白い縞の色を変えられます。</ClassicRPG_FestivalCanvas_DiagonalNW.description>
+  <ClassicRPG_FestivalCanvas_Flat.label>刺繍入りの祭りテント（平面）</ClassicRPG_FestivalCanvas_Flat.label>
+  <ClassicRPG_FestivalCanvas_Flat.description>ひし形の刺繍と組みひもの縁飾り。好きな幅の平面で左右の勾配をつなぎます。既存の屋根の上に設置します。対応する裏布を別の素材で作ると白い縞の色を変えられます。</ClassicRPG_FestivalCanvas_Flat.description>
+  <ClassicRPG_FestivalCanvas_DiagonalNE.label>刺繍入りの祭りテント（右勾配）</ClassicRPG_FestivalCanvas_DiagonalNE.label>
+  <ClassicRPG_FestivalCanvas_DiagonalNE.description>ひし形の刺繍と組みひもの縁飾り。右に1列進むごとに1マス下げます。既存の屋根の上に設置します。対応する裏布を別の素材で作ると白い縞の色を変えられます。</ClassicRPG_FestivalCanvas_DiagonalNE.description>
+  <ClassicRPG_FestivalCanvas_Corner.label>刺繍入りの祭りテント（頂点）</ClassicRPG_FestivalCanvas_Corner.label>
+  <ClassicRPG_FestivalCanvas_Corner.description>ひし形の刺繍と組みひもの縁飾り。1マスで頂点を作ります。輪郭は隣の屋根に合わせて変化します。既存の屋根の上に設置します。対応する裏布を別の素材で作ると白い縞の色を変えられます。</ClassicRPG_FestivalCanvas_Corner.description>
+  <ClassicRPG_PavilionCloth.label>ひだ付きの天幕前面</ClassicRPG_PavilionCloth.label>
+  <ClassicRPG_PavilionCloth.description>正面の両勾配の下を埋めるひだ付きの布。支柱の上に横一列に並べて妻面を埋めます。装飾用で、既存の屋根が必要です。</ClassicRPG_PavilionCloth.description>
+  <ClassicRPG_PavilionPole.label>テントの支柱</ClassicRPG_PavilionPole.label>
+  <ClassicRPG_PavilionPole.description>軒下に2本置き、飾り用に間を1マス空けます。回転で鉄の輪、らせん巻き、木彫り、金縁を選びます。屋根は支えません。</ClassicRPG_PavilionPole.description>
+  <ClassicRPG_Tieback.label>結んだ天幕カーテン</ClassicRPG_Tieback.label>
+  <ClassicRPG_Tieback.description>前面の布のすぐ下に棒を掛けます。回転で無地の左（南）と右（西）、房付きの左（北）と右（東）を選びます。</ClassicRPG_Tieback.description>
+  <ClassicRPG_Festoon.label>テントのガーランド</ClassicRPG_Festoon.label>
+  <ClassicRPG_Festoon.description>同じ列の支柱2本の間の1マスに設置します。回転で旗、ランタン、房、花を選べます。ランタンは装飾用です。</ClassicRPG_Festoon.description>
+  <ClassicRPG_Finial.label>テントの頂上旗</ClassicRPG_Finial.label>
+  <ClassicRPG_Finial.description>奥の縁に置きます。頂点がマスの境なら右側で南向き、左側で西向き。平面では中央の太陽旗（北）か吹き流し（東）を選びます。</ClassicRPG_Finial.description>
+  <ClassicRPG_Valance.label>テントの垂れ飾り</ClassicRPG_Valance.label>
+  <ClassicRPG_Valance.description>テント前面に並べます。回転で波形、山形、房、ひし形の刺繍を選びます。</ClassicRPG_Valance.description>
+  <ClassicRPG_MarketBand.label>市場テントの裏布（面）</ClassicRPG_MarketBand.label>
+  <ClassicRPG_MarketBand.description>別の素材で市場テントの白い縞を覆います。回転で平面（南）、左勾配全体（西）、単独の頂点（北）、右勾配全体（東）を選びます。屋根飾りの枠を使います。</ClassicRPG_MarketBand.description>
+  <ClassicRPG_MarketTip.label>市場テントの裏布（端）</ClassicRPG_MarketTip.label>
+  <ClassicRPG_MarketTip.description>別の素材で市場テントの白い縞を覆います。三角の端用。回転で左奥（南）、左手前（西）、右奥（北）、右手前（東）を選びます。屋根飾りの枠を使います。</ClassicRPG_MarketTip.description>
+  <ClassicRPG_FestivalBand.label>祭りテントの裏布（面）</ClassicRPG_FestivalBand.label>
+  <ClassicRPG_FestivalBand.description>別の素材で祭りテントの白い縞を覆います。回転で平面（南）、左勾配全体（西）、単独の頂点（北）、右勾配全体（東）を選びます。屋根飾りの枠を使います。</ClassicRPG_FestivalBand.description>
+  <ClassicRPG_FestivalTip.label>祭りテントの裏布（端）</ClassicRPG_FestivalTip.label>
+  <ClassicRPG_FestivalTip.description>別の素材で祭りテントの白い縞を覆います。三角の端用。回転で左奥（南）、左手前（西）、右奥（北）、右手前（東）を選びます。屋根飾りの枠を使います。</ClassicRPG_FestivalTip.description>
+</LanguageData>

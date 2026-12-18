@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_WorkshopStool.label>taburete de polímero</TB_ColonyProps_WorkshopStool.label>
+  <TB_ColonyProps_WorkshopStool.description>Taburete de asiento azul con tres patas gruesas.</TB_ColonyProps_WorkshopStool.description>
+  <TB_ColonyProps_SupplyTote.label>caja de suministros con cierre</TB_ColonyProps_SupplyTote.label>
+  <TB_ColonyProps_SupplyTote.description>Caja verde agua con hebilla amarilla y asas empotradas.</TB_ColonyProps_SupplyTote.description>
+  <TB_ColonyProps_DrainCover.label>rejilla de desagüe</TB_ColonyProps_DrainCover.label>
+  <TB_ColonyProps_DrainCover.description>Rejilla plana de acero con tornillos empotrados.</TB_ColonyProps_DrainCover.description>
+</LanguageData>

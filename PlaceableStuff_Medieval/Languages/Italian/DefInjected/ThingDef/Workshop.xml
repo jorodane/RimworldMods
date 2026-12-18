@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_MedievalProps_SewingBasket.label>cestino da cucito</TB_MedievalProps_SewingBasket.label>
+  <TB_MedievalProps_SewingBasket.description>Cesto basso per tenere a portata di mano filo e accessori da cucito.</TB_MedievalProps_SewingBasket.description>
+  <TB_MedievalProps_ThreadBobbin.label>rocchetto di filo</TB_MedievalProps_ThreadBobbin.label>
+  <TB_MedievalProps_ThreadBobbin.description>Ruota il rocchetto per scegliere colore e quantità del filo.</TB_MedievalProps_ThreadBobbin.description>
+  <TB_MedievalProps_TailorShears.label>forbici da sarto</TB_MedievalProps_TailorShears.label>
+  <TB_MedievalProps_TailorShears.description>Pesanti forbici di ferro con anelli larghi per usarle con i guanti.</TB_MedievalProps_TailorShears.description>
+  <TB_MedievalProps_ShoeLast.label>forma da calzolaio</TB_MedievalProps_ShoeLast.label>
+  <TB_MedievalProps_ShoeLast.description>Stampo a forma di piede per fabbricare scarpe.</TB_MedievalProps_ShoeLast.description>
+  <TB_MedievalProps_ApprenticeSlate.label>lavagna con tacche</TB_MedievalProps_ApprenticeSlate.label>
+  <TB_MedievalProps_ApprenticeSlate.description>Lavagna con cornice sottile e disegno a gesso. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_ApprenticeSlate.description>
+  <TB_MedievalProps_ApprenticeSlateBread.label>lavagna del forno</TB_MedievalProps_ApprenticeSlateBread.label>
+  <TB_MedievalProps_ApprenticeSlateBread.description>Lavagna con cornice sottile e disegno a gesso. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_ApprenticeSlateBread.description>
+  <TB_MedievalProps_ApprenticeSlateFlower.label>lavagna con fiore</TB_MedievalProps_ApprenticeSlateFlower.label>
+  <TB_MedievalProps_ApprenticeSlateFlower.description>Lavagna con cornice sottile e disegno a gesso. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_ApprenticeSlateFlower.description>
+  <TB_MedievalProps_ApprenticeSlateSun.label>lavagna con alba</TB_MedievalProps_ApprenticeSlateSun.label>
+  <TB_MedievalProps_ApprenticeSlateSun.description>Lavagna con cornice sottile e disegno a gesso. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_ApprenticeSlateSun.description>
+  <TB_MedievalProps_TiedParchment.label>pergamene legate</TB_MedievalProps_TiedParchment.label>
+  <TB_MedievalProps_TiedParchment.description>Fogli piegati e legati con uno spago.</TB_MedievalProps_TiedParchment.description>
+  <TB_MedievalProps_Inkwell.label>penna e calamaio</TB_MedievalProps_Inkwell.label>
+  <TB_MedievalProps_Inkwell.description>Un calamaio con penne pronte per scrivere.</TB_MedievalProps_Inkwell.description>
+  <TB_MedievalProps_Mortar.label>mortaio e pestello</TB_MedievalProps_Mortar.label>
+  <TB_MedievalProps_Mortar.description>Mortaio basso di pietra per pestare spezie ed erbe.</TB_MedievalProps_Mortar.description>
+  <TB_MedievalProps_SeedJar.label>vaso per semi</TB_MedievalProps_SeedJar.label>
+  <TB_MedievalProps_SeedJar.description>Vaso smaltato per conservare i semi.</TB_MedievalProps_SeedJar.description>
+  <TB_MedievalProps_CooperMallet.label>mazzuolo da bottaio</TB_MedievalProps_CooperMallet.label>
+  <TB_MedievalProps_CooperMallet.description>Mazzuolo per assestare le doghe e i cerchi delle botti.</TB_MedievalProps_CooperMallet.description>
+  <TB_MedievalProps_ToyBlocks.label>costruzioni</TB_MedievalProps_ToyBlocks.label>
+  <TB_MedievalProps_ToyBlocks.description>Blocchi per costruire piccole torri e portali.</TB_MedievalProps_ToyBlocks.description>
+  <TB_MedievalProps_MerchantScales.label>bilancia del mercante</TB_MedievalProps_MerchantScales.label>
+  <TB_MedievalProps_MerchantScales.description>Bilancia da tavolo. Ruota per cambiare il carico sui piatti.</TB_MedievalProps_MerchantScales.description>
+  <TB_MedievalProps_CopperKettle.label>bollitore</TB_MedievalProps_CopperKettle.label>
+  <TB_MedievalProps_CopperKettle.description>Bollitore basso con manico ad arco.</TB_MedievalProps_CopperKettle.description>
+  <TB_MedievalProps_WorkshopHooks.label>barra con spazzola e pinze</TB_MedievalProps_WorkshopHooks.label>
+  <TB_MedievalProps_WorkshopHooks.description>Barra a parete per gli attrezzi dell'officina. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_WorkshopHooks.description>
+  <TB_MedievalProps_WorkshopHooksMallet.label>barra con mazzuolo e pinze</TB_MedievalProps_WorkshopHooksMallet.label>
+  <TB_MedievalProps_WorkshopHooksMallet.description>Barra a parete per gli attrezzi dell'officina. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_WorkshopHooksMallet.description>
+  <TB_MedievalProps_WorkshopHooksSaw.label>barra con spazzola e sega</TB_MedievalProps_WorkshopHooksSaw.label>
+  <TB_MedievalProps_WorkshopHooksSaw.description>Barra a parete per gli attrezzi dell'officina. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_WorkshopHooksSaw.description>
+  <TB_MedievalProps_WorkshopHooksKeys.label>portachiavi a parete</TB_MedievalProps_WorkshopHooksKeys.label>
+  <TB_MedievalProps_WorkshopHooksKeys.description>Barra a parete per gli attrezzi dell'officina. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_MedievalProps_WorkshopHooksKeys.description>
+</LanguageData>

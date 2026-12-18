@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TB_ColonyProps_NoticeFrame.label>bacheca con puntine</TB_ColonyProps_NoticeFrame.label>
+  <TB_ColonyProps_NoticeFrame.description>Bacheca metallica con segnali di sicurezza. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_ColonyProps_NoticeFrame.description>
+  <TB_ColonyProps_NoticeFrameMedical.label>bacheca dell'infermeria</TB_ColonyProps_NoticeFrameMedical.label>
+  <TB_ColonyProps_NoticeFrameMedical.description>Bacheca metallica con segnali di sicurezza. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_ColonyProps_NoticeFrameMedical.description>
+  <TB_ColonyProps_NoticeFrameMemos.label>bacheca con foglietti adesivi</TB_ColonyProps_NoticeFrameMemos.label>
+  <TB_ColonyProps_NoticeFrameMemos.description>Bacheca metallica con segnali di sicurezza. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_ColonyProps_NoticeFrameMemos.description>
+  <TB_ColonyProps_NoticeFrameMap.label>bacheca con mappa della colonia</TB_ColonyProps_NoticeFrameMap.label>
+  <TB_ColonyProps_NoticeFrameMap.description>Bacheca metallica con segnali di sicurezza. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_ColonyProps_NoticeFrameMap.description>
+  <TB_ColonyProps_ColonyPennant.label>gagliardetto bicolore</TB_ColonyProps_ColonyPennant.label>
+  <TB_ColonyProps_ColonyPennant.description>Un corto stendardo di stoffa fissato a una barra con clip. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_ColonyProps_ColonyPennant.description>
+  <TB_ColonyProps_ColonyPennantChevrons.label>gagliardetto a galloni</TB_ColonyProps_ColonyPennantChevrons.label>
+  <TB_ColonyProps_ColonyPennantChevrons.description>Un corto stendardo di stoffa fissato a una barra con clip. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_ColonyProps_ColonyPennantChevrons.description>
+  <TB_ColonyProps_ColonyPennantStar.label>gagliardetto con stella</TB_ColonyProps_ColonyPennantStar.label>
+  <TB_ColonyProps_ColonyPennantStar.description>Un corto stendardo di stoffa fissato a una barra con clip. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_ColonyProps_ColonyPennantStar.description>
+  <TB_ColonyProps_ColonyPennantBolt.label>gagliardetto con fulmine</TB_ColonyProps_ColonyPennantBolt.label>
+  <TB_ColonyProps_ColonyPennantBolt.description>Un corto stendardo di stoffa fissato a una barra con clip. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_ColonyProps_ColonyPennantBolt.description>
+  <TB_ColonyProps_UtilitySconce.label>lampada da parete</TB_ColonyProps_UtilitySconce.label>
+  <TB_ColonyProps_UtilitySconce.description>Lampada elettrica a parete con diffusore di colore regolabile. Ruota verso l'interno della stanza e allinea il supporto al bordo della parete.</TB_ColonyProps_UtilitySconce.description>
+  <TB_ColonyProps_BunkBlanket.label>coperta da branda piegata</TB_ColonyProps_BunkBlanket.label>
+  <TB_ColonyProps_BunkBlanket.description>Coperta con bordo blu. Ruota per cambiare piega o motivo.</TB_ColonyProps_BunkBlanket.description>
+  <TB_ColonyProps_RubberRunner.label>tappetino a coste</TB_ColonyProps_RubberRunner.label>
+  <TB_ColonyProps_RubberRunner.description>Tappetino a coste con una striscia dipinta sull'angolo.</TB_ColonyProps_RubberRunner.description>
+  <TB_ColonyProps_CupTray.label>vassoio e tazza smaltata</TB_ColonyProps_CupTray.label>
+  <TB_ColonyProps_CupTray.description>Una tazza verde su un piccolo vassoio.</TB_ColonyProps_CupTray.description>
+  <TB_ColonyProps_WorkGloves.label>guanti da lavoro</TB_ColonyProps_WorkGloves.label>
+  <TB_ColonyProps_WorkGloves.description>Un paio di guanti protettivi distesi accanto agli attrezzi.</TB_ColonyProps_WorkGloves.description>
+  <TB_ColonyProps_ToyRover.label>rover a molla</TB_ColonyProps_ToyRover.label>
+  <TB_ColonyProps_ToyRover.description>Rover giocattolo a molla su cingoli.</TB_ColonyProps_ToyRover.description>
+  <TB_ColonyProps_ColonyRadio.label>radio da tavolo</TB_ColonyProps_ColonyRadio.label>
+  <TB_ColonyProps_ColonyRadio.description>Ricevitore basso con quadrante ambrato e antenna.</TB_ColonyProps_ColonyRadio.description>
+</LanguageData>
