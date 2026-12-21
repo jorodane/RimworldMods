@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RDSAB_Height>Altura de planta</RDSAB_Height>
+  <RDSAB_Description>Pulsa en un tejado o una fachada de esta planta para indicar cuánto se eleva la planta superior en pantalla. El modo automático usa la fila continua de fachada más larga de norte a sur en el mismo tejado.</RDSAB_Description>
+  <RDSAB_Auto>Automática ({0})</RDSAB_Auto>
+  <RDSAB_Cells>Desplazamiento en casillas — {0}</RDSAB_Cells>
+</LanguageData>

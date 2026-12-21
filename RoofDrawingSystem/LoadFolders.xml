@@ -3,9 +3,13 @@
   <v1.6>
     <li>/</li>
     <li>1.6</li>
+    <li IfModActive="astryl.asabovesobelow2" IfModNotActive="bammalting.roofdrawingsystem.aasb2">Compatibility/AASB2</li>
+    <li IfModActive="astryl.asabovesobelow2" IfModNotActive="bammalting.roofdrawingsystem.aasb2">Compatibility/AASB2/1.6</li>
   </v1.6>
   <v1.7>
     <li>/</li>
     <li>1.7</li>
+    <li IfModActive="astryl.asabovesobelow2" IfModNotActive="bammalting.roofdrawingsystem.aasb2">Compatibility/AASB2</li>
+    <li IfModActive="astryl.asabovesobelow2" IfModNotActive="bammalting.roofdrawingsystem.aasb2">Compatibility/AASB2/1.7</li>
   </v1.7>
 </loadFolders>

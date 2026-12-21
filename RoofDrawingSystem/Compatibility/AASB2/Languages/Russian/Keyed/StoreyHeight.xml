@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RDSAB_Height>Высота этажа</RDSAB_Height>
+  <RDSAB_Description>Нажмите на крышу или фасад текущего этажа, чтобы задать сдвиг следующего этажа вверх на экране. В автоматическом режиме используется длина самого длинного непрерывного ряда фасада с севера на юг на одной крыше.</RDSAB_Description>
+  <RDSAB_Auto>Автоматически ({0})</RDSAB_Auto>
+  <RDSAB_Cells>Сдвиг в клетках — {0}</RDSAB_Cells>
+</LanguageData>

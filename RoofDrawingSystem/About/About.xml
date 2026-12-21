@@ -17,9 +17,10 @@
   </modDependencies>
   <loadAfter>
     <li>brrainz.harmony</li>
+    <li>astryl.asabovesobelow2</li>
   </loadAfter>
   <incompatibleWith>
     <li>bammalting.bamstructure</li>
   </incompatibleWith>
-  <description>Drawing and visibility tools for decorative roofs and facades.</description>
+  <description>Drawing and visibility tools for decorative roofs and facades. Includes optional support for As Above, So Below 2 on RimWorld 1.6 and 1.7.</description>
 </ModMetaData>

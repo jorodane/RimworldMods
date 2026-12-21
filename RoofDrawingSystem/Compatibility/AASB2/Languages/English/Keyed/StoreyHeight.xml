@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RDSAB_Height>Storey height</RDSAB_Height>
+  <RDSAB_Description>Click a roof or facade on this floor to choose how far up the screen to draw the next floor. Automatic uses the longest north–south run of facade tiles on the connected roof.</RDSAB_Description>
+  <RDSAB_Auto>Automatic ({0})</RDSAB_Auto>
+  <RDSAB_Cells>Rise by {0}</RDSAB_Cells>
+</LanguageData>
