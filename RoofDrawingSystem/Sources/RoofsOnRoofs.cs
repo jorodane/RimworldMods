@@ -388,7 +388,7 @@ namespace RoofsOnRoofs
         public override Color DrawColorTwo => base.DrawColor * Color_SubList[brightness];
 
         protected int brightness = 1;
-        internal int storeyRise = Extension_UpperRoof.AutoHeight;
+        internal int storeyRise = Extension_UpperRoof.Unset;
         private MapComponent_RoofVisibility visibilityComponent;
         private IntVec3 registeredSection;
 

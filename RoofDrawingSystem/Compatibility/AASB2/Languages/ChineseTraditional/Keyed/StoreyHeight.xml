@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <RDSAB_Height>樓層高度</RDSAB_Height>
-  <RDSAB_Description>點選本層的屋頂或外牆，設定上一層在畫面中向上偏移的格數。自動模式會採用相連屋頂上南北方向連續外牆的最大長度。</RDSAB_Description>
-  <RDSAB_Auto>自動（{0} 格）</RDSAB_Auto>
-  <RDSAB_Cells>{0} 格</RDSAB_Cells>
-</LanguageData>

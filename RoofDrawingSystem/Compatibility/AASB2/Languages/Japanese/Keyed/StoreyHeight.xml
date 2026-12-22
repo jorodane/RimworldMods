@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <RDSAB_Height>階の高さ</RDSAB_Height>
-  <RDSAB_Description>この階の屋根か外壁をクリックして、上の階を画面上で何マス上にずらすかを選びます。自動では、つながった屋根の上で南北に連続する外壁の最大マス数を使います。</RDSAB_Description>
-  <RDSAB_Auto>自動（{0}マス）</RDSAB_Auto>
-  <RDSAB_Cells>{0}マス</RDSAB_Cells>
-</LanguageData>

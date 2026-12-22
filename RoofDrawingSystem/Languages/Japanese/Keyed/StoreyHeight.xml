@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RDSAB_Height>階の高さ</RDSAB_Height>
-  <RDSAB_Description>この階の屋根か外壁をクリックして、上の階を画面上で何マス上にずらすかを選びます。自動では、つながった屋根の上で南北に連続する外壁の最大マス数を使います。</RDSAB_Description>
-  <RDSAB_Auto>自動（{0}マス）</RDSAB_Auto>
-  <RDSAB_Cells>{0}マス</RDSAB_Cells>
+  <RDSAB_Description>屋根をクリックして、つながった屋根全体の階の高さを設定します。初期値は {0} マスです。屋根をつなぐと高い方の値に統一されます。</RDSAB_Description>
+  <RDSAB_Default>初期値（{0} マス）</RDSAB_Default>
+  <RDSAB_Cells>{0} マス</RDSAB_Cells>
+  <RDSAB_Raise>上げる（{0}）</RDSAB_Raise>
+  <RDSAB_Lower>下げる（{0}）</RDSAB_Lower>
+  <RDSAB_Step>この階段やはしごでつながる階の表示間隔を1マスずつ調整します。つながった屋根全体に適用されます。現在は {0} マス、初期値は {1} マスです。</RDSAB_Step>
+  <RDSAB_Limit>高さは 0～{0} マスに設定できます。</RDSAB_Limit>
   <RDSAB_Linked>連携中</RDSAB_Linked>
   <RDSAB_Missing>未検出</RDSAB_Missing>
   <RDSAB_Failed>連携に失敗しました（Player.log を確認）</RDSAB_Failed>

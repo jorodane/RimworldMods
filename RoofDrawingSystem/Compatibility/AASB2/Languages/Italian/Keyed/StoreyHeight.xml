@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <RDSAB_Height>Altezza del piano</RDSAB_Height>
-  <RDSAB_Description>Seleziona un tetto o una facciata di questo piano per spostare il piano superiore verso l’alto sullo schermo. La modalità automatica usa la fila continua più lunga di elementi della facciata in direzione nord-sud sullo stesso tetto.</RDSAB_Description>
-  <RDSAB_Auto>Automatica ({0})</RDSAB_Auto>
-  <RDSAB_Cells>Spostamento in caselle — {0}</RDSAB_Cells>
-</LanguageData>

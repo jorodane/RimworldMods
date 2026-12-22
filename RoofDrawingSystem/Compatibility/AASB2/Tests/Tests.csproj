@@ -3,9 +3,14 @@
     <OutputType>Exe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
     <HarmonyVersion Condition="'$(HarmonyVersion)' == ''">2.4.2</HarmonyVersion>
+    <DefineConstants Condition="'$(FloorApi)' == 'Absent'">$(DefineConstants);NO_AASB</DefineConstants>
+    <DefineConstants Condition="'$(FloorApi)' == 'Incomplete'">$(DefineConstants);INCOMPLETE_AASB</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="../Sources/RoofsOnRoofs_AASB2.cs" Link="RoofsOnRoofs_AASB2.cs" />
+    <Compile Include="../Sources/*.cs" Link="%(Filename)%(Extension)" />
+    <Compile Include="../../../Sources/SectionLayer_RoofSurface.cs" Link="SectionLayer_RoofSurface.cs" />
+    <Compile Include="../../../Sources/MapComponent_RoofVisibility.cs" Link="MapComponent_RoofVisibility.cs" />
+    <Compile Include="../../../Sources/RoofsOnRoofsGameComponent.cs" Link="RoofsOnRoofsGameComponent.cs" />
     <PackageReference Include="Lib.Harmony" Version="$(HarmonyVersion)" PrivateAssets="all" />
   </ItemGroup>
 </Project>

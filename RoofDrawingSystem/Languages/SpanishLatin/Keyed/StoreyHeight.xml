@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RDSAB_Height>Altura del piso</RDSAB_Height>
-  <RDSAB_Description>Haz clic en un techo o una fachada de este piso para indicar cuánto se eleva el piso superior en pantalla. El modo automático usa la fila continua de fachada más larga de norte a sur en el mismo techo.</RDSAB_Description>
-  <RDSAB_Auto>Automática ({0})</RDSAB_Auto>
-  <RDSAB_Cells>Desplazamiento en casillas — {0}</RDSAB_Cells>
+  <RDSAB_Description>Haz clic en un techo para ajustar la altura de toda la zona conectada. La altura predeterminada es de {0} casillas. Al unir techos se conserva la mayor altura.</RDSAB_Description>
+  <RDSAB_Default>Predeterminada ({0})</RDSAB_Default>
+  <RDSAB_Cells>{0} casillas</RDSAB_Cells>
+  <RDSAB_Raise>Subir ({0})</RDSAB_Raise>
+  <RDSAB_Lower>Bajar ({0})</RDSAB_Lower>
+  <RDSAB_Step>Ajusta en una casilla la separación visual entre estos dos pisos para todo el techo conectado. La altura actual es de {0} casillas y la predeterminada es de {1}.</RDSAB_Step>
+  <RDSAB_Limit>La altura se puede ajustar entre 0 y {0} casillas.</RDSAB_Limit>
   <RDSAB_Linked>Conectado</RDSAB_Linked>
   <RDSAB_Missing>No detectado</RDSAB_Missing>
   <RDSAB_Failed>Error de conexión (ver Player.log)</RDSAB_Failed>

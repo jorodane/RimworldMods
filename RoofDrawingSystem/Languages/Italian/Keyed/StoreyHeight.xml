@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RDSAB_Height>Altezza del piano</RDSAB_Height>
-  <RDSAB_Description>Seleziona un tetto o una facciata di questo piano per spostare il piano superiore verso l’alto sullo schermo. La modalità automatica usa la fila continua più lunga di elementi della facciata in direzione nord-sud sullo stesso tetto.</RDSAB_Description>
-  <RDSAB_Auto>Automatica ({0})</RDSAB_Auto>
-  <RDSAB_Cells>Spostamento in caselle — {0}</RDSAB_Cells>
+  <RDSAB_Description>Seleziona un tetto per regolare l’altezza di tutta la superficie collegata. Il valore predefinito è di {0} caselle. Quando unisci due tetti si mantiene il valore più alto.</RDSAB_Description>
+  <RDSAB_Default>Predefinita ({0})</RDSAB_Default>
+  <RDSAB_Cells>{0} caselle</RDSAB_Cells>
+  <RDSAB_Raise>Alza ({0})</RDSAB_Raise>
+  <RDSAB_Lower>Abbassa ({0})</RDSAB_Lower>
+  <RDSAB_Step>Regola di una casella la distanza visiva fra questi due piani per tutto il tetto collegato. L’altezza attuale è di {0} caselle e quella predefinita è di {1}.</RDSAB_Step>
+  <RDSAB_Limit>L’altezza può variare da 0 a {0} caselle.</RDSAB_Limit>
   <RDSAB_Linked>Connesso</RDSAB_Linked>
   <RDSAB_Missing>Non rilevato</RDSAB_Missing>
   <RDSAB_Failed>Connessione fallita (vedi Player.log)</RDSAB_Failed>

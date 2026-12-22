@@ -6,7 +6,7 @@ using RoofRenderLevel = RoofsOnRoofs.RoofsOnRoofsGameComponent.RoofRenderLevel;
 
 namespace RoofsOnRoofs
 {
-    public class MapComponent_RoofVisibility : MapComponent
+    public partial class MapComponent_RoofVisibility : MapComponent
     {
         private readonly Dictionary<IntVec3, HashSet<Building_Roof>> roofSections = new();
         private readonly HashSet<IntVec3> dirtySections = new();

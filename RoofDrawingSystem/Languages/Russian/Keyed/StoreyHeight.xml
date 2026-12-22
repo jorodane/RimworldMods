@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RDSAB_Height>Высота этажа</RDSAB_Height>
-  <RDSAB_Description>Нажмите на крышу или фасад текущего этажа, чтобы задать сдвиг следующего этажа вверх на экране. В автоматическом режиме используется длина самого длинного непрерывного ряда фасада с севера на юг на одной крыше.</RDSAB_Description>
-  <RDSAB_Auto>Автоматически ({0})</RDSAB_Auto>
-  <RDSAB_Cells>Сдвиг в клетках — {0}</RDSAB_Cells>
+  <RDSAB_Description>Нажмите на крышу, чтобы задать высоту для всего связного участка. По умолчанию она равна {0} кл. При объединении крыш сохраняется большая высота.</RDSAB_Description>
+  <RDSAB_Default>По умолчанию ({0} кл.)</RDSAB_Default>
+  <RDSAB_Cells>{0} кл.</RDSAB_Cells>
+  <RDSAB_Raise>Выше ({0})</RDSAB_Raise>
+  <RDSAB_Lower>Ниже ({0})</RDSAB_Lower>
+  <RDSAB_Step>Изменить расстояние между этими этажами на экране на одну клетку для всей связной крыши. Сейчас высота равна {0} кл., по умолчанию — {1} кл.</RDSAB_Step>
+  <RDSAB_Limit>Высоту можно задать в пределах от 0 до {0} кл.</RDSAB_Limit>
   <RDSAB_Linked>Подключено</RDSAB_Linked>
   <RDSAB_Missing>Не обнаружено</RDSAB_Missing>
   <RDSAB_Failed>Ошибка подключения (см. Player.log)</RDSAB_Failed>

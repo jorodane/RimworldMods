@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RDSAB_Height>Storey height</RDSAB_Height>
-  <RDSAB_Description>Click a roof or facade on this floor to choose how far up the screen to draw the next floor. Automatic uses the longest north–south run of facade tiles on the connected roof.</RDSAB_Description>
-  <RDSAB_Auto>Automatic ({0})</RDSAB_Auto>
-  <RDSAB_Cells>Rise by {0}</RDSAB_Cells>
+  <RDSAB_Description>Click a roof to set the rise for its entire connected area. The default is {0} cells. Joining roofs keeps the greater height.</RDSAB_Description>
+  <RDSAB_Default>Default ({0} cells)</RDSAB_Default>
+  <RDSAB_Cells>{0} cells</RDSAB_Cells>
+  <RDSAB_Raise>Raise ({0})</RDSAB_Raise>
+  <RDSAB_Lower>Lower ({0})</RDSAB_Lower>
+  <RDSAB_Step>Adjust the visual gap between these two storeys by one cell for the entire connected roof. The current height is {0} cells. The default is {1}.</RDSAB_Step>
+  <RDSAB_Limit>The height can be set from 0 to {0} cells.</RDSAB_Limit>
   <RDSAB_Linked>Connected</RDSAB_Linked>
   <RDSAB_Missing>Not detected</RDSAB_Missing>
   <RDSAB_Failed>Connection failed (see Player.log)</RDSAB_Failed>

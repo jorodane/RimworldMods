@@ -16,21 +16,27 @@ namespace RoofsOnRoofs
         public override void Regenerate()
         {
             if (TryDrawUpperRoofs()) return;
+            PrintCurrentFloor(null);
+            FinalizeMesh(MeshParts.All);
+        }
+
+        private void PrintCurrentFloor(UpperRoofVisibility projection)
+        {
             ClearSubMeshes(MeshParts.All);
             bounds = section.CellRect;
-
             var roofs = Map.GetComponent<MapComponent_RoofVisibility>()?.RoofsInSection(section.botLeft);
             if (roofs == null) return;
 
             foreach (Building_Roof roof in roofs)
-            {
-                if (!roof.VisibleOnMap) continue;
+                if (projection?.IsCutAway(roof.Position) != true)
+                    PrintRoof(roof, default);
+        }
 
-                roof.Print(this);
-                bounds = bounds.Encapsulate(roof.OccupiedDrawRect());
-            }
-
-            FinalizeMesh(MeshParts.All);
+        private void PrintRoof(Building_Roof roof, IntVec3 offset)
+        {
+            if (!roof.Spawned || !roof.VisibleOnMap) return;
+            roof.Print(this);
+            bounds = bounds.Encapsulate(roof.OccupiedDrawRect().MovedBy(offset));
         }
 
         public override CellRect GetBoundaryRect() => bounds;

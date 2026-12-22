@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RDSAB_Height>층 높이</RDSAB_Height>
-  <RDSAB_Description>현재 층에 설치한 지붕이나 벽면을 눌러 위층을 화면에서 몇 칸 올릴지 정합니다. 자동으로 설정하면 연결된 지붕에서 남북으로 이어진 벽면의 최대 길이를 사용합니다.</RDSAB_Description>
-  <RDSAB_Auto>자동 ({0}칸)</RDSAB_Auto>
+  <RDSAB_Description>지붕을 눌러 연결된 구역의 층고를 정합니다. 기본값은 {0}칸입니다. 높이가 다른 지붕을 이으면 높은 쪽을 따릅니다.</RDSAB_Description>
+  <RDSAB_Default>기본값 ({0}칸)</RDSAB_Default>
   <RDSAB_Cells>{0}칸</RDSAB_Cells>
+  <RDSAB_Raise>층고 + ({0}칸)</RDSAB_Raise>
+  <RDSAB_Lower>층고 − ({0}칸)</RDSAB_Lower>
+  <RDSAB_Step>이 계단이나 사다리가 잇는 두 층의 표시 간격을 한 칸씩 조절합니다. 같은 지붕 전체에 적용됩니다. 현재 {0}칸, 기본 {1}칸입니다.</RDSAB_Step>
+  <RDSAB_Limit>층고는 0~{0}칸으로 설정할 수 있습니다.</RDSAB_Limit>
   <RDSAB_Linked>연결됨</RDSAB_Linked>
   <RDSAB_Missing>감지되지 않음</RDSAB_Missing>
   <RDSAB_Failed>연결 실패 (Player.log 확인)</RDSAB_Failed>

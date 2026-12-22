@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RDSAB_Height>樓層高度</RDSAB_Height>
-  <RDSAB_Description>點選本層的屋頂或外牆，設定上一層在畫面中向上偏移的格數。自動模式會採用相連屋頂上南北方向連續外牆的最大長度。</RDSAB_Description>
-  <RDSAB_Auto>自動（{0} 格）</RDSAB_Auto>
+  <RDSAB_Description>點選屋頂即可設定整個相連區域的樓層高度。預設為 {0} 格。屋頂相連時採用較高的值。</RDSAB_Description>
+  <RDSAB_Default>預設（{0} 格）</RDSAB_Default>
   <RDSAB_Cells>{0} 格</RDSAB_Cells>
+  <RDSAB_Raise>升高（{0} 格）</RDSAB_Raise>
+  <RDSAB_Lower>降低（{0} 格）</RDSAB_Lower>
+  <RDSAB_Step>將這兩層之間的顯示間距調整一格，套用至整個相連的屋頂。目前為 {0} 格，預設為 {1} 格。</RDSAB_Step>
+  <RDSAB_Limit>樓層高度可設定為 0 到 {0} 格。</RDSAB_Limit>
   <RDSAB_Linked>已連線</RDSAB_Linked>
   <RDSAB_Missing>未偵測到</RDSAB_Missing>
   <RDSAB_Failed>連線失敗（請查看 Player.log）</RDSAB_Failed>

@@ -4,7 +4,7 @@
     <LangVersion>12</LangVersion>
     <RootNamespace>RoofsOnRoofs</RootNamespace>
     <Version>1.0.0</Version>
-    <InformationalVersion>1.0.0+aasb2.0.1.2</InformationalVersion>
+    <InformationalVersion>1.0.0+aasb2.0.1.4</InformationalVersion>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
     <RimWorldVersion Condition="'$(TargetFramework)' == 'net472'">1.6</RimWorldVersion>
     <RimWorldVersion Condition="'$(TargetFramework)' == 'net10.0'">1.7</RimWorldVersion>
@@ -19,7 +19,7 @@
     <PackageReference Include="Lib.Harmony.Ref" Version="[3.0.0-rc.7]" PrivateAssets="all" ExcludeAssets="runtime" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="../Compatibility/AASB2/Sources/RoofsOnRoofs_AASB2.cs" Link="RoofsOnRoofs_AASB2.cs" />
+    <Compile Include="../Compatibility/AASB2/Sources/*.cs" Link="%(Filename)%(Extension)" />
   </ItemGroup>
   <Target Name="CopyMod" AfterTargets="Build" Condition="'$(RimWorldVersion)' != ''">
     <Copy SourceFiles="$(TargetPath)" DestinationFolder="../$(RimWorldVersion)/Assemblies" />
