@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RDSAB_Height>층 높이</RDSAB_Height>
+  <RDSAB_Description>현재 층에 설치한 지붕이나 벽면을 눌러 위층을 화면에서 몇 칸 올릴지 정합니다. 자동으로 설정하면 연결된 지붕에서 남북으로 이어진 벽면의 최대 길이를 사용합니다.</RDSAB_Description>
+  <RDSAB_Auto>자동 ({0}칸)</RDSAB_Auto>
+  <RDSAB_Cells>{0}칸</RDSAB_Cells>
+  <RDSAB_Linked>연결됨</RDSAB_Linked>
+  <RDSAB_Missing>감지되지 않음</RDSAB_Missing>
+  <RDSAB_Failed>연결 실패 (Player.log 확인)</RDSAB_Failed>
+  <RDSAB_Legacy>기존 호환 모드를 꺼 주세요</RDSAB_Legacy>
+  <RDSAB_Unavailable>연결됨 · 현재 지도나 층에서는 사용할 수 없음</RDSAB_Unavailable>
+  <RDSAB_Hidden>연결됨 · 지붕 모양 보이기 꺼짐</RDSAB_Hidden>
+  <RDSAB_Editing>연결됨 · 편집 또는 캡처 중에는 현재 층만 표시</RDSAB_Editing>
+</LanguageData>

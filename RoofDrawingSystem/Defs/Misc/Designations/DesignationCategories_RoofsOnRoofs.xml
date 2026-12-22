@@ -10,6 +10,7 @@
 			<li>Designator_AreaNoRoof</li>
 			<li>Designator_AreaIgnoreRoof</li>
 			<li>RoofsOnRoofs.Designator_ShowRoofOverlayToggle</li>
+			<li>RoofsOnRoofs.Designator_StoreyHeight</li>
 			<li>RoofsOnRoofs.Designator_DeconstructWallSide</li>
 			<li>RoofsOnRoofs.Designator_DeconstructRoof</li>
 			<li>RoofsOnRoofs.Designator_DeconstructPatch</li>

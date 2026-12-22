@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net472;net10.0</TargetFrameworks>
+    <LangVersion>12</LangVersion>
+    <RootNamespace>RoofsOnRoofs</RootNamespace>
+    <Version>1.0.0</Version>
+    <InformationalVersion>1.0.0+aasb2.0.1.2</InformationalVersion>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <RimWorldVersion Condition="'$(TargetFramework)' == 'net472'">1.6</RimWorldVersion>
+    <RimWorldVersion Condition="'$(TargetFramework)' == 'net10.0'">1.7</RimWorldVersion>
+    <DefineConstants Condition="'$(TargetFramework)' == 'net472'">$(DefineConstants);RIMWORLD_1_6</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(RimWorldVersion)' == '1.6'">
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="[1.6.4871]" PrivateAssets="all" ExcludeAssets="runtime" />
+    <PackageReference Include="Lib.Harmony" Version="[2.4.2]" PrivateAssets="all" ExcludeAssets="runtime" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(RimWorldVersion)' == '1.7'">
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="[1.7.5028]" PrivateAssets="all" ExcludeAssets="runtime" />
+    <PackageReference Include="Lib.Harmony.Ref" Version="[3.0.0-rc.7]" PrivateAssets="all" ExcludeAssets="runtime" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../Compatibility/AASB2/Sources/RoofsOnRoofs_AASB2.cs" Link="RoofsOnRoofs_AASB2.cs" />
+  </ItemGroup>
+  <Target Name="CopyMod" AfterTargets="Build" Condition="'$(RimWorldVersion)' != ''">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="../$(RimWorldVersion)/Assemblies" />
+  </Target>
+</Project>

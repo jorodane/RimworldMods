@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RDSAB_Height>楼层高度</RDSAB_Height>
+  <RDSAB_Description>点击本层的屋顶或外墙，设置上一层在画面中向上偏移的格数。自动模式取相连屋顶上南北方向连续外墙的最大长度。</RDSAB_Description>
+  <RDSAB_Auto>自动（{0} 格）</RDSAB_Auto>
+  <RDSAB_Cells>{0} 格</RDSAB_Cells>
+  <RDSAB_Linked>已连接</RDSAB_Linked>
+  <RDSAB_Missing>未检测到</RDSAB_Missing>
+  <RDSAB_Failed>连接失败（请查看 Player.log）</RDSAB_Failed>
+  <RDSAB_Legacy>请禁用旧版兼容模组</RDSAB_Legacy>
+  <RDSAB_Unavailable>已连接 · 当前地图或楼层不可用</RDSAB_Unavailable>
+  <RDSAB_Hidden>已连接 · 屋顶显示已关闭</RDSAB_Hidden>
+  <RDSAB_Editing>已连接 · 编辑或截图时仅显示当前楼层</RDSAB_Editing>
+</LanguageData>

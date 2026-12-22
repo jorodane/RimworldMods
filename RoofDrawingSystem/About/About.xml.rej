@@ -1,0 +1,15 @@
+diff a/RoofDrawingSystem/About/About.xml b/RoofDrawingSystem/About/About.xml	(rejected hunks)
+@@ -18,8 +18,12 @@
+   <loadAfter>
+     <li>brrainz.harmony</li>
+   </loadAfter>
++  <forceLoadAfter>
++    <li>astryl.asabovesobelow2</li>
++  </forceLoadAfter>
+   <incompatibleWith>
+     <li>bammalting.bamstructure</li>
++    <li>bammalting.roofdrawingsystem.aasb2</li>
+   </incompatibleWith>
+-  <description>Drawing and visibility tools for decorative roofs and facades.</description>
++  <description>Drawing and visibility tools for decorative roofs and facades. Includes optional support for As Above, So Below 2 on RimWorld 1.6 and 1.7.</description>
+ </ModMetaData>

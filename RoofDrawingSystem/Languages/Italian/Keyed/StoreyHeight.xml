@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RDSAB_Height>Altezza del piano</RDSAB_Height>
+  <RDSAB_Description>Seleziona un tetto o una facciata di questo piano per spostare il piano superiore verso l’alto sullo schermo. La modalità automatica usa la fila continua più lunga di elementi della facciata in direzione nord-sud sullo stesso tetto.</RDSAB_Description>
+  <RDSAB_Auto>Automatica ({0})</RDSAB_Auto>
+  <RDSAB_Cells>Spostamento in caselle — {0}</RDSAB_Cells>
+  <RDSAB_Linked>Connesso</RDSAB_Linked>
+  <RDSAB_Missing>Non rilevato</RDSAB_Missing>
+  <RDSAB_Failed>Connessione fallita (vedi Player.log)</RDSAB_Failed>
+  <RDSAB_Legacy>Disattiva la vecchia mod di compatibilità</RDSAB_Legacy>
+  <RDSAB_Unavailable>Connesso · Non disponibile su questa mappa o a questo piano</RDSAB_Unavailable>
+  <RDSAB_Hidden>Connesso · Tetti nascosti</RDSAB_Hidden>
+  <RDSAB_Editing>Connesso · Durante la modifica o la cattura si vede solo il piano attuale</RDSAB_Editing>
+</LanguageData>

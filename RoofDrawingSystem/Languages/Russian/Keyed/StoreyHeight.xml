@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RDSAB_Height>Высота этажа</RDSAB_Height>
+  <RDSAB_Description>Нажмите на крышу или фасад текущего этажа, чтобы задать сдвиг следующего этажа вверх на экране. В автоматическом режиме используется длина самого длинного непрерывного ряда фасада с севера на юг на одной крыше.</RDSAB_Description>
+  <RDSAB_Auto>Автоматически ({0})</RDSAB_Auto>
+  <RDSAB_Cells>Сдвиг в клетках — {0}</RDSAB_Cells>
+  <RDSAB_Linked>Подключено</RDSAB_Linked>
+  <RDSAB_Missing>Не обнаружено</RDSAB_Missing>
+  <RDSAB_Failed>Ошибка подключения (см. Player.log)</RDSAB_Failed>
+  <RDSAB_Legacy>Отключите старый мод совместимости</RDSAB_Legacy>
+  <RDSAB_Unavailable>Подключено · Недоступно на этой карте или этаже</RDSAB_Unavailable>
+  <RDSAB_Hidden>Подключено · Показ крыш отключён</RDSAB_Hidden>
+  <RDSAB_Editing>Подключено · При редактировании или съёмке виден только текущий этаж</RDSAB_Editing>
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RDSAB_Height>階の高さ</RDSAB_Height>
+  <RDSAB_Description>この階の屋根か外壁をクリックして、上の階を画面上で何マス上にずらすかを選びます。自動では、つながった屋根の上で南北に連続する外壁の最大マス数を使います。</RDSAB_Description>
+  <RDSAB_Auto>自動（{0}マス）</RDSAB_Auto>
+  <RDSAB_Cells>{0}マス</RDSAB_Cells>
+  <RDSAB_Linked>連携中</RDSAB_Linked>
+  <RDSAB_Missing>未検出</RDSAB_Missing>
+  <RDSAB_Failed>連携に失敗しました（Player.log を確認）</RDSAB_Failed>
+  <RDSAB_Legacy>旧互換 MOD を無効にしてください</RDSAB_Legacy>
+  <RDSAB_Unavailable>連携中 · 現在のマップまたは階では利用できません</RDSAB_Unavailable>
+  <RDSAB_Hidden>連携中 · 屋根の表示がオフです</RDSAB_Hidden>
+  <RDSAB_Editing>連携中 · 編集中または撮影中は現在の階のみ表示します</RDSAB_Editing>
+</LanguageData>

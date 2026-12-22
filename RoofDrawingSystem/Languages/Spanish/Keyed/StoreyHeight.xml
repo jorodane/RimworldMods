@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RDSAB_Height>Altura de planta</RDSAB_Height>
+  <RDSAB_Description>Pulsa en un tejado o una fachada de esta planta para indicar cuánto se eleva la planta superior en pantalla. El modo automático usa la fila continua de fachada más larga de norte a sur en el mismo tejado.</RDSAB_Description>
+  <RDSAB_Auto>Automática ({0})</RDSAB_Auto>
+  <RDSAB_Cells>Desplazamiento en casillas — {0}</RDSAB_Cells>
+  <RDSAB_Linked>Conectado</RDSAB_Linked>
+  <RDSAB_Missing>No detectado</RDSAB_Missing>
+  <RDSAB_Failed>Error de conexión (ver Player.log)</RDSAB_Failed>
+  <RDSAB_Legacy>Desactiva el antiguo mod de compatibilidad</RDSAB_Legacy>
+  <RDSAB_Unavailable>Conectado · No disponible en este mapa o planta</RDSAB_Unavailable>
+  <RDSAB_Hidden>Conectado · Techos ocultos</RDSAB_Hidden>
+  <RDSAB_Editing>Conectado · Al editar o capturar solo se muestra la planta actual</RDSAB_Editing>
+</LanguageData>
