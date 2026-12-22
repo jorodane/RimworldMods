@@ -92,6 +92,7 @@ namespace RoofsOnRoofs
                 defaultLabel = (delta > 0 ? "RDSAB_Raise" : "RDSAB_Lower").Translate(height),
                 defaultDesc = "RDSAB_Step".Translate(height, Extension_UpperRoof.DefaultHeight),
                 icon = delta > 0 ? TexButton.Plus : TexButton.Minus,
+                onHover = () => view.PreviewHeight(stair),
                 action = () =>
                 {
                     var floor = FindFloor(view, stair);

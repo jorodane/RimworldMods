@@ -6,7 +6,7 @@
   <RDSAB_Cells>{0} 格</RDSAB_Cells>
   <RDSAB_Raise>升高（{0} 格）</RDSAB_Raise>
   <RDSAB_Lower>降低（{0} 格）</RDSAB_Lower>
-  <RDSAB_Step>将这两层之间的显示间距调整一格，适用于整个相连的屋顶。当前为 {0} 格，默认为 {1} 格。</RDSAB_Step>
+  <RDSAB_Step>将这两层之间的显示间距调整一格，适用于整个相连的屋顶。当前为 {0} 格，默认为 {1} 格。将鼠标悬停在按钮上，即可在选中楼梯或梯子时查看屋顶。</RDSAB_Step>
   <RDSAB_Limit>层高范围为 0 至 {0} 格。</RDSAB_Limit>
   <RDSAB_Linked>已连接</RDSAB_Linked>
   <RDSAB_Missing>未检测到</RDSAB_Missing>

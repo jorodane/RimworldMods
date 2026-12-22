@@ -80,6 +80,19 @@
 		</building>
 	</ThingDef>
 
+	<!-- A window replaces one facade tile. Window art still uses the ordinary linked atlas. -->
+	<ThingDef Abstract="True" ParentName="Roof_WallSideBase" Name="Roof_WallSideWindowBase">
+		<uiOrder>1010</uiOrder>
+		<modExtensions>
+			<li Class="RoofsOnRoofs.RoofWindow" />
+		</modExtensions>
+		<graphicData>
+			<linkFlags Inherit="False">
+				<li>Custom7</li>
+			</linkFlags>
+		</graphicData>
+	</ThingDef>
+
 	<!-- Roof -->
 
 	<ThingDef Abstract="true" ParentName="RoofBase" Name="Roof_Linked">

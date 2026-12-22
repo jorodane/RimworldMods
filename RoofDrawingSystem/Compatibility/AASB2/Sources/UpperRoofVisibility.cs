@@ -73,6 +73,7 @@ namespace RoofsOnRoofs
             public RoofGroup group;
             public IntVec3 offset;
             public int levelsUp;
+            public List<Building_Roof> windows;
             public readonly List<RoofCell> cells = new List<RoofCell>();
 
             // Two native altitude slots per storey keep each facade in front
@@ -81,6 +82,7 @@ namespace RoofsOnRoofs
                 (AltitudeLayer.PawnState.AltitudeFor() - AltitudeLayer.PawnUnused.AltitudeFor()), offset.z);
         }
 
+        internal WindowInterior Windows { get; private set; }
         public static UpperRoofVisibility Current { get; private set; }
         public readonly MapComponent_RoofVisibility Visibility;
         public Map Map => Visibility.map;
@@ -102,6 +104,27 @@ namespace RoofsOnRoofs
         HashSet<RoofGroup> nextHiddenRoofs = new HashSet<RoofGroup>();
         bool isDirty = true;
         bool showRoof;
+        Thing previewStair;
+        int previewFrame;
+
+        internal void PreviewHeight(Thing stair)
+        {
+            if (this != Current || !stair.Spawned || stair.Map != Map) return;
+            previewStair = stair;
+            previewFrame = UnityEngine.Time.frameCount;
+        }
+
+        // The gizmo is painted after GameComponentUpdate, even while paused.
+        // Only suppress this staircase as a selection for the following update.
+        internal Thing HeightPreview()
+        {
+            if (previewStair == null) return null;
+            if (unchecked((uint)(UnityEngine.Time.frameCount - previewFrame)) > 1 ||
+                !previewStair.Spawned || previewStair.Map != Map ||
+                RoofsOnRoofs_AASB2.GetCurrentFloor(Map) != currentLevel)
+                previewStair = null;
+            return previewStair;
+        }
 
         UpperRoofVisibility(Map map, int level, int count, CellRect rect)
         {
@@ -121,6 +144,8 @@ namespace RoofsOnRoofs
             if (origin == null) return;
             Current = null;
 
+            origin.Windows?.Dispose();
+            origin.Windows = null;
             origin.Map.events.CellFogChanged -= origin.OnCellFogChanged;
             origin.Map.events.MapFogged -= origin.RequestRedraw;
             origin.Map.events.RoofChanged -= origin.OnRoofLayoutChanged;
@@ -240,6 +265,7 @@ namespace RoofsOnRoofs
             groupsByCell.Clear();
             layersBySection.Clear();
             sectionByRoof.Clear();
+            Windows?.BeginLayout();
             hiddenRoofs.Clear();
             nextHiddenRoofs.Clear();
 
@@ -287,6 +313,11 @@ namespace RoofsOnRoofs
             addedCells.Clear();
             Visibility.storeyHeights = heights;
             ConnectFloors();
+            if (Windows?.Empty == true)
+            {
+                Windows.Dispose();
+                Windows = null;
+            }
             RequestRedraw();
             isDirty = false;
         }
@@ -401,6 +432,13 @@ namespace RoofsOnRoofs
                     layers.Add(layer);
                 }
                 layer.cells.Add(cell);
+                foreach (var roof in cell.roofs)
+                {
+                    if (!roof.def.HasModExtension<RoofWindow>()) continue;
+                    (layer.windows ??= new List<Building_Roof>()).Add(roof);
+                    (Windows ??= new WindowInterior(this)).Register(cell.originCell);
+                    break;
+                }
             }
         }
 

@@ -6,7 +6,7 @@
   <RDSAB_Cells>{0} caselle</RDSAB_Cells>
   <RDSAB_Raise>Alza ({0})</RDSAB_Raise>
   <RDSAB_Lower>Abbassa ({0})</RDSAB_Lower>
-  <RDSAB_Step>Regola di una casella la distanza visiva fra questi due piani per tutto il tetto collegato. L’altezza attuale è di {0} caselle e quella predefinita è di {1}.</RDSAB_Step>
+  <RDSAB_Step>Regola di una casella la distanza visiva fra questi due piani per tutto il tetto collegato. L’altezza attuale è di {0} caselle e quella predefinita è di {1}. Passa il mouse sul pulsante per vedere il tetto mentre la scala è selezionata.</RDSAB_Step>
   <RDSAB_Limit>L’altezza può variare da 0 a {0} caselle.</RDSAB_Limit>
   <RDSAB_Linked>Connesso</RDSAB_Linked>
   <RDSAB_Missing>Non rilevato</RDSAB_Missing>

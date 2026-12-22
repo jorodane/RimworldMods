@@ -150,7 +150,10 @@ namespace RoofsOnRoofs
             CellRect? footprint = renderLevel == RoofRenderLevel.Need
                 ? CursorFootprint(map, designator, placingDef)
                 : null;
-            trackedVisibility.UpdateSelection(selected, trackPawns, trackThings, footprint);
+            Thing preview = renderLevel == RoofRenderLevel.Need && trackedVisibility.TryGetUpperRoof(out var view)
+                ? view.HeightPreview() : null;
+            if (preview != null && !placingNonRoof) footprint = null;
+            trackedVisibility.UpdateSelection(selected, trackPawns, trackThings, footprint, preview);
             RoofsOnRoofs_AASB2.Update(map);
         }
 

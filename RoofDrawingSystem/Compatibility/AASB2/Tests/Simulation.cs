@@ -8,13 +8,20 @@ using Verse;
 namespace UnityEngine
 {
     public struct Matrix4x4 { public static Matrix4x4 identity; }
+    public static class Time { public static int frameCount; }
     public static class Graphics
     {
+        public static readonly List<Mesh> Drawn = new();
         public static void DrawMesh(object mesh, Matrix4x4 transform, object material, int layer, object camera,
-            int subMeshIndex, object properties, bool castShadows, bool receiveShadows) { }
+            int subMeshIndex, object properties, bool castShadows, bool receiveShadows)
+        {
+            if (mesh is Mesh quad && properties != null) Drawn.Add(quad);
+        }
     }
     public readonly record struct Vector3(float x, float y, float z)
     {
+        public static Vector3 LerpUnclamped(Vector3 a, Vector3 b, float f) =>
+            new(a.x + f*(b.x-a.x), a.y + f*(b.y-a.y), a.z + f*(b.z-a.z));
         public static Vector3 operator +(Vector3 a, Vector3 b) => new(a.x + b.x, a.y + b.y, a.z + b.z);
     }
 }
@@ -37,7 +44,7 @@ namespace RimWorld
 namespace Verse
 {
     [AttributeUsage(AttributeTargets.Class)] public class StaticConstructorOnStartupAttribute : Attribute { }
-    public static class Log { public static void Message(string s) => Console.WriteLine(s); public static void Warning(string s) => Console.WriteLine("WARNING " + s); }
+    public static class Log { public static void Message(string s) => Console.WriteLine(s); public static void WarningOnce(string s,int key) => throw new Exception(s); public static void Warning(string s) => Console.WriteLine("WARNING " + s); }
     public static class DebugViewSettings { public static bool drawThingsPrinted = true; }
     public static class LongEventHandler { public static void ExecuteWhenFinished(Action act) => act(); }
     public static class Prefs { public static bool DevMode = true; }
@@ -130,6 +137,8 @@ namespace Verse
         public MapEvents events = new();
         public MapDrawer mapDrawer = new();
         public RoofGrid roofGrid = new();
+        public ThingGrid thingGrid = new();
+        public TerrainGrid terrainGrid = new();
         public MapComponent_RoofVisibility Component;
         public HashSet<IntVec3> Fog = new();
         public T GetComponent<T>() where T : class => Component as T;
@@ -159,6 +168,7 @@ namespace Verse
     }
     public class MapDrawer
     {
+        public Section SectionAt(IntVec3 c) => new() {map=Find.CurrentMap, botLeft=c.GetRoofSection()};
         public HashSet<IntVec3> affected = new();
         public void MapMeshDirty(IntVec3 origin, ulong flags, bool cells, bool sections) => affected.Add(origin);
     }
@@ -167,19 +177,33 @@ namespace Verse
         public event Action<IntVec3, bool> CellFogChanged;
         public event Action MapFogged;
         public void FogMap() => MapFogged?.Invoke();
-        public event Action<IntVec3> RoofChanged;
+        public event Action<IntVec3> RoofChanged, TerrainChanged;
+        public event Action<Thing> ThingSpawned, ThingDespawned;
+        public void Spawn(Thing t) => ThingSpawned?.Invoke(t);
+        public void Despawn(Thing t) => ThingDespawned?.Invoke(t);
+        public void Terrain(IntVec3 c) => TerrainChanged?.Invoke(c);
         public void Fog(IntVec3 v, bool b) => CellFogChanged?.Invoke(v, b);
         public void Roof(IntVec3 v) => RoofChanged?.Invoke(v);
     }
     public class RoofGrid { public HashSet<IntVec3> Roofs = new(); public bool Roofed(IntVec3 v) => Roofs.Contains(v); }
-    public class Pawn : Thing { }
-    public class ThingDef : BuildableDef { public string defName; public Type thingClass; public bool seeThroughFog; public List<string> replaceTags = new(); }
+    public class Pawn : Thing { public bool Hidden; }
+    public class ThingDef : BuildableDef
+    {
+        public DefModExtension extension;
+        public bool HasModExtension<T>() => extension is T;
+        public ThingCategory category;
+        public DrawerType drawerType;
+        public string defName; public Type thingClass; public bool seeThroughFog; public List<string> replaceTags = new(); }
     public class Thing
     {
         public Map Map;
         public IntVec3 Position;
         public bool Spawned = true;
         public ThingDef def = new();
+        public Vector3 DrawPos;
+        public Rot4 Rotation;
+        public Graphic Graphic;
+        public virtual void Print(SectionLayer layer) => Graphic?.Print(layer,this,0);
         public CellRect OccupiedRect() => OccupiedDrawRect();
         public CellRect OccupiedDrawRect() => new(Position.x, Position.z, 1, 1);
     }
@@ -196,7 +220,7 @@ namespace Verse
     {
         public string defaultLabel, defaultDesc;
         public object icon;
-        public Action action;
+        public Action action, onHover;
         public string disabledReason;
         public void Disable(string reason) => disabledReason = reason;
     }
@@ -220,16 +244,26 @@ namespace Verse
     public class LayerSubMesh
     {
         public List<Vector3> verts = new();
-        public List<int> uvs = new();
-        public List<int> colors = new();
+        public List<Vector3> uvs = new();
+        public List<Color32> colors = new();
         public List<int> tris = new();
         public bool finalized, disabled;
-        public object mesh, material;
+        public object mesh;
+        public Material material;
+        public void Clear(MeshParts parts) { verts.Clear(); uvs.Clear(); colors.Clear(); tris.Clear(); finalized = false; }
         public int renderLayer;
     }
     public class MapDrawLayer
     {
         public List<LayerSubMesh> subMeshes = new();
+        public void Dispose() => subMeshes.Clear();
+        public LayerSubMesh GetSubMesh(Material mat)
+        {
+            foreach (var mesh in subMeshes) if (mesh.material == mat) return mesh;
+            var m = new LayerSubMesh {material=mat};
+            subMeshes.Add(m);
+            return m;
+        }
         protected void ClearSubMeshes(MeshParts parts) { foreach (var mesh in subMeshes) { mesh.verts.Clear(); mesh.uvs.Clear(); mesh.colors.Clear(); mesh.tris.Clear(); } }
         protected void FinalizeMesh(MeshParts parts) { foreach (var mesh in subMeshes) mesh.finalized = true; }
         public virtual void Regenerate() { }
@@ -287,14 +321,14 @@ namespace RoofsOnRoofs
         public bool VisibleOnMap => GetRoofVisible() && (def.seeThroughFog || !Position.Fogged(Map));
         public bool GetRoofVisible() => RoofsOnRoofsGameComponent.RenderLevel == RoofsOnRoofsGameComponent.RoofRenderLevel.Must ||
             (RoofsOnRoofsGameComponent.RenderLevel == RoofsOnRoofsGameComponent.RoofRenderLevel.Need && !Map.Component.IsRoofHidden(Position));
-        public void Print(SectionLayer layer)
+        public override void Print(SectionLayer layer)
         {
             if (!GetRoofVisible()) return;
             while (layer.subMeshes.Count <= Material) layer.subMeshes.Add(new());
             PrintedAt = Position;
             Printed++;
             var mesh = layer.subMeshes[Material];
-            mesh.material = Material;
+            mesh.material = new Material();
             if (!Quad)
             {
                 mesh.verts.Add(new Vector3(Position.x + 0.5f, Altitude, Position.z + 0.5f));
@@ -304,8 +338,8 @@ namespace RoofsOnRoofs
             mesh.tris.AddRange(new[] { n, n+1, n+2, n, n+2, n+3 });
             var p = new Vector3(Position.x, Altitude, Position.z);
             mesh.verts.AddRange(new[] { p, p + new Vector3(0,.01f,1), p + new Vector3(1,.01f,1), p + new Vector3(1,0,0) });
-            mesh.uvs.AddRange(new[] { 11, 23, 47, 59 });
-            mesh.colors.AddRange(new[] { 0, 83, 151, 255 });
+            foreach (int u in new[] { 11, 23, 47, 59 }) mesh.uvs.Add(new(u,0,0));
+            foreach (byte a in new byte[] { 0, 83, 151, 255 }) mesh.colors.Add(new(0,0,0,a));
         }
         public void SetBrightness(int value)
         {

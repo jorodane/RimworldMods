@@ -38,6 +38,13 @@ internal static class LoadFolders
                     throw new Exception("Empty translation " + key);
         }
         Console.WriteLine($"PASS one menu entry and {translations.Length} languages");
+        var bases = XElement.Load(FileInMod("Defs/ThingDefs_Buildings/BaseDefs.xml"));
+        var window = bases.Elements("ThingDef").Single(e => (string)e.Attribute("Name") == "Roof_WallSideWindowBase");
+        if ((string)window.Attribute("ParentName") != "Roof_WallSideBase" ||
+            !bool.Parse((string)window.Attribute("Abstract")) ||
+            !window.Descendants("li").Any(e => (string)e.Attribute("Class") == "RoofsOnRoofs.RoofWindow"))
+            throw new Exception("Missing window facade base or window marker.");
+        Console.WriteLine("PASS abstract facade window def");
         var folders = XElement.Load(FileInMod("LoadFolders.xml"));
         foreach (string version in new[] { "1.6", "1.7" })
         {
@@ -51,7 +58,7 @@ internal static class LoadFolders
             var md = pe.GetMetadataReader();
             string[] types = md.TypeDefinitions.Select(md.GetTypeDefinition)
                 .Where(t => md.GetString(t.Namespace) == "RoofsOnRoofs").Select(t => md.GetString(t.Name)).ToArray();
-            if (new[] { "Designator_StoreyHeight", "UpperRoofVisibility", "RoofsOnRoofs_AASB2", "SectionLayer_RoofSurface" }.Except(types).Any())
+            if (new[] { "Designator_StoreyHeight", "UpperRoofVisibility", "RoofsOnRoofs_AASB2", "SectionLayer_RoofSurface", "RoofWindow", "SectionLayer_WindowInterior" }.Except(types).Any())
                 throw new Exception("Missing built-in support in " + version);
             // All roof graphics are provided by Building_Roof.Print. A
             // separate plane, mesh material or sprite mask cannot stand in for it.

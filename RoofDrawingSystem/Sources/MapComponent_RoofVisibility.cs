@@ -97,7 +97,7 @@ namespace RoofsOnRoofs
             && hiddenRegions.Contains(regionByCell[map.cellIndices.CellToIndex(cell)]);
 
         internal void UpdateSelection(IReadOnlyList<object> selected, bool trackPawns, bool trackThings,
-                                      CellRect? footprint = null)
+                                      CellRect? footprint = null, Thing preview = null)
         {
             if (roofSections.Count == 0 || (selected == null && !footprint.HasValue))
             {
@@ -108,7 +108,8 @@ namespace RoofsOnRoofs
             selectedThings.Clear();
             if (selected != null && (trackPawns || trackThings))
                 for (int i = 0; i < selected.Count; i++)
-                    if (selected[i] is Thing thing && (trackThings || thing is Pawn) && thing.Spawned && thing.Map == map)
+                    if (selected[i] is Thing thing && thing != preview &&
+                        (trackThings || thing is Pawn) && thing.Spawned && thing.Map == map)
                         selectedThings.Add(thing);
 
             bool positionsChanged = SelectionChanged(trackPawns, trackThings);

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="Roof_WallSideWindowBase">
+    <defName>Roof_ClearWindowWall</defName>
+    <label>clear window wall</label>
+    <description>Place on a roofed cell to see the room behind the facade. Adjacent panels share a frame.</description>
+    <uiOrder>1010</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClearWindowWall</texPath>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClearWindowWall/MenuIcon</uiIconPath>
+    <uiIconScale>0.85</uiIconScale>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClearWindowWall/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+</Defs>

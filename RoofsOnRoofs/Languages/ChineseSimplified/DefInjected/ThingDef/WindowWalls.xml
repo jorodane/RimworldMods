@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Roof_ClearWindowWall.label>通透窗墙</Roof_ClearWindowWall.label>
+  <Roof_ClearWindowWall.description>放在有屋顶的格子上，即可透过外墙看到室内。相邻的窗墙共用外框。</Roof_ClearWindowWall.description>
+</LanguageData>

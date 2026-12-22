@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="Roof_WallSideWindowBase">
+    <defName>ClassicRPG_LeadedWindowWall</defName>
+    <label>leaded glass window wall</label>
+    <description>Glints of blue glass and a carved arch frame the room behind the facade. Stack panels to raise the arch.</description>
+    <uiOrder>1155</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Roof/ClassicRPG/Facades/LeadedWindowWall</texPath>
+      <linkFlags Inherit="False">
+        <li>Custom6</li>
+      </linkFlags>
+    </graphicData>
+    <uiIconPath>Things/Building/Roof/ClassicRPG/Facades/LeadedWindowWall/MenuIcon</uiIconPath>
+    <uiIconScale>0.85</uiIconScale>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Roof/ClassicRPG/Facades/LeadedWindowWall/Blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+</Defs>

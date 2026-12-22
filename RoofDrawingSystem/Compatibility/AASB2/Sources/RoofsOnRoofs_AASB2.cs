@@ -44,7 +44,7 @@ namespace RoofsOnRoofs
 
     static class RoofsOnRoofs_AASB2
     {
-        public const string Version = "0.1.4";
+        public const string Version = "0.1.5";
         public static bool IsActive { get; private set; }
         public static bool LegacyActive { get; private set; }
         static bool failed;

@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System;
 using System.Linq;
 using RoofsOnRoofs;
@@ -32,7 +33,7 @@ void Hover(CellRect? rect)
         ? new Designator_Place { PlacingDef = new BuildableDef { Size = rect.Value } }
         : null;
 }
-void Frame() => gc.GameComponentUpdate();
+void Frame() { UnityEngine.Time.frameCount++; gc.GameComponentUpdate(); }
 Building_Roof Add(int x, int z, int band, bool wall = false, int material = 0, float y = 1f)
 {
     var t = new Building_Roof() { Position = new(x, 0, z + ABBands.Slot * band), Map = m, Material = material, Altitude = y };
@@ -215,8 +216,38 @@ Check(Floor(left)==Floor(right) && Floor(right).Height==4, "4-cell rise for unev
 Check(stairs.GetGizmos().First() == stairs.View && Buttons(stairs).Length == 2 &&
       Buttons(ladder).Length == 2 && Buttons(grand).Length == 2, "Harmony appends both commands and keeps stair and ladder originals");
 Check(Buttons(stairs)[0].icon == TexButton.Plus && Buttons(stairs)[1].icon == TexButton.Minus, "distinct height icons");
+selected.Add(stairs);
+Frame();
+Check(!At(Draw(14,264),14,264) && !At(Draw(14,268),14,268,3,1), "selecting the stair hides both storeys");
+Buttons(stairs)[0].onHover();
+Frame();
+Check(At(Draw(14,264),14,264) && At(Draw(14,268),14,268,3,1), "plus hover shows the selected stack");
+Buttons(stairs)[1].onHover();
+Frame();
+Check(At(Draw(14,268),14,268,3,1) && selected.Single()==stairs, "minus hover keeps selection and roof visible");
+Frame();
+Check(!At(Draw(14,268),14,268,3,1), "leaving the gizmo restores selection cutaway without ticking");
+selected.Clear();
+selected.Add(ladder);
+Buttons(ladder)[0].onHover();
+Core.ShowRoof = false;
+Frame();
+Check(Draw(14,268).Length==0, "hover respects the master roof switch");
+Core.ShowRoof = true;
+Buttons(ladder)[0].onHover();
+Frame();
+Check(At(Draw(20,268),20,268,3,1), "ladder preview across sections");
+selected.Add(new Pawn { Map=m,Position=left.Position });
+Buttons(ladder)[0].onHover();
+Frame();
+Check(!At(Draw(14,268),14,268,3,1), "other selected pawns still hide their roof");
+selected.Clear();
+selected.Add(stairs);
+Buttons(stairs)[0].onHover();
 var stale = Buttons(ladder)[0];
 Press(stairs,1);
+Check(At(Draw(14,269),14,269,3,1), "height click redraws the new rise while hovered");
+selected.Clear();
 Check(Floor(right).Height == 5 && Buttons(ladder).All(b => b.defaultLabel.EndsWith("5")), "one click changes the entire floor, including its other ladder");
 stale.action(); Frame();
 Check(Floor(left).Height==5, "multi-select does not apply the same height step twice");
@@ -381,8 +412,8 @@ bool Block(LayerSubMesh sub,float y)
     return first>=0 && first%4==0 &&
         sub.verts.Skip(first).Take(4).Select(p=>(p.x,p.z)).SequenceEqual(new[] {(12f,272f),(12f,273f),(13f,273f),(13f,272f)}) &&
         Near(sub.verts[first+1].y,y+.01f) && Near(sub.verts[first+2].y,y+.01f) && Near(sub.verts[first+3].y,y) &&
-        sub.uvs.Skip(first).Take(4).SequenceEqual(new[] {11,23,47,59}) &&
-        sub.colors.Skip(first).Take(4).SequenceEqual(new[] {0,83,151,255}) &&
+        sub.uvs.Skip(first).Take(4).Select(uv=>(int)uv.x).SequenceEqual(new[] {11,23,47,59}) &&
+        sub.colors.Skip(first).Take(4).Select(c=>(int)c.a).SequenceEqual(new[] {0,83,151,255}) &&
         sub.tris.Skip(first/4*6).Take(6).Select(i=>i-first).SequenceEqual(new[]{0,1,2,0,2,3});
 }
 Check(heights.All(h=>Block(shared.subMeshes[0],h)) && Block(shared.subMeshes[1],roofY+.2f+3*Step()),
@@ -419,5 +450,139 @@ Check(designator.Visible && House().Length==95, "returning from world view");
 ABBands.Enabled=false;
 Frame();
 Check(!designator.Visible && UpperRoofVisibility.Current==null && House().Length==72,"ordinary maps keep the original renderer");
+ABBands.Enabled=true;
+
+// Window content is read in the upper band and clipped to the facade aperture.
+Reset();
+var baseTile=Add(16,8,2);
+Add(17,8,2);
+var paneA=Add(16,8,3,true);
+var paneB=Add(17,8,3,true);
+var solid=Add(18,8,3,true);
+paneA.def.extension=paneB.def.extension=new RoofWindow();
+Frame();
+SectionLayer_WindowInterior Interior(int x,int z)
+{
+    var layer=new SectionLayer_WindowInterior(new Section { map=m,botLeft=Cell(x,z).GetRoofSection() });
+    layer.Regenerate();
+    return layer;
+}
+IEnumerable<Vector3> Verts(SectionLayer_WindowInterior w) => w.subMeshes.SelectMany(mesh=>mesh.verts);
+var westWindow=Interior(16,12);
+var eastWindow=Interior(17,12);
+Check(Verts(westWindow).Count()==4 && Verts(eastWindow).Count()==4 &&
+      Verts(eastWindow).All(v=>v.x>=17 && v.x<=18 && v.z>=268 && v.z<=269),
+      "only marked windows project floor fragments, including section seams");
+float front=AltitudeLayer.PawnUnused.AltitudeFor()+Step();
+Check(Verts(westWindow).All(v=>v.y>AltitudeLayer.PawnState.AltitudeFor()+.2f && v.y<front),
+      "interior remains between lower trim and upper facade");
+var bed=new Thing { Map=m,Position=paneA.Position,DrawPos=new(17,5,paneA.Position.z+.5f),
+    Graphic=new(),def=new() { category=ThingCategory.Building,drawerType=DrawerType.MapMeshOnly } };
+foreach(var c in new[]{paneA.Position,paneB.Position}) m.thingGrid.ThingsListAtFast(c).Add(bed);
+m.mapDrawer.affected.Clear();
+m.events.Spawn(bed); Frame();
+Check(m.mapDrawer.affected.Contains(Cell(16,12).GetRoofSection()) && m.mapDrawer.affected.Contains(Cell(17,12).GetRoofSection()),
+      "furniture change redraws both window sections");
+westWindow.Regenerate();
+eastWindow.Regenerate();
+var westHalf=westWindow.subMeshes.Single(s=>s.material==bed.Graphic.mat);
+var eastHalf=eastWindow.subMeshes.Single(s=>s.material==bed.Graphic.mat);
+bool Covers(LayerSubMesh m,float xMin)
+{
+    float area=0;
+    for(int i=0;i<m.tris.Count;i+=3)
+    {
+        var a=m.verts[m.tris[i]];
+        var b=m.verts[m.tris[i+1]];
+        var c=m.verts[m.tris[i+2]];
+        area+=((b.z-a.z)*(c.x-a.x)-(b.x-a.x)*(c.z-a.z))*.5f;
+    }
+    return Near(area,1f) && m.verts.All(v=>v.x>=xMin && v.x<=xMin+1 && v.z>=268 && v.z<=269) &&
+        m.verts.Select((v,i)=>Near(m.uvs[i].x,(v.x-16)/2) && m.uvs[i].z==1 &&
+         m.colors[i].a==255 && Near(m.colors[i].r,(v.x-16)*100)).All(ok=>ok);
+}
+Check(bed.Graphic.prints==2 && Covers(westHalf,16) && Covers(eastHalf,17),
+      "two-cell bed has continuous UVs and colours with no spill, rotation or duplicate per cell");
+// A free-placement prop is anchored just outside the opening but overhangs it.
+var overhang=new Thing { Map=m,Position=solid.Position,DrawPos=new(18.75f,6,solid.Position.z+.5f),
+    Graphic=new(),def=new() { category=ThingCategory.Building,drawerType=DrawerType.MapMeshOnly } };
+m.thingGrid.ThingsListAtFast(solid.Position).Add(overhang);
+eastWindow.Regenerate();
+var sliver=eastWindow.subMeshes.Single(s=>s.material==overhang.Graphic.mat);
+Check(sliver.verts.Count>0 && sliver.verts.All(v=>v.x>=17.75f && v.x<=18),
+    "offset props outside the room are visible only where they overlap a pane");
+m.thingGrid.ThingsListAtFast(solid.Position).Clear();
+int staticPrintCount=bed.Graphic.prints;
+var visitor=new Pawn { Map=m,Position=paneB.Position,DrawPos=new(17.25f,8,paneA.Position.z+.5f) };
+m.thingGrid.ThingsListAtFast(paneB.Position).Add(visitor);
+Graphics.Drawn.Clear();
+westWindow.DrawLayer();eastWindow.DrawLayer();
+Check(Graphics.Drawn.Count==2 && Graphics.Drawn[0].vertices.All(v=>v.x>=16 && v.x<=17 && v.y<front) &&
+    Graphics.Drawn[1].vertices.All(v=>v.x>=17 && v.x<=18 && v.y<front) &&
+    Near(Graphics.Drawn[0].uv[2].x,Graphics.Drawn[1].uv[1].x),
+    "pawn crossing two windows is clipped on both sides and below the frame");
+visitor.Hidden=true;
+Graphics.Drawn.Clear();westWindow.DrawLayer();
+Check(Graphics.Drawn.Count==0,"hidden pawns do not appear");
+visitor.Hidden=false;
+visitor.DrawPos=new(17.75f,8,paneA.Position.z+.5f);
+GlobalTextureAtlasManager.Cache=new();
+Frame();westWindow.DrawLayer();
+var animated=Graphics.Drawn.Single();
+Check(Near(animated.vertices[0].x,16.75f) && Near(animated.uv[0].x,.5f) && bed.Graphic.prints==staticPrintCount,
+      "world atlas updates moving pawn without rebuilding furniture");
+GlobalTextureAtlasManager.Cache=null;
+m.Fog.Add(paneA.Position);m.events.Fog(paneA.Position,true);Frame();westWindow.Regenerate();
+Check(!Verts(westWindow).Any(),"window does not expose fogged source terrain");
+m.Fog.Clear();m.Fog.Add(Cell(16,12));westWindow.Regenerate();
+Check(!Verts(westWindow).Any(),"window does not expose terrain through target fog");
+m.Fog.Clear();m.events.Fog(paneA.Position,false);
+m.mapDrawer.affected.Clear();m.events.Terrain(paneA.Position);Frame();
+Check(m.mapDrawer.affected.Contains(Cell(16,12).GetRoofSection()),"floor update invalidates projected section");
+selected.Add(new Pawn { Map=m, Position=baseTile.Position });Frame();westWindow.Regenerate();
+Check(!Verts(westWindow).Any(),"cutting away the stack also cuts away window contents");
+selected.Clear();Frame();
+ChangeHeight(baseTile,6);westWindow.Regenerate();
+Check(Verts(westWindow).Any() && Verts(westWindow).All(v=>v.z>=270 && v.z<=271) && bed.Position==Cell(16,8,3),
+    "height changes move the entire window without moving the real bed");
+m.thingGrid.ThingsListAtFast(paneA.Position).Clear();m.thingGrid.ThingsListAtFast(paneB.Position).Clear();
+m.mapDrawer.affected.Clear();m.events.Despawn(bed);Frame();westWindow.Regenerate();
+Check(m.mapDrawer.affected.Contains(Cell(16,14).GetRoofSection()) && Verts(westWindow).Count()==4,
+      "removing furniture leaves the real floor in the window");
+gc.SetRoofTab(true);Frame();westWindow.Regenerate();
+Check(!Verts(westWindow).Any(), "roof editing retains native local view");
+gc.SetRoofTab(false); ABBandView.view=3; Frame();
+Check(animated.disposed && !Verts(Interior(16,8)).Any() && UpperRoofVisibility.Current.Windows==null,
+      "switching storey discards window resources and never projects the current room twice");
+
+Reset();
+var testBase=Add(36,10,2);
+var movingWindow=Add(36,10,3,true);
+movingWindow.def.extension=new RoofWindow();
+Frame();
+Check(Verts(Interior(36,14)).Count()==4,"a window can be placed on a previously undecorated storey");
+vc.UnregisterRoof(movingWindow.Position.GetRoofSection(),movingWindow);
+Frame();
+Check(UpperRoofVisibility.Current.Windows==null && !Verts(Interior(36,14)).Any(),
+    "removing the last upper window releases its event subscriptions");
+Reset();
+var door = Add(12,8,2);
+var covering=Add(12,8,3);
+var station=Stair(12,8);
+Frame();selected.Add(station);
+RoofsOnRoofsSettings.TrackMousePosition=true;
+UI.Cell=door.Position;
+Buttons(station)[1].onHover();
+Frame();
+Check(At(Draw(12,268),12,268,1f,1),"map cursor behind the height gizmo does not hide the roof");
+RoofsOnRoofsSettings.TrackMousePosition=false;
+var oldHover=Buttons(station)[0];
+ABBandView.view=3;Frame();selected.Clear();selected.Add(station.ends[0]);
+oldHover.onHover();
+Frame();
+Check(!At(Draw(12,392),12,392),"old hover cannot unhide an unrelated floor");
+Buttons(station.ends[0])[0].onHover();
+Frame();
+Check(At(Draw(12,392),12,392),"upper landing previews the current floor");
 Console.WriteLine($"{tests} simulations passed");
 LoadFolders.CheckPackage();

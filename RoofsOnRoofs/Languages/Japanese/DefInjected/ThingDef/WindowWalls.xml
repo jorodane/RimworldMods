@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Roof_ClearWindowWall.label>透明な窓壁</Roof_ClearWindowWall.label>
+  <Roof_ClearWindowWall.description>屋根のあるマスに設置すると、外壁越しに室内が見えます。つなげると外周だけに枠が残ります。</Roof_ClearWindowWall.description>
+</LanguageData>

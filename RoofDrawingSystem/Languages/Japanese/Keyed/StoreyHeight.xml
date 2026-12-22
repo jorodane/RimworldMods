@@ -6,7 +6,7 @@
   <RDSAB_Cells>{0} マス</RDSAB_Cells>
   <RDSAB_Raise>上げる（{0}）</RDSAB_Raise>
   <RDSAB_Lower>下げる（{0}）</RDSAB_Lower>
-  <RDSAB_Step>この階段やはしごでつながる階の表示間隔を1マスずつ調整します。つながった屋根全体に適用されます。現在は {0} マス、初期値は {1} マスです。</RDSAB_Step>
+  <RDSAB_Step>この階段やはしごでつながる階の表示間隔を1マスずつ調整します。つながった屋根全体に適用されます。現在は {0} マス、初期値は {1} マスです。ボタンにカーソルを合わせると、階段やはしごを選択したまま屋根を確認できます。</RDSAB_Step>
   <RDSAB_Limit>高さは 0～{0} マスに設定できます。</RDSAB_Limit>
   <RDSAB_Linked>連携中</RDSAB_Linked>
   <RDSAB_Missing>未検出</RDSAB_Missing>
