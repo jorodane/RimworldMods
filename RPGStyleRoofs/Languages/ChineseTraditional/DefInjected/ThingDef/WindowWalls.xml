@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <ClassicRPG_LeadedWindowWall.label>拱形玻璃窗牆</ClassicRPG_LeadedWindowWall.label>
-  <ClassicRPG_LeadedWindowWall.description>透過泛著藍光的玻璃和雕花拱框可以看到室內。向上拼接可升高拱頂。</ClassicRPG_LeadedWindowWall.description>
+  <ClassicRPG_LeadedWindowWall.label>方形窗框</ClassicRPG_LeadedWindowWall.label>
+  <ClassicRPG_LeadedWindowWall.description>透過纖細的窗格和清透的玻璃，可以看到室內。橫向或縱向拼接即可組成大窗。</ClassicRPG_LeadedWindowWall.description>
 </LanguageData>

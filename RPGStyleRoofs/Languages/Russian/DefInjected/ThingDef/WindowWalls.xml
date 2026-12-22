@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <ClassicRPG_LeadedWindowWall.label>арочное окно с переплётом</ClassicRPG_LeadedWindowWall.label>
-  <ClassicRPG_LeadedWindowWall.description>За резной аркой и голубоватым стеклом видна комната. Добавляйте панели сверху, чтобы поднять арку.</ClassicRPG_LeadedWindowWall.description>
+  <ClassicRPG_LeadedWindowWall.label>прямоугольная оконная рама</ClassicRPG_LeadedWindowWall.label>
+  <ClassicRPG_LeadedWindowWall.description>Простая рама с тонкими перекладинами и прозрачным стеклом. Соединяйте рамы по горизонтали или вертикали, чтобы получить большое окно.</ClassicRPG_LeadedWindowWall.description>
 </LanguageData>

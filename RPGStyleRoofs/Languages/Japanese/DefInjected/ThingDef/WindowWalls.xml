@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <ClassicRPG_LeadedWindowWall.label>アーチ型のガラス窓壁</ClassicRPG_LeadedWindowWall.label>
-  <ClassicRPG_LeadedWindowWall.description>彫刻を施したアーチと青くきらめくガラス越しに室内が見えます。縦につなぐとアーチが高くなります。</ClassicRPG_LeadedWindowWall.description>
+  <ClassicRPG_LeadedWindowWall.label>四角い窓枠</ClassicRPG_LeadedWindowWall.label>
+  <ClassicRPG_LeadedWindowWall.description>細い桟と透明なガラス越しに部屋の中が見えます。縦や横につなげると大きな窓になります。</ClassicRPG_LeadedWindowWall.description>
 </LanguageData>

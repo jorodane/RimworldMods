@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <ClassicRPG_LeadedWindowWall.label>ventanal en arco</ClassicRPG_LeadedWindowWall.label>
-  <ClassicRPG_LeadedWindowWall.description>El arco tallado y los reflejos azules del cristal enmarcan la habitación. Apila los paneles para elevar el arco.</ClassicRPG_LeadedWindowWall.description>
+  <ClassicRPG_LeadedWindowWall.label>marco de ventana rectangular</ClassicRPG_LeadedWindowWall.label>
+  <ClassicRPG_LeadedWindowWall.description>Un marco sencillo con travesaños finos y cristal transparente. Une varios marcos en horizontal o en vertical para formar una ventana más grande.</ClassicRPG_LeadedWindowWall.description>
 </LanguageData>
