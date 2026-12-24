@@ -21,21 +21,26 @@ namespace RoofsOnRoofs
         internal WindowInterior(UpperRoofVisibility owner)
         {
             this.owner = owner;
-            Map.events.ThingSpawned += OnThing;
-            Map.events.ThingDespawned += OnThing;
-            Map.events.TerrainChanged += OnTerrain;
+            owner.Events.ThingSpawned += OnThing;
+            owner.Events.ThingDespawned += OnThing;
+            owner.Events.TerrainChanged += OnTerrain;
         }
 
         public void Dispose()
         {
-            Map.events.ThingSpawned -= OnThing;
-            Map.events.ThingDespawned -= OnThing;
-            Map.events.TerrainChanged -= OnTerrain;
-            scratch?.Dispose();
-            scratch = null;
-            pawns.Dispose();
+            if (owner == null) return;
+            var events = owner.Events;
             // A culled section can keep its last view until it next regenerates.
             owner = null;
+            sources.Clear();
+            printed.Clear();
+            events.ThingSpawned -= OnThing;
+            events.ThingDespawned -= OnThing;
+            events.TerrainChanged -= OnTerrain;
+            var layer = scratch;
+            scratch = null;
+            try { layer?.Dispose(); }
+            finally { pawns.Dispose(); }
         }
 
         internal bool Empty => sources.Count == 0;

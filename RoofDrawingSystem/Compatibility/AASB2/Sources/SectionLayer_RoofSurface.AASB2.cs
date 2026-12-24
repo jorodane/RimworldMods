@@ -41,7 +41,7 @@ namespace RoofsOnRoofs
             }
             catch (Exception error)
             {
-                RoofsOnRoofs_AASB2.Disable(error);
+                current.Visibility.ResetUpperRoofs(error);
                 return false;
             }
         }

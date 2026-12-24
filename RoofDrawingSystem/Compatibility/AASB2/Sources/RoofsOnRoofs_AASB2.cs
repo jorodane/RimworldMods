@@ -42,12 +42,50 @@ namespace RoofsOnRoofs
         }
     }
 
+    public partial class MapComponent_RoofVisibility
+    {
+        // Only initialization can disable the integration. A bad view must
+        // neither pin the old map nor delay the first update of another map.
+        const int RetryFrames = 60;
+        int? lastViewFailure;
+
+        internal void UpdateUpperRoofs()
+        {
+            if (!RoofsOnRoofs_AASB2.IsActive) return;
+            if (lastViewFailure is int frame)
+            {
+                uint elapsed = unchecked((uint)(UnityEngine.Time.frameCount - frame));
+                if (elapsed < RetryFrames)
+                {
+                    UpperRoofVisibility.ClearCurrentMap();
+                    return;
+                }
+                // Log one warning per burst of failures.
+                if (elapsed > RetryFrames * 10) lastViewFailure = null;
+            }
+            try
+            {
+                UpperRoofVisibility.UpdateCurrentMap(map);
+                RoofsOnRoofs_AASB2.ReportMap(map);
+            }
+            catch (Exception error) { ResetUpperRoofs(error); }
+        }
+
+        internal void ResetUpperRoofs(Exception error)
+        {
+            if (!lastViewFailure.HasValue)
+                Log.Warning($"[RDS+AASB2] Upper roof view interrupted. Retrying in {RetryFrames} frames. " + error);
+            lastViewFailure = UnityEngine.Time.frameCount;
+            UpperRoofVisibility.ClearCurrentMap();
+        }
+    }
+
     static class RoofsOnRoofs_AASB2
     {
-        public const string Version = "0.1.5";
+        public const string Version = "0.1.6";
         public static bool IsActive { get; private set; }
         public static bool LegacyActive { get; private set; }
-        static bool failed;
+        static bool initializationFailed;
         static bool reportedMissing;
         static bool reportedMap;
         static bool reportedProjection;
@@ -57,7 +95,7 @@ namespace RoofsOnRoofs
             get
             {
                 if (LegacyActive) return "RDSAB_Legacy";
-                if (failed) return "RDSAB_Failed";
+                if (initializationFailed) return "RDSAB_Failed";
                 if (!IsActive) return "RDSAB_Missing";
                 if (Current.ProgramState == ProgramState.Playing && Find.CurrentMap != null)
                 {
@@ -73,7 +111,7 @@ namespace RoofsOnRoofs
         // case startup ran before a different mod finished loading its types.
         public static void Initialize()
         {
-            if (IsActive || failed || LegacyActive) return;
+            if (IsActive || initializationFailed || LegacyActive) return;
             try
             {
                 LegacyActive = ModsConfig.IsActive("bammalting.roofdrawingsystem.aasb2");
@@ -112,22 +150,19 @@ namespace RoofsOnRoofs
                 if (ModsConfig.IsActive("astryl.asabovesobelow2")) Log.Warning(message);
                 else if (Prefs.DevMode) Log.Message(message);
             }
-            catch (Exception error) { Disable(error); }
+            catch (Exception error)
+            {
+                initializationFailed = true;
+                IsActive = false;
+                Log.Warning("[RDS+AASB2] Initialization failed. Using the original roof display. " + error);
+            }
         }
 
-        public static void Update(Map map)
+        public static void ReportMap(Map map)
         {
-            if (!IsActive) return;
-            try
-            {
-                UpperRoofVisibility.UpdateCurrentMap(map);
-                if (!reportedMap && map != null && !map.Disposed)
-                {
-                    reportedMap = true;
-                    Log.Message($"[RDS+AASB2] Map floors={GetFloorCount(map)}, surface={GetSurfaceFloor(map)}, view={GetCurrentFloor(map)}, display={RoofsOnRoofsGameComponent.RenderLevel}.");
-                }
-            }
-            catch (Exception error) { Disable(error); }
+            if (reportedMap) return;
+            reportedMap = true;
+            Log.Message($"[RDS+AASB2] Map floors={GetFloorCount(map)}, surface={GetSurfaceFloor(map)}, view={GetCurrentFloor(map)}, display={RoofsOnRoofsGameComponent.RenderLevel}.");
         }
 
         public static void ReportProjection(int level, int cells)
@@ -135,14 +170,6 @@ namespace RoofsOnRoofs
             if (reportedProjection || cells == 0) return;
             reportedProjection = true;
             Log.Message($"[RDS+AASB2] Drawing upper roofs at band {level}. First section has {cells} projected cells.");
-        }
-
-        public static void Disable(Exception error)
-        {
-            failed = true;
-            IsActive = false;
-            Log.Warning("[RDS+AASB2] Using the original roof display. " + error);
-            UpperRoofVisibility.ClearCurrentMap();
         }
 
         // Resolve these once so changing a floor or selecting a pawn needs no reflection.

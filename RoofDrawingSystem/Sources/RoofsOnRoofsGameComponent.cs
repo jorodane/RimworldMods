@@ -95,7 +95,8 @@ namespace RoofsOnRoofs
             renderLevel = next;
 
             foreach (Map map in game.Maps)
-                map.GetComponent<MapComponent_RoofVisibility>()?.SetRenderLevel(next);
+                if (!map.Disposed)
+                    map.GetComponent<MapComponent_RoofVisibility>()?.SetRenderLevel(next);
         }
 
         public override void GameComponentUpdate()
@@ -114,6 +115,7 @@ namespace RoofsOnRoofs
                 roofTab = false;
 
             Map map = WorldRendererUtility.WorldRendered ? null : game.CurrentMap;
+            if (map?.Disposed == true) map = null;
             var designator = showRoof && map != null
                 ? Find.DesignatorManager?.SelectedDesignator as Designator_Place
                 : null;
@@ -136,7 +138,8 @@ namespace RoofsOnRoofs
                 trackedVisibility?.SetRenderLevel(renderLevel);
             }
 
-            if (trackedVisibility == null)
+            if (trackedVisibility != null) trackedVisibility.BindFogEvents(map.events);
+            if (trackedVisibility == null || map.events == null)
             {
                 UpperRoofVisibility.ClearCurrentMap();
                 return;
@@ -154,7 +157,7 @@ namespace RoofsOnRoofs
                 ? view.HeightPreview() : null;
             if (preview != null && !placingNonRoof) footprint = null;
             trackedVisibility.UpdateSelection(selected, trackPawns, trackThings, footprint, preview);
-            RoofsOnRoofs_AASB2.Update(map);
+            trackedVisibility.UpdateUpperRoofs();
         }
 
         private CellRect? CursorFootprint(Map map, Designator_Place designator, BuildableDef placingDef)

@@ -38,7 +38,18 @@ namespace RoofsOnRoofs
         static UpperRoofVisibility.RoofFloor FindFloor(UpperRoofVisibility view, Thing stair)
         {
             if (view == null || view != UpperRoofVisibility.Current || !stair.Spawned || stair.Map != view.Map ||
-                linksAllLevels.GetValue(stair) is true ||
+                view.Map?.Disposed != false || view.Events != view.Map.events) return null;
+            try { return FindLinkedFloor(view, stair); }
+            catch (Exception error)
+            {
+                Log.WarningOnce("[RDS+AASB2] Could not resolve stair height. " + error, 334822);
+                return null;
+            }
+        }
+
+        static UpperRoofVisibility.RoofFloor FindLinkedFloor(UpperRoofVisibility view, Thing stair)
+        {
+            if (linksAllLevels.GetValue(stair) is true ||
                 RoofsOnRoofs_AASB2.GetFloor(view.Map, stair.Position) != view.currentLevel ||
                 !(counterparts.GetValue(stair) is IEnumerable<Thing> ends)) return null;
 
@@ -120,10 +131,12 @@ namespace RoofsOnRoofs
 
         UpperRoofVisibility.RoofFloor GetTargetRoof(IntVec3 cell)
         {
-            try { return UpperRoofVisibility.Current?.GetRoofFloor(cell); }
+            var view = UpperRoofVisibility.Current;
+            if (view == null) return null;
+            try { return view.GetRoofFloor(cell); }
             catch (Exception error)
             {
-                RoofsOnRoofs_AASB2.Disable(error);
+                view.Visibility.ResetUpperRoofs(error);
                 return null;
             }
         }

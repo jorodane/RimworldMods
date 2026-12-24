@@ -563,7 +563,7 @@ Frame();
 Check(Verts(Interior(36,14)).Count()==4,"a window can be placed on a previously undecorated storey");
 vc.UnregisterRoof(movingWindow.Position.GetRoofSection(),movingWindow);
 Frame();
-Check(UpperRoofVisibility.Current.Windows==null && !Verts(Interior(36,14)).Any(),
+Check(UpperRoofVisibility.Current.Windows==null && m.events.Listeners==4 && !Verts(Interior(36,14)).Any(),
     "removing the last upper window releases its event subscriptions");
 Reset();
 var door = Add(12,8,2);
@@ -584,5 +584,132 @@ Check(!At(Draw(12,392),12,392),"old hover cannot unhide an unrelated floor");
 Buttons(station.ends[0])[0].onHover();
 Frame();
 Check(At(Draw(12,392),12,392),"upper landing previews the current floor");
+
+// A new game's first update can run after the previous map lost its event
+// source and drawer, but before the previous view received MapRemoved.
+void WindowHouse()
+{
+    Add(16,8,2);
+    Add(16,8,3,true).def.extension=new RoofWindow();
+    Frame();
+}
+bool WindowVisible(int rise=4) => At(Draw(16,264+rise),16,264+rise,1,1) &&
+    Verts(Interior(16,8+rise)).Count()==4 && m.events.Listeners==7;
+Reset();
+WindowHouse();
+Check(WindowVisible(), "window view subscribed before reload");
+var retiredView=UpperRoofVisibility.Current;
+var retiredWindow=retiredView.Windows;
+var retiredEvents=m.events;
+int warningsBefore=Log.Warnings;
+m.Disposed=true;
+m.events=null;
+m.mapDrawer=null;
+Current.Game=new Game();
+gc=Current.Game.Component=new Core(Current.Game);
+Reset();
+Check(RoofsOnRoofs_AASB2.IsActive && UpperRoofVisibility.Current?.Map==m && retiredEvents.Listeners==1,
+    "first update after reload detaches the retired view even when its map events are gone");
+WindowHouse();
+retiredWindow.Dispose();
+retiredView.Visibility.MapRemoved();
+Check(retiredView.Windows==null && retiredEvents.Listeners==0 && WindowVisible(),
+    "late map removal and repeated window cleanup leave the new game intact");
+for(int i=0;i<500;i++) Frame();
+Check(WindowVisible() && RoofsOnRoofs_AASB2.StatusKey=="RDSAB_Linked" && Log.Warnings==warningsBefore,
+    "upper roof and interior remain visible for 500 frames after reloading");
+
+var replaced=m.events;
+m.events=new MapEvents();
+Frame();
+Check(replaced.Listeners==0 && WindowVisible(),"event replacement rebinds each handler exactly once");
+var disconnected=m.events;
+m.events=null;
+Frame();
+Check(disconnected.Listeners==0 && UpperRoofVisibility.Current==null && RoofsOnRoofs_AASB2.IsActive,
+    "an unready map releases its view without disabling support");
+m.events=disconnected;
+Frame();
+Check(WindowVisible() && Log.Warnings==warningsBefore,"the view returns as soon as the map is ready");
+for(int i=0;i<20;i++) { ABBandView.view=3; Frame(); ABBandView.view=2; Frame(); }
+Check(WindowVisible(),"repeated floor changes do not accumulate callbacks");
+ABBandView.view=3;
+Frame();
+var noWindowEvents=m.events;
+m.events=null;
+m.Disposed=true;
+m.mapDrawer=null;
+vc.MapRemoved();
+Frame();
+Check(noWindowEvents.Listeners==0 && UpperRoofVisibility.Current==null && Log.Warnings==warningsBefore,
+    "map removal without windows also tolerates a missing event source and drawer");
+
+// Runtime failures must keep the floor API and stair patch installed.
+Reset();
+WindowHouse();
+var support=UpperRoofVisibility.Current.GetRoofFloor(Cell(16,8));
+support.SetRoofHeight(6);
+Frame();
+var banded=RoofsOnRoofs_AASB2.HasFloors;
+int attempts=0;
+RoofsOnRoofs_AASB2.HasFloors=_=>{ attempts++; throw new InvalidOperationException("simulated floor API fault"); };
+Frame();
+Check(RoofsOnRoofs_AASB2.IsActive && !designator.Visible && UpperRoofVisibility.Current==null &&
+    m.events.Listeners==1 && Draw(16,264).Length==1 && !Verts(Interior(16,14)).Any(),
+    "fault releases only this view and leaves native roofs visible");
+for(int i=0;i<119;i++) Frame();
+Check(attempts==2 && Log.Warnings==warningsBefore+1,"persistent fault retries once per 60 frames without log spam");
+RoofsOnRoofs_AASB2.HasFloors=banded;
+Frame();
+Check(WindowVisible(6) && designator.Visible && Buttons(Stair(16,8)).Length==2,
+    "automatic retry restores the window, custom height and a single pair of stair controls");
+
+var bandOf=RoofsOnRoofs_AASB2.GetFloor;
+RoofsOnRoofs_AASB2.GetFloor=(_,_)=>throw new InvalidOperationException("simulated height lookup fault");
+_ = designator.CanDesignateCell(Cell(16,8));
+RoofsOnRoofs_AASB2.GetFloor=bandOf;
+Check(UpperRoofVisibility.Current==null && RoofsOnRoofs_AASB2.IsActive,
+    "a failed height lookup leaves the integration active");
+Reset();
+WindowHouse();
+Check(WindowVisible(),"failure on another map does not delay this map");
+var badRoof=Add(17,8,3,material:-1);
+Frame();
+Draw(17,268);
+Check(UpperRoofVisibility.Current==null && RoofsOnRoofs_AASB2.IsActive,"a section print failure only resets the view");
+badRoof.Material=0;
+for(int i=0;i<60;i++) Frame();
+Check(WindowVisible() && At(Draw(17,268),17,268,1,1),"a failed section can be drawn again without a restart");
+
+var currentBand=RoofsOnRoofs_AASB2.GetCurrentFloor;
+Buttons(Stair(16,8))[0].onHover();
+RoofsOnRoofs_AASB2.GetCurrentFloor=_=>throw new InvalidOperationException("simulated preview failure");
+Frame();
+RoofsOnRoofs_AASB2.GetCurrentFloor=currentBand;
+Check(UpperRoofVisibility.Current==null && RoofsOnRoofs_AASB2.IsActive,"preview failure before map update is recoverable");
+for(int i=0;i<60;i++) Frame();
+Check(WindowVisible(),"hover failure clears without another hover");
+
+var warn=Log.WarningOnce;
+int warningKey=0;
+Log.WarningOnce=(_,key)=>warningKey=key;
+RoofsOnRoofs_AASB2.GetFloor=(_,_)=>throw new InvalidOperationException("simulated bad stair");
+var badStair=Stair(16,8);
+Check(Buttons(badStair).Length==0 && warningKey==334822 && WindowVisible(),
+    "an invalid stair does not take down the entire view");
+RoofsOnRoofs_AASB2.GetFloor=bandOf;
+Check(Buttons(badStair).Length==2,"stair commands return when the stair is ready");
+var furniture=new Thing { Map=m,Position=Cell(16,8,3),Graphic=new(),
+    def=new() { category=ThingCategory.Building,drawerType=DrawerType.MapMeshOnly } };
+m.thingGrid.ThingsListAtFast(furniture.Position).Add(furniture);
+Interior(16,12);
+var previousEvents=m.events;
+MapDrawLayer.ThrowOnDispose=true;
+Reset();
+MapDrawLayer.ThrowOnDispose=false;
+Log.WarningOnce=warn;
+WindowHouse();
+Check(warningKey==334821 && previousEvents.Listeners==1 && WindowVisible(),
+    "expired window graphics do not block the next map or retain view callbacks");
 Console.WriteLine($"{tests} simulations passed");
 LoadFolders.CheckPackage();

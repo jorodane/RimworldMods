@@ -1,4 +1,4 @@
-# Roof Drawing System · AASB2 0.1.5
+# Roof Drawing System · AASB2 0.1.6
 
 RimWorld 1.6과 1.7에서 As Above, So Below 2와 함께 사용할 수 있습니다. 화면에 표시되는 지붕 사이의 간격을 조절하며 실제 층 좌표, 지붕 판정, 통행에는 영향을 주지 않습니다.
 
@@ -7,6 +7,12 @@ RimWorld 1.6과 1.7에서 As Above, So Below 2와 함께 사용할 수 있습니
 게임을 종료하고 기존 Roof Drawing System을 이 폴더 전체로 교체하세요. 창벽을 사용할 때는 코어와 사용하는 에셋 팩을 함께 업데이트하세요. 코어 DLL과 새 상속 정의가 모두 필요합니다. 같은 코어를 두 번 활성화하거나 예전 독립 호환 모드를 함께 켜지 마세요.
 
 Harmony는 필수입니다. 다층 표시를 쓸 때는 AASB2 → Roof Drawing System → 지붕 에셋 팩 순서로 배치하세요. AASB2를 사용하지 않으면 기존 지붕 표시 방식이 유지됩니다.
+
+0.1.5에서 업데이트할 때는 게임을 종료하고 해당 버전의 `Assemblies/RoofsOnRoofs_Core.dll`만 교체해도 됩니다. 저장 파일과 에셋 팩은 그대로 사용할 수 있습니다.
+
+## 지도 전환과 복구
+
+저장 파일을 다시 불러오거나 층을 전환할 때 이전 지도에 등록한 지붕과 창벽 이벤트를 해제합니다. 지도가 준비되면 바로 상층을 표시합니다. 실행 중 상층 표시에서 예외가 발생하면 해당 지도에서만 현재 층을 표시하고 60프레임 뒤에 다시 시도합니다. 다른 지도로 이동하면 대기 없이 그 지도를 표시합니다.
 
 ## 층고 조절
 
@@ -62,4 +68,4 @@ dotnet run --project Compatibility/AASB2/Tests -c Release -p:FloorApi=Incomplete
 
 기본 테스트 버전은 Harmony 2.4.2입니다. Harmony 3은 `-p:HarmonyVersion=3.0.0-rc.7`을 추가해 확인합니다. 모의 지도와 게임 API 대역으로 실제 코어의 층고, 연결, 선택, 높이 버튼 호버, 창문 경계, 사물과 폰의 이동 및 정점 이동을 검사합니다. 실제 게임의 조명과 화면 표시, 다른 모드와의 조합 및 세이브 재로드는 게임에서 확인해야 합니다.
 
-모드 설정에서 `AASB2 v0.1.5`의 연결 상태를 확인할 수 있습니다. 오류가 발생하면 `Player.log`의 `[RDS+AASB2]` 기록을 확인하세요.
+모드 설정에서 `AASB2 v0.1.6`의 연결 상태를 확인할 수 있습니다. 오류가 발생하면 `Player.log`의 `[RDS+AASB2]` 기록을 확인하세요. `Upper roof view interrupted`는 자동 복구를 시도하는 상태입니다. `Initialization failed`는 시작할 때 AASB2 연동에 실패했다는 뜻입니다.

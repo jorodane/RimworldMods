@@ -4,7 +4,7 @@
     <LangVersion>12</LangVersion>
     <RootNamespace>RoofsOnRoofs</RootNamespace>
     <Version>1.0.0</Version>
-    <InformationalVersion>1.0.0+aasb2.0.1.5</InformationalVersion>
+    <InformationalVersion>1.0.0+aasb2.0.1.6</InformationalVersion>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
     <RimWorldVersion Condition="'$(TargetFramework)' == 'net472'">1.6</RimWorldVersion>
     <RimWorldVersion Condition="'$(TargetFramework)' == 'net10.0'">1.7</RimWorldVersion>

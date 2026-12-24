@@ -85,6 +85,7 @@ namespace RoofsOnRoofs
         internal WindowInterior Windows { get; private set; }
         public static UpperRoofVisibility Current { get; private set; }
         public readonly MapComponent_RoofVisibility Visibility;
+        internal readonly MapEvents Events;
         public Map Map => Visibility.map;
         public readonly int currentLevel;
 
@@ -119,11 +120,20 @@ namespace RoofsOnRoofs
         internal Thing HeightPreview()
         {
             if (previewStair == null) return null;
-            if (unchecked((uint)(UnityEngine.Time.frameCount - previewFrame)) > 1 ||
-                !previewStair.Spawned || previewStair.Map != Map ||
-                RoofsOnRoofs_AASB2.GetCurrentFloor(Map) != currentLevel)
-                previewStair = null;
-            return previewStair;
+            // Selection is evaluated before the regular upper-floor update.
+            try
+            {
+                if (unchecked((uint)(UnityEngine.Time.frameCount - previewFrame)) > 1 ||
+                    !previewStair.Spawned || previewStair.Map != Map || Events != Map.events ||
+                    RoofsOnRoofs_AASB2.GetCurrentFloor(Map) != currentLevel)
+                    previewStair = null;
+                return previewStair;
+            }
+            catch (Exception error)
+            {
+                Visibility.ResetUpperRoofs(error);
+                return null;
+            }
         }
 
         UpperRoofVisibility(Map map, int level, int count, CellRect rect)
@@ -133,9 +143,24 @@ namespace RoofsOnRoofs
             surface = RoofsOnRoofs_AASB2.GetSurfaceFloor(map);
             floorCount = count;
             currentRect = rect;
-            map.events.CellFogChanged += OnCellFogChanged;
-            map.events.MapFogged += RequestRedraw;
-            map.events.RoofChanged += OnRoofLayoutChanged;
+            // The previous map may have released or replaced its events by
+            // the time the first update of a loaded game retires this view.
+            Events = map.events;
+            Events.CellFogChanged += OnCellFogChanged;
+            Events.MapFogged += RequestRedraw;
+            Events.RoofChanged += OnRoofLayoutChanged;
+        }
+
+        void ReleaseWindows()
+        {
+            var windows = Windows;
+            Windows = null;
+            try { windows?.Dispose(); }
+            catch (Exception error)
+            {
+                // A stale graphics resource must not abort the next map's setup.
+                Log.WarningOnce("[RDS+AASB2] Could not release window resources. " + error, 334821);
+            }
         }
 
         public static void ClearCurrentMap()
@@ -144,12 +169,11 @@ namespace RoofsOnRoofs
             if (origin == null) return;
             Current = null;
 
-            origin.Windows?.Dispose();
-            origin.Windows = null;
-            origin.Map.events.CellFogChanged -= origin.OnCellFogChanged;
-            origin.Map.events.MapFogged -= origin.RequestRedraw;
-            origin.Map.events.RoofChanged -= origin.OnRoofLayoutChanged;
-            if (origin.showRoof && !origin.Map.Disposed)
+            origin.Events.CellFogChanged -= origin.OnCellFogChanged;
+            origin.Events.MapFogged -= origin.RequestRedraw;
+            origin.Events.RoofChanged -= origin.OnRoofLayoutChanged;
+            origin.ReleaseWindows();
+            if (origin.showRoof && origin.Map?.Disposed == false && origin.Map.events != null)
             {
                 origin.RequestRedraw();
                 origin.Redraw();
@@ -158,7 +182,8 @@ namespace RoofsOnRoofs
 
         public static void UpdateCurrentMap(Map currentMap)
         {
-            if (currentMap == null || currentMap.Disposed || !RoofsOnRoofs_AASB2.HasFloors(currentMap))
+            if (currentMap == null || currentMap.Disposed || currentMap.events == null ||
+                !RoofsOnRoofs_AASB2.HasFloors(currentMap))
             {
                 ClearCurrentMap();
                 return;
@@ -179,7 +204,8 @@ namespace RoofsOnRoofs
                 return;
             }
 
-            if (Current == null || Current.Map != currentMap || Current.currentLevel != level ||
+            if (Current == null || Current.Map != currentMap || Current.Events != currentMap.events ||
+                Current.currentLevel != level ||
                 Current.floorCount != count || !Current.currentRect.Equals(rect))
             {
                 ClearCurrentMap();
@@ -313,11 +339,7 @@ namespace RoofsOnRoofs
             addedCells.Clear();
             Visibility.storeyHeights = heights;
             ConnectFloors();
-            if (Windows?.Empty == true)
-            {
-                Windows.Dispose();
-                Windows = null;
-            }
+            if (Windows?.Empty == true) ReleaseWindows();
             RequestRedraw();
             isDirty = false;
         }

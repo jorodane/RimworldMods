@@ -44,7 +44,13 @@ namespace RimWorld
 namespace Verse
 {
     [AttributeUsage(AttributeTargets.Class)] public class StaticConstructorOnStartupAttribute : Attribute { }
-    public static class Log { public static void Message(string s) => Console.WriteLine(s); public static void WarningOnce(string s,int key) => throw new Exception(s); public static void Warning(string s) => Console.WriteLine("WARNING " + s); }
+    public static class Log
+    {
+        public static int Warnings;
+        public static void Message(string s) => Console.WriteLine(s);
+        public static Action<string,int> WarningOnce = (s,key) => throw new Exception(s);
+        public static void Warning(string s) { Warnings++; Console.WriteLine("WARNING " + s); }
+    }
     public static class DebugViewSettings { public static bool drawThingsPrinted = true; }
     public static class LongEventHandler { public static void ExecuteWhenFinished(Action act) => act(); }
     public static class Prefs { public static bool DevMode = true; }
@@ -179,6 +185,9 @@ namespace Verse
         public void FogMap() => MapFogged?.Invoke();
         public event Action<IntVec3> RoofChanged, TerrainChanged;
         public event Action<Thing> ThingSpawned, ThingDespawned;
+        public int Listeners => Count(CellFogChanged) + Count(MapFogged) + Count(RoofChanged) +
+            Count(TerrainChanged) + Count(ThingSpawned) + Count(ThingDespawned);
+        static int Count(Delegate handler) => handler?.GetInvocationList().Length ?? 0;
         public void Spawn(Thing t) => ThingSpawned?.Invoke(t);
         public void Despawn(Thing t) => ThingDespawned?.Invoke(t);
         public void Terrain(IntVec3 c) => TerrainChanged?.Invoke(c);
@@ -256,7 +265,12 @@ namespace Verse
     public class MapDrawLayer
     {
         public List<LayerSubMesh> subMeshes = new();
-        public void Dispose() => subMeshes.Clear();
+        public static bool ThrowOnDispose;
+        public void Dispose()
+        {
+            if (ThrowOnDispose) throw new ObjectDisposedException("simulated expired mesh");
+            subMeshes.Clear();
+        }
         public LayerSubMesh GetSubMesh(Material mat)
         {
             foreach (var mesh in subMeshes) if (mesh.material == mat) return mesh;

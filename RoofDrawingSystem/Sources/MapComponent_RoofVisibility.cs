@@ -20,6 +20,7 @@ namespace RoofsOnRoofs
         private bool roofLayoutChanged;
         private bool trackingPawns;
         private bool trackingThings;
+        private MapEvents fogEvents;
 
         internal Dictionary<IntVec3, HashSet<Building_Roof>>.ValueCollection RoofSections => roofSections.Values;
         internal List<Thing> SelectedThings => selectedThings;
@@ -36,12 +37,20 @@ namespace RoofsOnRoofs
         {
             base.FinalizeInit();
             SetRenderLevel(RoofsOnRoofsGameComponent.RenderLevel);
-            map.events.MapFogged += OnMapFogged;
+            BindFogEvents(map.events);
+        }
+
+        internal void BindFogEvents(MapEvents events)
+        {
+            if (fogEvents == events) return;
+            if (fogEvents != null) fogEvents.MapFogged -= OnMapFogged;
+            fogEvents = events;
+            if (fogEvents != null) fogEvents.MapFogged += OnMapFogged;
         }
 
         public override void MapRemoved()
         {
-            map.events.MapFogged -= OnMapFogged;
+            BindFogEvents(null);
             if (UpperRoofVisibility.Current?.Visibility == this) UpperRoofVisibility.ClearCurrentMap();
             base.MapRemoved();
         }
@@ -248,7 +257,7 @@ namespace RoofsOnRoofs
 
         private void DirtySection(IntVec3 section)
         {
-            if (!map.Disposed)
+            if (map?.Disposed == false)
                 map.mapDrawer?.MapMeshDirty(section, MapMeshFlagDefOf.Things, false, false);
         }
 
